@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080d18">
-<meta name="description" content="Rafa Moreno — Cybersecurity, Cloud Security and Vulnerability Management.">
-<meta property="og:title" content="Rafa Moreno | Cybersecurity & Cloud Security">
-<meta property="og:description" content="Cloud security, vulnerability management, Blue Team and infrastructure.">
-<title>Rafa Moreno — Cybersecurity & Cloud Security</title>
+<meta name="description" content="Rafa Moreno — Cybersecurity: Blue Team, DFIR and Ethical Hacking.">
+<meta property="og:title" content="Rafa Moreno | Cybersecurity, Blue Team & DFIR">
+<meta property="og:description" content="Blue Team, digital forensics, ethical hacking and vulnerability management.">
+<title>Rafa Moreno — Cybersecurity, Blue Team & DFIR</title>
 
 <style>
 :root{
@@ -27,55 +27,29 @@ body{
 a{color:inherit;text-decoration:none}
 button{font:inherit}
 .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-.nav{
-  position:sticky;top:0;z-index:20;background:#080d18dc;
-  backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12
-}
+.nav{position:sticky;top:0;z-index:20;background:#080d18dc;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
 .navin{height:76px;display:flex;align-items:center;justify-content:space-between}
 .brand{font-weight:850;letter-spacing:.06em;font-size:17px}
 .brand span{color:var(--cyan)}
 .links{display:flex;gap:25px;align-items:center;color:var(--muted);font-size:13px}
 .links a:hover,.textlink:hover{color:var(--cyan)}
-.lang{
-  border:1px solid var(--line);border-radius:99px;background:transparent;
-  color:var(--text);padding:7px 12px;cursor:pointer;font-size:12px
-}
+.lang{border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--text);padding:7px 12px;cursor:pointer;font-size:12px}
 .menu{display:none;background:none;color:var(--text);border:0;font-size:24px}
-.hero{
-  min-height:660px;display:grid;grid-template-columns:1.12fr .88fr;
-  gap:60px;align-items:center;padding:84px 0 100px
-}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:10px;color:var(--cyan);
-  font-size:11px;letter-spacing:.17em;font-weight:800;text-transform:uppercase
-}
+.hero{min-height:660px;display:grid;grid-template-columns:1.12fr .88fr;gap:60px;align-items:center;padding:84px 0 100px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-size:11px;letter-spacing:.17em;font-weight:800;text-transform:uppercase}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 15px var(--green)}
 h1{font-size:clamp(45px,6vw,76px);line-height:1.04;letter-spacing:-.055em;margin:22px 0 24px;max-width:700px}
 h1 em{font-style:normal;color:var(--cyan)}
 .lead{font-size:18px;color:#b6c5d9;max-width:630px;line-height:1.75}
 .actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;
-  border-radius:9px;font-weight:750;font-size:13px;border:1px solid var(--line);transition:.2s
-}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:9px;font-weight:750;font-size:13px;border:1px solid var(--line);transition:.2s}
 .btn.primary{background:linear-gradient(110deg,#3675ef,#22a9c4);border:0;color:#fff;box-shadow:0 10px 35px #277ed52b}
 .btn:hover{transform:translateY(-2px);border-color:var(--cyan)}
 .meta{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:12px}
 .meta span{display:flex;align-items:center;gap:7px}
-.hero-card{
-  border:1px solid #29405d;background:linear-gradient(145deg,#14243bdb,#0b1423);
-  border-radius:18px;padding:25px;box-shadow:0 30px 100px #0006;
-  position:relative;overflow:hidden
-}
-.hero-card:before{
-  content:"";position:absolute;width:240px;height:240px;border-radius:50%;
-  background:#2d8dff18;filter:blur(30px);right:-100px;top:-100px
-}
-.terminal-top{
-  display:flex;align-items:center;justify-content:space-between;
-  border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:18px;
-  color:var(--muted);font-size:11px
-}
+.hero-card{border:1px solid #29405d;background:linear-gradient(145deg,#14243bdb,#0b1423);border-radius:18px;padding:25px;box-shadow:0 30px 100px #0006;position:relative;overflow:hidden}
+.hero-card:before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:#2d8dff18;filter:blur(30px);right:-100px;top:-100px}
+.terminal-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:18px;color:var(--muted);font-size:11px}
 .lights{display:flex;gap:6px}
 .lights i{width:7px;height:7px;border-radius:50%;background:#52647d}
 .terminal{font:12px/2.1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#b8c9df}
@@ -95,31 +69,19 @@ h1 em{font-style:normal;color:var(--cyan)}
 .aboutgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px}
 .abouttext p{color:#b5c3d6;margin:0 0 17px}
 .highlight{border:1px solid var(--line);background:linear-gradient(145deg,#122139,#0d1626);border-radius:14px;padding:22px}
-.highlight strong{display:block;font-size:16px}
-.highlight p{font-size:13px;color:var(--muted);margin:8px 0 0}
 .award{display:flex;gap:13px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
 .award:last-child{border:0}
 .award .ico{font-size:20px}
 .award b{font-size:13px;display:block}
 .award small{color:var(--muted);font-size:11px}
-
-/* Diploma del premio académico */
 .award-content{display:flex;align-items:center;gap:14px;min-width:0}
-.award-image{
-  width:105px;height:125px;flex:0 0 105px;object-fit:cover;
-  object-position:center;border:1px solid #29405d;border-radius:8px;
-  cursor:zoom-in;transition:transform .2s,border-color .2s
-}
+.award-image{width:105px;height:125px;flex:0 0 105px;object-fit:cover;object-position:center;border:1px solid #29405d;border-radius:8px;cursor:zoom-in;transition:transform .2s,border-color .2s}
 .award-image:hover{transform:scale(1.04);border-color:var(--cyan)}
 .award-info{min-width:0}
 .award-info b{display:block;font-size:13px}
 .award-info small{display:block;color:var(--muted);font-size:11px;margin-top:5px}
-
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.card{
-  border:1px solid var(--line);background:linear-gradient(145deg,#101b2d,#0c1422);
-  border-radius:13px;padding:21px;transition:.22s
-}
+.card{border:1px solid var(--line);background:linear-gradient(145deg,#101b2d,#0c1422);border-radius:13px;padding:21px;transition:.22s}
 .card:hover{transform:translateY(-4px);border-color:#3d83b8;box-shadow:0 15px 40px #0003}
 .cardicon{font-size:22px;margin-bottom:14px}
 .card h3{font-size:16px;margin:0 0 7px}
@@ -127,43 +89,27 @@ h1 em{font-style:normal;color:var(--cyan)}
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
 .tag{border:1px solid #263c57;background:#122139;color:#a9c8e9;border-radius:5px;padding:4px 8px;font-size:10px}
 .project{display:flex;flex-direction:column;min-height:250px}
-.project .topline{
-  display:flex;justify-content:space-between;align-items:center;color:var(--cyan);
-  font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800
-}
+.project .topline{display:flex;justify-content:space-between;align-items:center;color:var(--cyan);font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
 .project h3{font-size:20px;margin:18px 0 7px}
 .project p{flex:1}
 .project a{font-size:12px;color:var(--cyan);font-weight:750;margin-top:20px}
 .certs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .cert{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);background:#0d1727;border-radius:11px;padding:17px}
-.certmark{
-  width:38px;height:38px;flex:0 0 38px;border-radius:9px;
-  display:grid;place-items:center;background:#183458;color:#78c9f4;font-weight:900;font-size:11px
-}
+.certmark{width:38px;height:38px;flex:0 0 38px;border-radius:9px;display:grid;place-items:center;background:#183458;color:#78c9f4;font-weight:900;font-size:11px}
 .cert b{display:block;font-size:13px}
 .cert small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
 .timeline{border-left:1px solid #2b4968;margin-left:7px;padding-left:25px}
 .item{position:relative;padding:0 0 25px}
-.item:before{
-  content:"";position:absolute;left:-31px;top:7px;width:11px;height:11px;
-  border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #54d6e81a
-}
+.item:before{content:"";position:absolute;left:-31px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #54d6e81a}
 .item h3{margin:0;font-size:15px}
 .item .date{color:var(--cyan);font-size:11px}
 .item p{color:var(--muted);font-size:13px;margin:5px 0}
-.contactbox{
-  border:1px solid #2b4b6a;border-radius:17px;padding:34px;
-  background:radial-gradient(ellipse at 100% 0,#17466a55,transparent 55%),#0d1727;
-  display:flex;justify-content:space-between;align-items:center;gap:30px
-}
+.contactbox{border:1px solid #2b4b6a;border-radius:17px;padding:34px;background:radial-gradient(ellipse at 100% 0,#17466a55,transparent 55%),#0d1727;display:flex;justify-content:space-between;align-items:center;gap:30px}
 .contactbox h2{font-size:32px;line-height:1.2;margin:8px 0}
 .contactbox p{color:var(--muted);margin:0}
 .footer{padding:28px 0;color:#71839b;font-size:11px}
 .footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .textlink{color:var(--cyan)}
-.note{font-size:11px;color:#71839b;margin-top:22px}
-.hidden{display:none!important}
-
 @media(max-width:800px){
   .hero{grid-template-columns:1fr;gap:35px;padding:65px 0}
   .hero-card{max-width:600px}
@@ -177,14 +123,12 @@ h1 em{font-style:normal;color:var(--cyan)}
 @media(max-width:520px){
   .wrap{width:min(100% - 30px,var(--max))}
   .navin{height:66px}
-  .menu{display:block}
   .links{gap:9px}
   .hero{min-height:auto;padding:58px 0 70px}
   h1{font-size:48px}
   .lead{font-size:16px}
   .section{padding:70px 0}
   .grid{grid-template-columns:1fr}
-  .statgrid{grid-template-columns:1fr 1fr}
   .contactbox{padding:24px}
   .contactbox h2{font-size:27px}
   .meta{gap:12px}
@@ -207,7 +151,6 @@ h1 em{font-style:normal;color:var(--cyan)}
       <a href="#contact" data-i="navContact">Contact</a>
       <button class="lang" id="lang">ES</button>
     </nav>
-    <button class="menu" aria-label="Menu" data-aria="menuAria" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
   </div>
 </header>
 
@@ -215,32 +158,29 @@ h1 em{font-style:normal;color:var(--cyan)}
 
 <section class="wrap hero">
   <div>
-    <div class="eyebrow"><span class="dot"></span><span data-i="eyebrow">CYBERSECURITY · CLOUD · INFRASTRUCTURE</span></div>
-    <h1 data-html="heroTitle">Securing the cloud.<br><em>Protecting what matters.</em></h1>
-    <p class="lead" data-i="heroLead">I’m Rafa Moreno, an IT student focused on cybersecurity, cloud infrastructure and vulnerability management. I combine software development and systems knowledge to understand, build and secure digital environments.</p>
+    <div class="eyebrow"><span class="dot"></span><span data-i="eyebrow">CYBERSECURITY · BLUE TEAM · DFIR · ETHICAL HACKING</span></div>
+    <h1 data-html="heroTitle">Detect. Investigate.<br><em>Secure.</em></h1>
+    <p class="lead" data-i="heroLead">I’m Rafa Moreno, a junior cybersecurity profile focused on Blue Team, digital forensics and ethical hacking, with a solid base in systems and full-stack development. I like understanding how an attack works in order to detect it, investigate it and stop it.</p>
     <div class="actions">
       <a class="btn primary" href="#projects" data-i="viewProjects">Explore projects ↗</a>
       <a class="btn" href="mailto:rafamorenoo2004@gmail.com" data-i="contactMe">Get in touch</a>
     </div>
     <div class="meta">
       <span data-i="heroLocation">⌖ Córdoba, Spain</span>
-      <span>◈ AWS · Qualys · Docker · Terraform</span>
+      <span>◈ Volatility · QRadar · Qualys · Nmap</span>
     </div>
   </div>
 
   <div class="hero-card">
-    <div class="terminal-top">
-      <span>rafa@portfolio:~</span>
-      <span class="lights"><i></i><i></i><i></i></span>
-    </div>
+    <div class="terminal-top"><span>rafa@portfolio:~</span><span class="lights"><i></i><i></i><i></i></span></div>
     <div class="terminal" aria-label="Interactive terminal" data-aria="terminalAria">
       <div><span class="prompt">$</span> whoami</div>
       <div class="value">rafa-moreno</div>
       <div><span class="prompt">$</span> focus --areas</div>
-      <div class="value" data-i="termFocus1">cloud-security · vulnerability-management</div>
-      <div class="value" data-i="termFocus2">blue-team · container-security</div>
+      <div class="value" data-i="termFocus1">blue-team · dfir · incident-response</div>
+      <div class="value" data-i="termFocus2">ethical-hacking · osint · vuln-management</div>
       <div><span class="prompt">$</span> stack --core</div>
-      <div class="value">AWS / Qualys / Linux / Docker / Terraform</div>
+      <div class="value">Kali / Volatility / QRadar / Qualys / AWS</div>
       <div class="dim" data-i="termHint">Type "help" to explore</div>
       <div class="terminal-line">
         <span class="prompt">$</span>
@@ -250,7 +190,7 @@ h1 em{font-style:normal;color:var(--cyan)}
       <div id="output" class="value" aria-live="polite"></div>
     </div>
     <div class="statgrid">
-      <div class="stat"><b data-i="statCloud">Cloud Security</b><small>AWS · CSPM · Infrastructure</small></div>
+      <div class="stat"><b data-i="statBlue">Blue Team & DFIR</b><small>QRadar · Volatility · YARA</small></div>
       <div class="stat"><b>Qualys</b><small>VMDR · TotalCloud · EDR</small></div>
     </div>
   </div>
@@ -260,29 +200,22 @@ h1 em{font-style:normal;color:var(--cyan)}
   <div class="wrap">
     <div class="kicker" data-i="aboutK">01 / ABOUT</div>
     <h2 class="heading" data-i="aboutTitle">A technical mindset, focused on security.</h2>
-    <p class="sub" data-i="aboutSub">My background connects software engineering, systems administration and cloud technologies with a growing specialization in cybersecurity.</p>
+    <p class="sub" data-i="aboutSub">My background connects systems administration, software development and cloud with a growing specialization in defensive and offensive security.</p>
 
     <div class="aboutgrid">
       <div class="abouttext" data-html="aboutText">
-        <p>I’m studying Computer Engineering at UNED and completing a Cybersecurity Specialization Course. Previously, I completed vocational training in Multiplatform Application Development (DAM) and Microcomputer Systems and Networks (SMR).</p>
-        <p>I’m especially interested in cloud security, vulnerability management, risk analysis and infrastructure protection. I enjoy understanding how systems work end to end — from application code and deployment pipelines to cloud services and security controls.</p>
-        <p>During my internships at Cleverbyte, Evernes and the Córdoba Provincial Council, I contributed to software development, automation, systems administration and security-related work, including Spain’s National Security Framework (ENS).</p>
+        <p>I’m studying Computer Engineering at UNED and the Vocational Master’s in Cybersecurity in IT Environments at IES Trassierra, covering incident response, forensics, ethical hacking, secure deployment and cybersecurity regulation. Before that, I completed vocational training in Multiplatform Application Development (DAM) and Microcomputer Systems and Networks (SMR).</p>
+        <p>I’m especially drawn to Blue Team work and DFIR: analysing memory images, tracing injected code and persistence, extracting indicators of compromise and reconstructing how an attack unfolded. I complement it with ethical hacking (PTES), OSINT and vulnerability management.</p>
+        <p>In my internships at Cleverbyte, Evernes and the Córdoba Provincial Council I worked on development, automation and systems administration, including implementing Spain’s National Security Framework (ENS) and handling GDPR. I also report vulnerabilities on HackerOne and Bugcrowd and play CTFs.</p>
       </div>
 
       <aside class="highlight">
         <div class="kicker" data-i="highlights">HIGHLIGHTS</div>
 
-        <!-- Academic award with diploma image -->
         <div class="award">
           <div class="award-content">
             <a href="assets/certifications/smr-award.jpg" target="_blank" rel="noreferrer" aria-label="View academic award diploma" data-aria="diplomaAria">
-              <img
-                class="award-image"
-                src="assets/certifications/smr-award.jpg"
-                alt="Diploma for the best academic record in Microcomputer Systems and Networks"
-                data-alt="diplomaAlt"
-                loading="lazy"
-              >
+              <img class="award-image" src="assets/certifications/smr-award.jpg" alt="Diploma for the best academic record in Microcomputer Systems and Networks" data-alt="diplomaAlt" loading="lazy">
             </a>
             <div class="award-info">
               <b data-i="awardTitle">Top academic record — SMR</b>
@@ -292,18 +225,26 @@ h1 em{font-style:normal;color:var(--cyan)}
         </div>
 
         <div class="award">
-          <div class="ico">🎓</div>
+          <div class="ico">🐞</div>
           <div>
-            <b data-i="studyTitle">Computer Engineering</b>
-            <small data-i="studyDate">UNED · 2026 — Present</small>
+            <b data-i="bugTitle">Vulnerability disclosure</b>
+            <small data-i="bugDesc">Two resolved reports in Vodafone’s VDP and one to NASA · HackerOne & Bugcrowd</small>
           </div>
         </div>
 
         <div class="award">
-          <div class="ico">🛡️</div>
+          <div class="ico">🚩</div>
           <div>
-            <b data-i="cyberTitle">Cybersecurity Specialization</b>
-            <small data-i="cyberDesc">Cybersecurity in IT environments · 2026 — Present</small>
+            <b>Al-Zahira CTF 2026</b>
+            <small data-i="ctfDesc">National cybersecurity competition · University of Córdoba</small>
+          </div>
+        </div>
+
+        <div class="award">
+          <div class="ico">🎓</div>
+          <div>
+            <b data-i="studyTitle">Computer Engineering</b>
+            <small data-i="studyDate">UNED · 2026 — Present</small>
           </div>
         </div>
       </aside>
@@ -315,49 +256,49 @@ h1 em{font-style:normal;color:var(--cyan)}
   <div class="wrap">
     <div class="kicker" data-i="expertK">02 / EXPERTISE</div>
     <h2 class="heading" data-i="expertTitle">Areas I work with</h2>
-    <p class="sub" data-i="expertSub">A combination of security platforms, cloud infrastructure, development and automation.</p>
+    <p class="sub" data-i="expertSub">Defensive and offensive security, backed by systems, cloud and development skills.</p>
 
     <div class="grid">
       <article class="card">
-        <div class="cardicon">☁</div>
-        <h3 data-i="cloudTitle">Cloud Security</h3>
-        <p data-i="cloudDesc">Cloud infrastructure, security posture and secure architecture across AWS services.</p>
-        <div class="tags"><span class="tag">AWS</span><span class="tag">ECS Fargate</span><span class="tag">CSPM</span><span class="tag">IAM</span></div>
+        <div class="cardicon">⌁</div>
+        <h3 data-i="blueTitle">Blue Team & SOC</h3>
+        <p data-i="blueDesc">SIEM monitoring, alert triage and escalation across SOC tiers, detection concepts (EDR, XDR, NDR, SOAR) and incident response following NIST SP 800-61.</p>
+        <div class="tags"><span class="tag">IBM QRadar</span><span class="tag">MITRE ATT&CK</span><span class="tag">Sigma</span><span class="tag">STIX/TAXII</span></div>
+      </article>
+
+      <article class="card">
+        <div class="cardicon">◉</div>
+        <h3 data-i="dfirTitle">Digital Forensics (DFIR)</h3>
+        <p data-i="dfirDesc">Evidence acquisition with chain of custody, memory analysis, malware triage and extraction of indicators of compromise.</p>
+        <div class="tags"><span class="tag">Volatility</span><span class="tag">KAPE</span><span class="tag">Foremost</span><span class="tag">YARA</span></div>
+      </article>
+
+      <article class="card">
+        <div class="cardicon">⌖</div>
+        <h3 data-i="hackTitle">Ethical Hacking & OSINT</h3>
+        <p data-i="hackDesc">Pentesting following PTES: passive and active reconnaissance, enumeration, threat modelling and vulnerability analysis in isolated labs.</p>
+        <div class="tags"><span class="tag">Kali</span><span class="tag">Nmap</span><span class="tag">Burp Suite</span><span class="tag">Metasploit</span><span class="tag">Shodan</span><span class="tag">Maltego</span></div>
       </article>
 
       <article class="card">
         <div class="cardicon">◈</div>
         <h3 data-i="vulnTitle">Vulnerability Management</h3>
-        <p data-i="vulnDesc">Discovery, assessment, risk prioritization and remediation workflows.</p>
-        <div class="tags"><span class="tag">Qualys VMDR</span><span class="tag">TruRisk</span><span class="tag" data-i="tagRemediation">Remediation</span></div>
+        <p data-i="vulnDesc">Discovery, assessment and prioritization of vulnerabilities, plus software supply chain analysis with SBOMs.</p>
+        <div class="tags"><span class="tag">Qualys VMDR</span><span class="tag">OpenVAS</span><span class="tag">Nessus</span><span class="tag">Dependency-Track</span></div>
       </article>
 
       <article class="card">
-        <div class="cardicon">⌁</div>
-        <h3 data-i="blueTitle">Blue Team & EDR</h3>
-        <p data-i="blueDesc">Defensive security concepts, endpoint monitoring and threat investigation.</p>
-        <div class="tags"><span class="tag">Qualys EDR</span><span class="tag" data-i="tagHunting">Threat Hunting</span><span class="tag" data-i="tagIR">Incident Response</span></div>
-      </article>
-
-      <article class="card">
-        <div class="cardicon">▣</div>
-        <h3 data-i="containerTitle">Container Security</h3>
-        <p data-i="containerDesc">Security considerations across container images, registries and Kubernetes workloads.</p>
-        <div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Qualys KCS</span></div>
-      </article>
-
-      <article class="card">
-        <div class="cardicon">⌘</div>
-        <h3 data-i="appTitle">Application Security</h3>
-        <p data-i="appDesc">Web application and API security concepts, scanning and secure development.</p>
-        <div class="tags"><span class="tag">TotalAppSec</span><span class="tag">APIs</span><span class="tag">Burp</span></div>
+        <div class="cardicon">☁</div>
+        <h3 data-i="cloudTitle">Cloud & Container Security</h3>
+        <p data-i="cloudDesc">Secure cloud architecture on AWS, infrastructure as code and container security considerations.</p>
+        <div class="tags"><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">Qualys TotalCloud</span><span class="tag">KCS</span></div>
       </article>
 
       <article class="card">
         <div class="cardicon">⚙</div>
-        <h3 data-i="devTitle">Development & Automation</h3>
-        <p data-i="devDesc">Building applications, infrastructure automation and repeatable deployments.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">Terraform</span><span class="tag">GitHub Actions</span></div>
+        <h3 data-i="devTitle">Systems & Development</h3>
+        <p data-i="devDesc">Windows Server, Active Directory and Linux administration, automation, and full-stack applications.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">PowerShell</span><span class="tag">GitHub Actions</span></div>
       </article>
     </div>
   </div>
@@ -367,35 +308,54 @@ h1 em{font-style:normal;color:var(--cyan)}
   <div class="wrap">
     <div class="kicker" data-i="projectsK">03 / SELECTED WORK</div>
     <h2 class="heading" data-i="projectsTitle">Projects & technical work</h2>
-    <p class="sub" data-i="projectsSub">Selected projects demonstrating cloud deployment, software engineering and hands-on security learning.</p>
+    <p class="sub" data-i="projectsSub">Hands-on security work from my master’s labs, bug bounty reports and personal projects.</p>
 
     <div class="grid">
       <article class="card project">
-        <div class="topline"><span data-i="projCloud">Cloud infrastructure</span><span>01</span></div>
+        <div class="topline"><span data-i="projForensic">Digital forensics</span><span>01</span></div>
+        <h3 data-i="memTitle">Windows memory forensics</h3>
+        <p data-i="memDesc">Full investigation of a Windows XP RAM image: injected code in several processes (malfind), malicious PDFs carved with Foremost and flagged by YARA and VirusTotal, persistence in Winlogon\Userinit and C2 indicators. Evidence integrity verified with SHA-256.</p>
+        <div class="tags"><span class="tag">Volatility</span><span class="tag">Foremost</span><span class="tag">YARA</span><span class="tag">KAPE</span></div>
+      </article>
+
+      <article class="card project">
+        <div class="topline"><span data-i="projPentest">Ethical hacking</span><span>02</span></div>
+        <h3 data-i="labTitle">Pentesting lab</h3>
+        <p data-i="labDesc">Isolated VirtualBox lab with Kali and Metasploitable 2: network scanning with Nmap/Zenmap and vulnerability analysis with OpenVAS, with a comparative OpenVAS vs. Nessus report.</p>
+        <div class="tags"><span class="tag">Kali</span><span class="tag">Nmap</span><span class="tag">OpenVAS</span><span class="tag">Nessus</span></div>
+      </article>
+
+      <article class="card project">
+        <div class="topline"><span data-i="projBounty">Bug bounty</span><span>03</span></div>
+        <h3 data-i="bountyTitle">Vulnerability reports</h3>
+        <p data-i="bountyDesc">Responsible disclosure on HackerOne and Bugcrowd: two resolved reports in Vodafone’s VDP (exposed internal interface) and one informative report to NASA. Invited to two private programs.</p>
+        <div class="tags"><span class="tag">HackerOne</span><span class="tag">Bugcrowd</span><span class="tag">VDP</span></div>
+        <a href="https://hackerone.com/rafazmore" target="_blank" rel="noreferrer" data-i="viewH1">View HackerOne profile ↗</a>
+      </article>
+
+      <article class="card project">
+        <div class="topline"><span data-i="projSupply">Supply chain</span><span>04</span></div>
+        <h3 data-i="dtTitle">Dependency-Track & SBOM</h3>
+        <p data-i="dtDesc">Dependency-Track deployed with Docker Compose to analyse CycloneDX SBOMs generated with GitHub CLI, identifying vulnerable components in open source projects.</p>
+        <div class="tags"><span class="tag">Dependency-Track</span><span class="tag">CycloneDX</span><span class="tag">Docker</span></div>
+      </article>
+
+      <article class="card project">
+        <div class="topline"><span data-i="projCloud">Cloud infrastructure</span><span>05</span></div>
         <h3>LinkTrack</h3>
-        <p data-i="linkDesc">Cloud infrastructure deployed on AWS using ECS Fargate, RDS, Redis and SQS, provisioned with Terraform.</p>
-        <div class="tags"><span class="tag">AWS</span><span class="tag">ECS Fargate</span><span class="tag">Terraform</span><span class="tag">RDS</span></div>
+        <p data-i="linkDesc">URL shortener deployed on AWS using ECS Fargate, RDS, Redis and SQS, provisioned with Terraform and deployed with GitHub Actions.</p>
+        <div class="tags"><span class="tag">AWS</span><span class="tag">ECS Fargate</span><span class="tag">Terraform</span><span class="tag">GitHub Actions</span></div>
         <a href="https://github.com/rafamorenoo/linktrack" target="_blank" rel="noreferrer" data-i="viewGithub">Explore on GitHub ↗</a>
       </article>
 
       <article class="card project">
-        <div class="topline"><span data-i="projCyber">Cybersecurity</span><span>02</span></div>
-        <h3>Security Writeups</h3>
-        <p data-i="writeDesc">A space for technical notes, security labs, vulnerability analysis and documented learning.</p>
-        <div class="tags"><span class="tag" data-i="tagLabs">Security Labs</span><span class="tag">Writeups</span><span class="tag" data-i="tagResearch">Research</span></div>
-        <a href="https://github.com/rafamorenoo/security-writeups" target="_blank" rel="noreferrer" data-i="repoLink">View repository ↗</a>
-      </article>
-
-      <article class="card project">
-        <div class="topline"><span data-i="projFull">Full stack · AI</span><span>03</span></div>
+        <div class="topline"><span data-i="projFull">Full stack · AI</span><span>06</span></div>
         <h3>SkillSwap</h3>
         <p data-i="skillDesc">A full-stack skill exchange platform using AI-powered matching, mutual likes and real-time chat, with a Flutter mobile app.</p>
-        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">Flutter</span><span class="tag">PostgreSQL</span></div>
+        <div class="tags"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">Flutter</span><span class="tag">JWT</span></div>
         <a href="https://github.com/rafamorenoo/tfg" target="_blank" rel="noreferrer" data-i="viewGithub2">Explore on GitHub ↗</a>
       </article>
     </div>
-
-    <p class="note" data-i="projectNote">Project links currently point to the public GitHub profile/repository. Add the specific project repositories and technical diagrams before publishing.</p>
   </div>
 </section>
 
@@ -403,14 +363,17 @@ h1 em{font-style:normal;color:var(--cyan)}
   <div class="wrap">
     <div class="kicker" data-i="certK">04 / CREDENTIALS</div>
     <h2 class="heading" data-i="certTitle">Certifications & training</h2>
-    <p class="sub" data-i="certSub">Professional training focused on cloud security, application security, endpoint protection and vulnerability management.</p>
+    <p class="sub" data-i="certSub">Training focused on Blue Team, SIEM, vulnerability management, cloud and application security.</p>
 
     <div class="certs">
+      <div class="cert"><div class="certmark">Q</div><div><b>Qualys VMDR</b><small>Qualys · Nov 2026 — Nov 2028</small></div></div>
       <div class="cert"><div class="certmark">Q</div><div><b>Qualys TotalCloud</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
       <div class="cert"><div class="certmark">Q</div><div><b>Qualys TotalAppSec</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
-      <div class="cert"><div class="certmark">Q</div><div><b>Endpoint Detection and Response</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
-      <div class="cert"><div class="certmark">Q</div><div><b>Kubernetes and Container Security</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
-      <div class="cert"><div class="certmark">Q</div><div><b>Vulnerability Management Detection and Response</b><small>Qualys · Nov 2026 — Nov 2028</small></div></div>
+      <div class="cert"><div class="certmark">Q</div><div><b>Qualys Endpoint Detection and Response</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
+      <div class="cert"><div class="certmark">Q</div><div><b>Qualys Kubernetes and Container Security</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
+      <div class="cert"><div class="certmark">IBM</div><div><b>IBM QRadar SIEM Foundation</b><small>IBM · Nov 2026</small></div></div>
+      <div class="cert"><div class="certmark">BT</div><div><b>Blue Team Junior Analyst</b><small>Centri · Nov 2026</small></div></div>
+      <div class="cert"><div class="certmark">C++</div><div><b>Reversing C++ Binaries</b><small>OpenSecurityTraining2 · Nov 2026</small></div></div>
       <div class="cert"><div class="certmark">AWS</div><div><b>AWS Solutions Architect — Associate (SAA-C03)</b><small data-i="awsCourse">Udemy · Preparation course (not the official AWS certification)</small></div></div>
       <div class="cert"><div class="certmark">B2</div><div><b>Cambridge English B2 First</b><small>Cambridge English · Sep 2026</small></div></div>
       <div class="cert"><div class="certmark">C1</div><div><b>Aptis ESOL General C1</b><small data-i="aptisDate">British Council · Dec 2025</small></div></div>
@@ -430,17 +393,17 @@ h1 em{font-style:normal;color:var(--cyan)}
           <div class="item">
             <h3>Cleverbyte Consulting</h3>
             <div class="date" data-i="dateClever">Mar 2026 — May 2026 · Internship</div>
-            <p data-i="cleverDesc">Developed AI-powered applications and WordPress integrations, automated endpoint antivirus installation with PowerShell, and contributed to ENS, GDPR and application security tasks.</p>
+            <p data-i="cleverDesc">Built an AI conversational agent from scratch to production (Python, FastAPI, Groq/LLaMA) and a WordPress AI chatbot plugin. Implemented ENS, identified a vulnerability, handled GDPR, configured CORS and security, and automated the silent installation of Sophos with PowerShell.</p>
           </div>
           <div class="item">
             <h3>Evernes</h3>
             <div class="date" data-i="dateEvernes">Feb 2025 — Mar 2025 · Internship</div>
-            <p data-i="evernesDesc">WordPress, Divi and WooCommerce.</p>
+            <p data-i="evernesDesc">Online store with WordPress, Divi and WooCommerce.</p>
           </div>
           <div class="item">
             <h3 data-i="dipTitle">Córdoba Provincial Council</h3>
             <div class="date" data-i="dateDip">Mar 2024 — Jun 2024 · Internship</div>
-            <p data-i="dipDesc">WordPress administration, social media management and Microsoft Office.</p>
+            <p data-i="dipDesc">WordPress administration, social media with Meta Business Suite and Microsoft Office.</p>
           </div>
         </div>
       </div>
@@ -456,17 +419,17 @@ h1 em{font-style:normal;color:var(--cyan)}
           <div class="item">
             <h3>IES Trassierra</h3>
             <div class="date" data-i="dateTrass">Sep 2026 — Present</div>
-            <p data-i="specialty">Cybersecurity Specialization in IT Environments</p>
+            <p data-i="specialty">Vocational Master’s in Cybersecurity in IT Environments: Cybersecurity Incidents, Network and System Hardening, Secure Production Deployment, Computer Forensics, Ethical Hacking, Cybersecurity Regulation</p>
           </div>
           <div class="item">
             <h3 data-i="damTitle">Multiplatform Application Development</h3>
-            <div class="date" data-i="damDate">Previous studies</div>
-            <p>DAM</p>
+            <div class="date" data-i="damDate">CES Lope de Vega · 2024 — 2026</div>
+            <p data-i="damDesc">Higher Vocational Degree (DAM) · Grade 8.38</p>
           </div>
           <div class="item">
             <h3 data-i="smrTitle">Microcomputer Systems and Networks</h3>
-            <div class="date" data-i="smrDate">Previous studies</div>
-            <p data-i="smrAward">Award for best academic record</p>
+            <div class="date" data-i="smrDate">CES Lope de Vega · 2022 — 2024</div>
+            <p data-i="smrAward">Grade 8.7 · Award for best academic record</p>
           </div>
         </div>
       </div>
@@ -480,12 +443,13 @@ h1 em{font-style:normal;color:var(--cyan)}
       <div>
         <div class="kicker" data-i="contactK">06 / CONTACT</div>
         <h2 data-i="contactTitle">Let’s connect.</h2>
-        <p data-i="contactSub">Open to junior opportunities in cybersecurity, cloud security and vulnerability management.</p>
+        <p data-i="contactSub">Open to junior opportunities in cybersecurity: Blue Team / SOC, DFIR, pentesting and vulnerability management.</p>
       </div>
       <div class="actions">
         <a class="btn primary" href="mailto:rafamorenoo2004@gmail.com" data-i="emailMe">Email me ↗</a>
         <a class="btn" href="https://www.linkedin.com/in/rafa-moreno-5b44b4307" target="_blank" rel="noreferrer">LinkedIn ↗</a>
         <a class="btn" href="https://github.com/rafamorenoo" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a class="btn" href="https://hackerone.com/rafazmore" target="_blank" rel="noreferrer">HackerOne ↗</a>
       </div>
     </div>
   </div>
@@ -501,235 +465,133 @@ h1 em{font-style:normal;color:var(--cyan)}
 </footer>
 
 <script>
-const copy={
-en:{
-pageTitle:"Rafa Moreno — Cybersecurity & Cloud Security",
-pageDesc:"Rafa Moreno — Cybersecurity, Cloud Security and Vulnerability Management.",
-ogTitle:"Rafa Moreno | Cybersecurity & Cloud Security",
-ogDesc:"Cloud security, vulnerability management, Blue Team and infrastructure.",
-navAria:"Main navigation",menuAria:"Menu",terminalAria:"Interactive terminal",cmdAria:"Terminal command",
-diplomaAria:"View academic award diploma",
-diplomaAlt:"Diploma for the best academic record in Microcomputer Systems and Networks",
-navAbout:"About",navExpertise:"Expertise",navProjects:"Projects",navCerts:"Certifications",navExperience:"Experience",navContact:"Contact",
-eyebrow:"CYBERSECURITY · CLOUD · INFRASTRUCTURE",
-heroTitle:'Securing the cloud.<br><em>Protecting what matters.</em>',
-heroLead:"I’m Rafa Moreno, an IT student focused on cybersecurity, cloud infrastructure and vulnerability management. I combine software development and systems knowledge to understand, build and secure digital environments.",
-viewProjects:"Explore projects ↗",contactMe:"Get in touch",
-heroLocation:"⌖ Córdoba, Spain",
-termFocus1:"cloud-security · vulnerability-management",termFocus2:"blue-team · container-security",
-termHint:'Type "help" to explore',
-statCloud:"Cloud Security",
-aboutK:"01 / ABOUT",aboutTitle:"A technical mindset, focused on security.",
-aboutSub:"My background connects software engineering, systems administration and cloud technologies with a growing specialization in cybersecurity.",
-aboutText:"<p>I’m studying Computer Engineering at UNED and completing a Cybersecurity Specialization Course. Previously, I completed vocational training in Multiplatform Application Development (DAM) and Microcomputer Systems and Networks (SMR).</p><p>I’m especially interested in cloud security, vulnerability management, risk analysis and infrastructure protection. I enjoy understanding how systems work end to end — from application code and deployment pipelines to cloud services and security controls.</p><p>During my internships at Cleverbyte, Evernes and the Córdoba Provincial Council, I contributed to software development, automation, systems administration and security-related work, including Spain’s National Security Framework (ENS).</p>",
-highlights:"HIGHLIGHTS",awardTitle:"Top academic record — SMR",
-awardDesc:"Award for best academic record in Microcomputer Systems and Networks.",
-studyTitle:"Computer Engineering",studyDate:"UNED · 2026 — Present",
-cyberTitle:"Cybersecurity Specialization",
-cyberDesc:"Cybersecurity in IT environments · 2026 — Present",
-expertK:"02 / EXPERTISE",
-expertTitle:"Areas I work with",
-expertSub:"A combination of security platforms, cloud infrastructure, development and automation.",
-cloudTitle:"Cloud Security",vulnTitle:"Vulnerability Management",blueTitle:"Blue Team & EDR",
-containerTitle:"Container Security",appTitle:"Application Security",devTitle:"Development & Automation",
-tagRemediation:"Remediation",tagHunting:"Threat Hunting",tagIR:"Incident Response",
-cloudDesc:"Cloud infrastructure, security posture and secure architecture across AWS services.",
-vulnDesc:"Discovery, assessment, risk prioritization and remediation workflows.",
-blueDesc:"Defensive security concepts, endpoint monitoring and threat investigation.",
-containerDesc:"Security considerations across container images, registries and Kubernetes workloads.",
-appDesc:"Web application and API security concepts, scanning and secure development.",
-devDesc:"Building applications, infrastructure automation and repeatable deployments.",
-projectsK:"03 / SELECTED WORK",
-projectsTitle:"Projects & technical work",
-projectsSub:"Selected projects demonstrating cloud deployment, software engineering and hands-on security learning.",
-projCloud:"Cloud infrastructure",projCyber:"Cybersecurity",projFull:"Full stack · AI",
-tagLabs:"Security Labs",tagResearch:"Research",
-linkDesc:"Cloud infrastructure deployed on AWS using ECS Fargate, RDS, Redis and SQS, provisioned with Terraform.",
-writeDesc:"A space for technical notes, security labs, vulnerability analysis and documented learning.",
-skillDesc:"A full-stack skill exchange platform using AI-powered matching, mutual likes and real-time chat, with a Flutter mobile app.",
-viewGithub:"Explore on GitHub ↗",repoLink:"View repository ↗",viewGithub2:"Explore on GitHub ↗",
-projectNote:"Project links currently point to the public GitHub profile/repository. Add the specific project repositories and technical diagrams before publishing.",
-certK:"04 / CREDENTIALS",
-certTitle:"Certifications & training",
-certSub:"Professional training focused on cloud security, application security, endpoint protection and vulnerability management.",
-awsCourse:"Udemy · Preparation course (not the official AWS certification)",
-aptisDate:"British Council · Dec 2025",
-expK:"05 / BACKGROUND",
-expTitle:"Experience & education",workTitle:"Experience",
-dateClever:"Mar 2026 — May 2026 · Internship",
-dateEvernes:"Feb 2025 — Mar 2025 · Internship",
-dateDip:"Mar 2024 — Jun 2024 · Internship",
-cleverDesc:"Developed AI-powered applications and WordPress integrations, automated endpoint antivirus installation with PowerShell, and contributed to ENS, GDPR and application security tasks.",
-evernesDesc:"WordPress, Divi and WooCommerce.",
-dipTitle:"Córdoba Provincial Council",
-dipDesc:"WordPress administration, social media management and Microsoft Office.",
-educationTitle:"Education",degree:"Computer Engineering",
-dateUned:"Oct 2026 — Present",dateTrass:"Sep 2026 — Present",
-specialty:"Cybersecurity Specialization in IT Environments",
-damTitle:"Multiplatform Application Development",smrTitle:"Microcomputer Systems and Networks",
-damDate:"Previous studies",smrDate:"Previous studies",
-smrAward:"Award for best academic record",
-contactK:"06 / CONTACT",contactTitle:"Let’s connect.",
-contactSub:"Open to junior opportunities in cybersecurity, cloud security and vulnerability management.",
-emailMe:"Email me ↗",
-rights:"Built with curiosity and a security mindset.",
-footLocation:"Córdoba, Spain",footContact:"Contact",
-t:{
-  help:"commands: whoami · skills · projects · contact · clear",
-  whoami:"Rafa Moreno — Cybersecurity & Cloud Security",
-  skills:"AWS · Qualys · Docker · Kubernetes · Terraform · Linux · Python · Java",
-  projects:"LinkTrack · Security Writeups · SkillSwap",
-  contact:"rafamorenoo2004@gmail.com",
-  notFound:"Command not found. Type help."
-}
-},
-es:{
-pageTitle:"Rafa Moreno — Ciberseguridad y Seguridad Cloud",
-pageDesc:"Rafa Moreno — Ciberseguridad, seguridad cloud y gestión de vulnerabilidades.",
-ogTitle:"Rafa Moreno | Ciberseguridad y Seguridad Cloud",
-ogDesc:"Seguridad cloud, gestión de vulnerabilidades, Blue Team e infraestructura.",
-navAria:"Navegación principal",menuAria:"Menú",terminalAria:"Terminal interactiva",cmdAria:"Comando de la terminal",
+// El inglés se lee del propio HTML; aquí solo se define el español.
+const es={
+pageTitle:"Rafa Moreno — Ciberseguridad, Blue Team y DFIR",
+pageDesc:"Rafa Moreno — Ciberseguridad: Blue Team, análisis forense y hacking ético.",
+ogTitle:"Rafa Moreno | Ciberseguridad, Blue Team y DFIR",
+ogDesc:"Blue Team, análisis forense, hacking ético y gestión de vulnerabilidades.",
+navAria:"Navegación principal",terminalAria:"Terminal interactiva",cmdAria:"Comando de la terminal",
 diplomaAria:"Ver diploma del premio académico",
 diplomaAlt:"Diploma al mejor expediente académico en Sistemas Microinformáticos y Redes",
 navAbout:"Sobre mí",navExpertise:"Especialización",navProjects:"Proyectos",navCerts:"Certificaciones",navExperience:"Experiencia",navContact:"Contacto",
-eyebrow:"CIBERSEGURIDAD · CLOUD · INFRAESTRUCTURA",
-heroTitle:'Protegiendo la nube.<br><em>Asegurando lo que importa.</em>',
-heroLead:"Soy Rafa Moreno, estudiante de informática enfocado en ciberseguridad, infraestructura cloud y gestión de vulnerabilidades. Combino conocimientos de desarrollo de software y sistemas para comprender, construir y proteger entornos digitales.",
-viewProjects:"Ver proyectos ↗",contactMe:"Contactar",
-heroLocation:"⌖ Córdoba, España",
-termFocus1:"seguridad-cloud · gestión-de-vulnerabilidades",termFocus2:"blue-team · seguridad-de-contenedores",
-termHint:'Escribe "help" para explorar',
-statCloud:"Seguridad Cloud",
+eyebrow:"CIBERSEGURIDAD · BLUE TEAM · DFIR · HACKING ÉTICO",
+heroTitle:'Detectar. Investigar.<br><em>Proteger.</em>',
+heroLead:"Soy Rafa Moreno, perfil junior en ciberseguridad centrado en Blue Team, análisis forense y hacking ético, con una base sólida en sistemas y desarrollo full stack. Me gusta entender cómo funciona un ataque para detectarlo, investigarlo y frenarlo.",
+viewProjects:"Ver proyectos ↗",contactMe:"Contactar",heroLocation:"⌖ Córdoba, España",
+termFocus1:"blue-team · dfir · respuesta-a-incidentes",termFocus2:"hacking-ético · osint · gestión-de-vulnerabilidades",
+termHint:'Escribe "help" para explorar',statBlue:"Blue Team y DFIR",
 aboutK:"01 / SOBRE MÍ",aboutTitle:"Mentalidad técnica, enfocada en la seguridad.",
-aboutSub:"Mi trayectoria conecta desarrollo de software, administración de sistemas y tecnologías cloud con una especialización creciente en ciberseguridad.",
-aboutText:"<p>Estudio Ingeniería Informática en la UNED y curso la Especialización en Ciberseguridad en Entornos de las Tecnologías de la Información. Anteriormente completé los ciclos de Desarrollo de Aplicaciones Multiplataforma (DAM) y Sistemas Microinformáticos y Redes (SMR).</p><p>Me interesan especialmente la seguridad cloud, la gestión de vulnerabilidades, el análisis de riesgos y la protección de infraestructuras. Me gusta comprender cómo funcionan los sistemas de extremo a extremo: desde el código y los procesos de despliegue hasta los servicios cloud y sus controles de seguridad.</p><p>Durante mis prácticas en Cleverbyte, Evernes y la Diputación de Córdoba he participado en proyectos de desarrollo, automatización, administración de sistemas y tareas relacionadas con la seguridad, incluyendo el Esquema Nacional de Seguridad (ENS).</p>",
+aboutSub:"Mi trayectoria conecta administración de sistemas, desarrollo de software y cloud con una especialización creciente en seguridad defensiva y ofensiva.",
+aboutText:"<p>Estudio Ingeniería Informática en la UNED y el Máster de FP en Ciberseguridad en Entornos de las TI en el IES Trassierra, donde trabajo respuesta a incidentes, análisis forense, hacking ético, puesta en producción segura y normativa de ciberseguridad. Antes completé los ciclos de Desarrollo de Aplicaciones Multiplataforma (DAM) y Sistemas Microinformáticos y Redes (SMR).</p><p>Me atrae especialmente el Blue Team y el DFIR: analizar imágenes de memoria, rastrear código inyectado y persistencia, extraer indicadores de compromiso y reconstruir cómo se desarrolló un ataque. Lo complemento con hacking ético (PTES), OSINT y gestión de vulnerabilidades.</p><p>En mis prácticas en Cleverbyte, Evernes y la Diputación de Córdoba he trabajado en desarrollo, automatización y administración de sistemas, incluyendo la implantación del Esquema Nacional de Seguridad (ENS) y la gestión del RGPD. También reporto vulnerabilidades en HackerOne y Bugcrowd y participo en CTFs.</p>",
 highlights:"DATOS DESTACADOS",awardTitle:"Premio al mejor expediente — SMR",
 awardDesc:"Reconocimiento al mejor expediente académico en Sistemas Microinformáticos y Redes.",
+bugTitle:"Divulgación de vulnerabilidades",
+bugDesc:"Dos reportes resueltos en el VDP de Vodafone y uno a NASA · HackerOne y Bugcrowd",
+ctfDesc:"Competición nacional de ciberseguridad · Universidad de Córdoba",
 studyTitle:"Grado en Ingeniería Informática",studyDate:"UNED · 2026 — Actualidad",
-cyberTitle:"Especialización en Ciberseguridad",
-cyberDesc:"Ciberseguridad en entornos de TI · 2026 — Actualidad",
-expertK:"02 / ESPECIALIZACIÓN",
-expertTitle:"Áreas de especialización",
-expertSub:"Combinación de plataformas de seguridad, infraestructura cloud, desarrollo y automatización.",
-cloudTitle:"Seguridad Cloud",vulnTitle:"Gestión de Vulnerabilidades",blueTitle:"Blue Team y EDR",
-containerTitle:"Seguridad de Contenedores",appTitle:"Seguridad de Aplicaciones",devTitle:"Desarrollo y Automatización",
-tagRemediation:"Remediación",tagHunting:"Caza de amenazas",tagIR:"Respuesta a incidentes",
-cloudDesc:"Infraestructura cloud, postura de seguridad y arquitectura segura en servicios AWS.",
-vulnDesc:"Descubrimiento, evaluación, priorización de riesgos y procesos de remediación.",
-blueDesc:"Seguridad defensiva, monitorización de endpoints e investigación de amenazas.",
-containerDesc:"Seguridad de imágenes, registros de contenedores y cargas de trabajo Kubernetes.",
-appDesc:"Seguridad de aplicaciones web y APIs, escaneo y desarrollo seguro.",
-devDesc:"Desarrollo de aplicaciones, automatización de infraestructura y despliegues reproducibles.",
-projectsK:"03 / TRABAJOS DESTACADOS",
-projectsTitle:"Proyectos y trabajo técnico",
-projectsSub:"Una selección de proyectos que demuestra experiencia en despliegues cloud, ingeniería de software y aprendizaje práctico en ciberseguridad.",
-projCloud:"Infraestructura cloud",projCyber:"Ciberseguridad",projFull:"Full stack · IA",
-tagLabs:"Laboratorios de seguridad",tagResearch:"Investigación",
-linkDesc:"Infraestructura desplegada en AWS mediante ECS Fargate, RDS, Redis y SQS, aprovisionada con Terraform.",
-writeDesc:"Espacio de documentación técnica, laboratorios de seguridad, análisis de vulnerabilidades y aprendizaje práctico.",
-skillDesc:"Plataforma full stack para intercambio de habilidades con matching mediante IA, likes mutuos y chat en tiempo real, junto con aplicación móvil Flutter.",
-viewGithub:"Ver en GitHub ↗",repoLink:"Ver repositorio ↗",viewGithub2:"Ver en GitHub ↗",
-projectNote:"Los enlaces de proyectos apuntan actualmente al perfil o repositorio público de GitHub. Añade los repositorios específicos y diagramas técnicos antes de publicar.",
-certK:"04 / CREDENCIALES",
-certTitle:"Certificaciones y formación",
-certSub:"Formación especializada en seguridad cloud, seguridad de aplicaciones, protección de endpoints y gestión de vulnerabilidades.",
+expertK:"02 / ESPECIALIZACIÓN",expertTitle:"Áreas de especialización",
+expertSub:"Seguridad defensiva y ofensiva, respaldada por sistemas, cloud y desarrollo.",
+blueTitle:"Blue Team y SOC",
+blueDesc:"Monitorización con SIEM, triaje y escalado de alertas por niveles del SOC, conceptos de detección (EDR, XDR, NDR, SOAR) y respuesta a incidentes según NIST SP 800-61.",
+dfirTitle:"Análisis forense (DFIR)",
+dfirDesc:"Adquisición de evidencias con cadena de custodia, análisis de memoria, triaje de malware y extracción de indicadores de compromiso.",
+hackTitle:"Hacking ético y OSINT",
+hackDesc:"Pentesting siguiendo PTES: reconocimiento pasivo y activo, enumeración, modelado de amenazas y análisis de vulnerabilidades en laboratorios aislados.",
+vulnTitle:"Gestión de vulnerabilidades",
+vulnDesc:"Descubrimiento, evaluación y priorización de vulnerabilidades, además de análisis de la cadena de suministro de software con SBOM.",
+cloudTitle:"Seguridad cloud y contenedores",
+cloudDesc:"Arquitectura segura en AWS, infraestructura como código y seguridad de contenedores.",
+devTitle:"Sistemas y desarrollo",
+devDesc:"Administración de Windows Server, Active Directory y Linux, automatización y aplicaciones full stack.",
+projectsK:"03 / TRABAJOS DESTACADOS",projectsTitle:"Proyectos y trabajo técnico",
+projectsSub:"Trabajo práctico en seguridad: laboratorios del máster, reportes de bug bounty y proyectos personales.",
+projForensic:"Análisis forense",memTitle:"Forense de memoria en Windows",
+memDesc:"Investigación completa de una imagen RAM de Windows XP: código inyectado en varios procesos (malfind), PDFs maliciosos recuperados con Foremost y detectados con YARA y VirusTotal, persistencia en Winlogon\\Userinit e indicadores de C2. Integridad de la evidencia verificada con SHA-256.",
+projPentest:"Hacking ético",labTitle:"Laboratorio de pentesting",
+labDesc:"Laboratorio aislado en VirtualBox con Kali y Metasploitable 2: escaneo de red con Nmap/Zenmap y análisis de vulnerabilidades con OpenVAS, con informe comparativo OpenVAS vs. Nessus.",
+projBounty:"Bug bounty",bountyTitle:"Reportes de vulnerabilidades",
+bountyDesc:"Divulgación responsable en HackerOne y Bugcrowd: dos reportes resueltos en el VDP de Vodafone (interfaz interna expuesta) y uno informativo a NASA. Invitado a dos programas privados.",
+viewH1:"Ver perfil de HackerOne ↗",
+projSupply:"Cadena de suministro",dtTitle:"Dependency-Track y SBOM",
+dtDesc:"Dependency-Track desplegado con Docker Compose para analizar SBOM CycloneDX generados con GitHub CLI, identificando componentes vulnerables en proyectos open source.",
+projCloud:"Infraestructura cloud",
+linkDesc:"Acortador de URLs desplegado en AWS con ECS Fargate, RDS, Redis y SQS, aprovisionado con Terraform y desplegado con GitHub Actions.",
+projFull:"Full stack · IA",
+skillDesc:"Plataforma full stack de intercambio de habilidades con matching mediante IA, likes mutuos y chat en tiempo real, junto con app móvil Flutter.",
+viewGithub:"Ver en GitHub ↗",viewGithub2:"Ver en GitHub ↗",
+certK:"04 / CREDENCIALES",certTitle:"Certificaciones y formación",
+certSub:"Formación centrada en Blue Team, SIEM, gestión de vulnerabilidades, cloud y seguridad de aplicaciones.",
 awsCourse:"Udemy · Curso preparatorio (no es la certificación oficial de AWS)",
 aptisDate:"British Council · Dic 2025",
-expK:"05 / TRAYECTORIA",
-expTitle:"Experiencia y formación académica",workTitle:"Experiencia",
-dateClever:"Mar 2026 — May 2026 · Prácticas",
-dateEvernes:"Feb 2025 — Mar 2025 · Prácticas",
-dateDip:"Mar 2024 — Jun 2024 · Prácticas",
-cleverDesc:"Desarrollo de aplicaciones con IA e integraciones WordPress, automatización de la instalación de antivirus en endpoints mediante PowerShell y colaboración en tareas de ENS, RGPD y seguridad de aplicaciones.",
-evernesDesc:"WordPress, Divi y WooCommerce.",
+expK:"05 / TRAYECTORIA",expTitle:"Experiencia y formación académica",workTitle:"Experiencia",
+dateClever:"Mar 2026 — May 2026 · Prácticas",dateEvernes:"Feb 2025 — Mar 2025 · Prácticas",dateDip:"Mar 2024 — Jun 2024 · Prácticas",
+cleverDesc:"Desarrollo de un agente de IA conversacional de cero a producción (Python, FastAPI, Groq/LLaMA) y un plugin de WordPress con chatbot de IA. Implantación del ENS, identificación de una vulnerabilidad, gestión del RGPD, configuración de CORS y seguridad, y automatización con PowerShell de la instalación silenciosa de Sophos.",
+evernesDesc:"Tienda online con WordPress, Divi y WooCommerce.",
 dipTitle:"Diputación de Córdoba",
-dipDesc:"Administración de WordPress, gestión de redes sociales y Microsoft Office.",
+dipDesc:"Administración de WordPress, redes sociales con Meta Business Suite y Microsoft Office.",
 educationTitle:"Formación",degree:"Grado en Ingeniería Informática",
 dateUned:"Oct 2026 — Actualidad",dateTrass:"Sep 2026 — Actualidad",
-specialty:"Curso de Especialización en Ciberseguridad en Entornos de las TI",
-damTitle:"Desarrollo de Aplicaciones Multiplataforma",smrTitle:"Sistemas Microinformáticos y Redes",
-damDate:"Formación anterior",smrDate:"Formación anterior",
-smrAward:"Premio al mejor expediente académico",
+specialty:"Máster de FP en Ciberseguridad en Entornos de las TI: Incidentes de Ciberseguridad, Bastionado de Redes y Sistemas, Puesta en Producción Segura, Análisis Forense Informático, Hacking Ético, Normativa de Ciberseguridad",
+damTitle:"Desarrollo de Aplicaciones Multiplataforma",damDate:"CES Lope de Vega · 2024 — 2026",
+damDesc:"Grado Superior (DAM) · Nota 8,38",
+smrTitle:"Sistemas Microinformáticos y Redes",smrDate:"CES Lope de Vega · 2022 — 2024",
+smrAward:"Nota 8,7 · Premio al mejor expediente académico",
 contactK:"06 / CONTACTO",contactTitle:"Hablemos.",
-contactSub:"Abierto a oportunidades junior en ciberseguridad, seguridad cloud y gestión de vulnerabilidades.",
-emailMe:"Escríbeme ↗",
-rights:"Desarrollado con curiosidad y mentalidad de seguridad.",
-footLocation:"Córdoba, España",footContact:"Contacto",
-t:{
-  help:"comandos: whoami · skills · projects · contact · clear",
-  whoami:"Rafa Moreno — Ciberseguridad y Seguridad Cloud",
-  skills:"AWS · Qualys · Docker · Kubernetes · Terraform · Linux · Python · Java",
-  projects:"LinkTrack · Security Writeups · SkillSwap",
-  contact:"rafamorenoo2004@gmail.com",
-  notFound:"Comando no encontrado. Escribe help."
-}
-}
+contactSub:"Abierto a oportunidades junior en ciberseguridad: Blue Team / SOC, DFIR, pentesting y gestión de vulnerabilidades.",
+emailMe:"Escríbeme ↗",rights:"Desarrollado con curiosidad y mentalidad de seguridad.",
+footLocation:"Córdoba, España",footContact:"Contacto"
+};
+const T={
+en:{help:"commands: whoami · skills · projects · contact · clear",
+    whoami:"Rafa Moreno — Cybersecurity, Blue Team & DFIR",
+    skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
+    projects:"Memory forensics · Pentesting lab · Bug bounty · Dependency-Track · LinkTrack · SkillSwap",
+    contact:"rafamorenoo2004@gmail.com",notFound:"Command not found. Type help."},
+es:{help:"comandos: whoami · skills · projects · contact · clear",
+    whoami:"Rafa Moreno — Ciberseguridad, Blue Team y DFIR",
+    skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
+    projects:"Forense de memoria · Lab de pentesting · Bug bounty · Dependency-Track · LinkTrack · SkillSwap",
+    contact:"rafamorenoo2004@gmail.com",notFound:"Comando no encontrado. Escribe help."}
 };
 
-let lang="en";
+// Captura del inglés desde el HTML
+const en={
+  pageTitle:document.title,
+  pageDesc:document.querySelector('meta[name="description"]').content,
+  ogTitle:document.querySelector('meta[property="og:title"]').content,
+  ogDesc:document.querySelector('meta[property="og:description"]').content
+};
+document.querySelectorAll("[data-i]").forEach(el=>en[el.dataset.i]=el.textContent);
+document.querySelectorAll("[data-html]").forEach(el=>en[el.dataset.html]=el.innerHTML);
+document.querySelectorAll("[data-aria]").forEach(el=>en[el.dataset.aria]=el.getAttribute("aria-label"));
+document.querySelectorAll("[data-alt]").forEach(el=>en[el.dataset.alt]=el.getAttribute("alt"));
+const copy={en,es};
 
+let lang="en";
 function setLang(next){
   lang=next;
   const c=copy[next];
   document.documentElement.lang=next;
   document.getElementById("lang").textContent=next==="en"?"ES":"EN";
-
   document.title=c.pageTitle;
   document.querySelector('meta[name="description"]').setAttribute("content",c.pageDesc);
   document.querySelector('meta[property="og:title"]').setAttribute("content",c.ogTitle);
   document.querySelector('meta[property="og:description"]').setAttribute("content",c.ogDesc);
-
-  document.querySelectorAll("[data-i]").forEach(el=>{
-    const k=el.dataset.i;
-    if(c[k])el.textContent=c[k];
-  });
-
-  document.querySelectorAll("[data-html]").forEach(el=>{
-    const k=el.dataset.html;
-    if(c[k])el.innerHTML=c[k];
-  });
-
-  document.querySelectorAll("[data-aria]").forEach(el=>{
-    const k=el.dataset.aria;
-    if(c[k])el.setAttribute("aria-label",c[k]);
-  });
-
-  document.querySelectorAll("[data-alt]").forEach(el=>{
-    const k=el.dataset.alt;
-    if(c[k])el.setAttribute("alt",c[k]);
-  });
-
-  // Limpia la salida de la terminal al cambiar de idioma
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=c[el.dataset.i];if(v)el.textContent=v});
+  document.querySelectorAll("[data-html]").forEach(el=>{const v=c[el.dataset.html];if(v)el.innerHTML=v});
+  document.querySelectorAll("[data-aria]").forEach(el=>{const v=c[el.dataset.aria];if(v)el.setAttribute("aria-label",v)});
+  document.querySelectorAll("[data-alt]").forEach(el=>{const v=c[el.dataset.alt];if(v)el.setAttribute("alt",v)});
   document.getElementById("output").textContent="";
 }
-
-document.getElementById("lang").addEventListener("click",()=>{
-  setLang(lang==="en"?"es":"en");
-});
-
-setLang("en");
+document.getElementById("lang").addEventListener("click",()=>setLang(lang==="en"?"es":"en"));
 document.getElementById("year").textContent=new Date().getFullYear();
 
-const cmd=document.getElementById("cmd");
-const out=document.getElementById("output");
-
+const cmd=document.getElementById("cmd"),out=document.getElementById("output");
 cmd.addEventListener("keydown",e=>{
   if(e.key!=="Enter")return;
-
-  const v=cmd.value.trim().toLowerCase();
-  const t=copy[lang].t;
-
-  const responses={
-    help:t.help,
-    whoami:t.whoami,
-    skills:t.skills,
-    projects:t.projects,
-    contact:t.contact,
-    clear:""
-  };
-
-  out.textContent=responses[v]??t.notFound;
-  if(v==="clear")out.textContent="";
+  const v=cmd.value.trim().toLowerCase(),t=T[lang];
+  out.textContent=v==="clear"?"":(t[v]&&v!=="notFound"?t[v]:t.notFound);
   cmd.value="";
 });
 </script>
