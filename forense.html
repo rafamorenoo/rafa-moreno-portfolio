@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Windows XP memory forensics case by Rafa Moreno: method, evidence, IoCs and MITRE ATT&CK mapping.">
+<title>Windows memory forensics case — Rafa Moreno</title>
+<style>
+:root{--bg:#080d18;--line:#20314a;--text:#e8f0fc;--muted:#9aabc2;--blue:#5b8cff;--cyan:#54d6e8;--green:#73dfb0;--max:1040px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 75% -10%,#142c4b 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+.nav{position:sticky;top:0;z-index:20;background:#080d18dc;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:850;letter-spacing:.06em;font-size:17px}
+.brand span{color:var(--cyan)}
+.links{display:flex;gap:18px;align-items:center;color:var(--muted);font-size:13px}
+.links a:hover{color:var(--cyan)}
+.lang{border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--text);padding:7px 12px;cursor:pointer;font:inherit;font-size:12px}
+.kicker{color:var(--cyan);font-size:11px;letter-spacing:.18em;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(36px,5.5vw,60px);line-height:1.06;letter-spacing:-.05em;margin:16px 0 18px}
+.heading{font-size:clamp(26px,3.5vw,36px);letter-spacing:-.04em;line-height:1.15;margin:10px 0 14px}
+.lead{font-size:18px;color:#b6c5d9;max-width:760px}
+.hero{padding:70px 0 50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid #263c57;background:#122139;color:#a9c8e9;border-radius:6px;padding:5px 10px;font:11px ui-monospace,Menlo,monospace}
+.section{padding:56px 0;border-top:1px solid #ffffff0d}
+.sub{color:var(--muted);max-width:720px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{border:1px solid var(--line);background:linear-gradient(145deg,#101b2d,#0c1422);border-radius:13px;padding:21px;min-width:0}
+.card .num{color:var(--cyan);font-size:10px;letter-spacing:.12em;font-weight:800}
+.card h3{font-size:17px;margin:8px 0 10px}
+.card p{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+pre{margin:0;background:#07101d;border:1px solid #1b2c44;border-radius:8px;padding:11px 13px;font:12px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;color:#9fe8d6;overflow-x:auto}
+code{font:12px ui-monospace,Menlo,monospace;color:#9fe8d6;overflow-wrap:anywhere}
+figure{margin:0 0 22px}
+figure img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+figcaption{font-size:12px;color:var(--muted);margin-top:8px}
+.tw{overflow-x:auto;margin:0 0 26px;border:1px solid var(--line);border-radius:11px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:13px;background:#0d1727}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{color:var(--cyan);font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:#101c30}
+td{color:#c3d1e4}
+ul.limits{padding-left:20px;color:#b5c3d6;max-width:760px}
+ul.limits li{margin:0 0 10px}
+.btn{display:inline-flex;padding:11px 17px;border-radius:9px;font-weight:750;font-size:13px;border:1px solid var(--line);margin-top:20px}
+.btn:hover{border-color:var(--cyan);color:var(--cyan)}
+.footer{padding:28px 0;color:#71839b;font-size:11px;border-top:1px solid #ffffff0d}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.links a{display:none}.hero{padding:50px 0 30px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="index.html">RAFA MORENO<span>.</span></a>
+  <nav class="links" aria-label="Main navigation" data-aria="navAria">
+    <a href="index.html#projects" data-i="back">← Portfolio</a>
+    <button class="lang" id="lang">ES</button>
+  </nav>
+</div></header>
+
+<main>
+<section class="wrap hero">
+  <div class="kicker" data-i="kick">CASE REPORT · DFIR</div>
+  <h1 data-i="title">Windows XP memory forensics</h1>
+  <p class="lead" data-i="lead">Analysis of a RAM image (casoRAMV.vmem) from a compromised Windows XP SP2 machine, done with Volatility 2.6.1 during my master’s degree. The evidence points to a malicious PDF as the probable entry vector, code injected into several processes and persistence through Winlogon.</p>
+  <div class="chips"><span class="chip">Volatility 2.6.1</span><span class="chip">WinXPSP2x86</span><span class="chip">Foremost</span><span class="chip">YARA</span><span class="chip">VirusTotal</span></div>
+</section>
+
+<section class="section"><div class="wrap">
+  <div class="kicker" data-i="k1">01 / METHOD</div>
+  <h2 class="heading" data-i="h1">Investigation steps</h2>
+  <p class="sub" data-i="s1">Each step lists the commands I used and what they showed.</p>
+  <div class="grid">
+    <article class="card"><div class="num">01</div><h3 data-i="t1">Evidence integrity</h3>
+      <pre>sha256sum casoRAMV.vmem</pre>
+      <p data-i="f1">Hash recorded before the analysis:</p><code>1b9bd5c614cb3726cd048eb5f094e81389e56c888424b8b7affb41694e7caad8</code></article>
+    <article class="card"><div class="num">02</div><h3 data-i="t2">Profile</h3>
+      <pre>vol.py -f casoRAMV.vmem imageinfo
+vol.py -f casoRAMV.vmem kdbgscan</pre>
+      <p data-i="f2">imageinfo suggested SP2 and SP3. kdbgscan settled it: WinXPSP2x86 (32-bit, 27 processes).</p></article>
+    <article class="card"><div class="num">03</div><h3 data-i="t3">Processes and network</h3>
+      <pre>vol.py -f casoRAMV.vmem --profile=WinXPSP2x86 connections
+vol.py -f casoRAMV.vmem --profile=WinXPSP2x86 cmdline</pre>
+      <p data-i="f3">Local IP 192.168.0.176. Firefox (PID 888) and Acrobat Reader (PID 1752) contact 212[.]150[.]164[.]203; svchost.exe (PID 880) talks to 193[.]104[.]22[.]71.</p></article>
+    <article class="card"><div class="num">04</div><h3 data-i="t4">Code injection</h3>
+      <pre>vol.py -f casoRAMV.vmem --profile=WinXPSP2x86 malfind -p 888 -D malfind_dump</pre>
+      <p data-i="f4">Private RWX regions starting with the MZ header in firefox.exe, AcroRd32.exe, explorer.exe and svchost.exe. Not listed as loaded modules in dlllist.</p></article>
+    <article class="card"><div class="num">05</div><h3 data-i="t5">Malicious PDF</h3>
+      <pre>vol.py ... memdump -p 888,1752,1756 -D volcado
+foremost -t pdf -i volcado/1752.dmp -o pdf-1752
+sha256sum pdf-*/pdf/*.pdf
+yara -r yaraPDF.yar pdf-1752/pdf</pre>
+      <p data-i="f5">17 PDFs carved, 4 unique. One, with embedded JavaScript, was detected by 35 of 61 engines on VirusTotal (Pdfka, CVE-2008-2992).</p></article>
+    <article class="card"><div class="num">06</div><h3 data-i="t6">C2 and persistence</h3>
+      <pre>vol.py ... memdump -p 880 -D volcado
+strings -a volcado/880.dmp | grep -i "193.104.22.71"
+vol.py ... printkey -K "Microsoft\Windows NT\CurrentVersion\Winlogon"</pre>
+      <p data-i="f6">Repeated requests to hxxp://193[.]104[.]22[.]71/~produkt/9j856f_4m9y8urb.php. The Userinit value also launches sdra64.exe at every logon.</p></article>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="kicker" data-i="k2">02 / EVIDENCE</div>
+  <h2 class="heading" data-i="h2">Screenshots from the analysis</h2>
+  <figure><img src="assets/forense/malfind.jpg" alt="malfind output on firefox.exe, PID 888: RWX region starting with MZ" data-alt="alt1" loading="lazy"><figcaption data-i="c1">malfind on firefox.exe (PID 888): private RWX region with an MZ header.</figcaption></figure>
+  <figure><img src="assets/forense/printkey.jpg" alt="printkey output on Winlogon: Userinit value extended with sdra64.exe" data-alt="alt2" loading="lazy"><figcaption data-i="c2">printkey on Winlogon: Userinit also launches sdra64.exe.</figcaption></figure>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="kicker" data-i="k3">03 / INDICATORS</div>
+  <h2 class="heading" data-i="h3">Indicators of compromise</h2>
+  <div class="tw"><table>
+    <tr><th data-i="th1">Type</th><th data-i="th2">Indicator</th><th data-i="th3">Context</th></tr>
+    <tr><td>IP</td><td><code>193[.]104[.]22[.]71</code></td><td data-i="i1">svchost.exe (PID 880), port 80</td></tr>
+    <tr><td>URL</td><td><code>hxxp://193[.]104[.]22[.]71/~produkt/9j856f_4m9y8urb.php</code></td><td data-i="i2">Found in svchost.exe memory</td></tr>
+    <tr><td>IP</td><td><code>212[.]150[.]164[.]203</code></td><td data-i="i3">Contacted by firefox.exe and AcroRd32.exe. Reputation still to be verified</td></tr>
+    <tr><td>SHA-256</td><td><code>0bd1a5731f70dbf77c03e09822e2b3d68a4f25064baff7371f281410114fc936</code></td><td data-i="i4">PDF with JavaScript. 35/61 on VirusTotal, Pdfka, CVE-2008-2992</td></tr>
+    <tr><td data-i="i5t">File</td><td><code>C:\WINDOWS\system32\sdra64.exe</code></td><td data-i="i5">Not a Windows component. Probably Zeus/Zbot, not confirmed with the sample</td></tr>
+    <tr><td data-i="i6t">Registry</td><td><code>Winlogon\Userinit</code></td><td data-i="i6">Value extended to run sdra64.exe at logon</td></tr>
+  </table></div>
+
+  <div class="kicker" data-i="k4">MITRE ATT&amp;CK</div>
+  <h2 class="heading" data-i="h4">Technique mapping</h2>
+  <div class="tw"><table>
+    <tr><th data-i="ta1">Tactic</th><th data-i="ta2">Technique</th><th data-i="ta3">Evidence</th></tr>
+    <tr><td data-i="a1t">Execution</td><td>T1203 Exploitation for Client Execution</td><td data-i="a1">PDF exploiting CVE-2008-2992 (probable vector)</td></tr>
+    <tr><td data-i="a2t">Defense Evasion</td><td>T1055 Process Injection</td><td data-i="a2">MZ header in RWX regions of four processes</td></tr>
+    <tr><td data-i="a3t">Persistence</td><td>T1547.004 Winlogon Helper DLL</td><td data-i="a3">Modified Userinit value</td></tr>
+    <tr><td data-i="a4t">Command and Control</td><td>T1071.001 Web Protocols</td><td data-i="a4">HTTP requests to a public IP address</td></tr>
+  </table></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="kicker" data-i="k5">04 / LIMITS</div>
+  <h2 class="heading" data-i="h5">What I could not confirm</h2>
+  <ul class="limits">
+    <li data-i="l1">The malware family: sdra64.exe is widely documented as Zeus/Zbot, but the file itself was not recovered, so this is based on name and behaviour.</li>
+    <li data-i="l2">The initial vector: the malicious PDF is the most likely entry point, but the memory image does not prove how it reached the machine.</li>
+    <li data-i="l3">The reputation of 212.150.164.203: it still needs to be checked against threat intelligence sources.</li>
+  </ul>
+  <a class="btn" href="index.html#projects" data-i="back2">← Back to projects</a>
+</div></section>
+</main>
+
+<footer class="footer"><div class="wrap">© <span id="year"></span> Rafa Moreno · <span data-i="note">Academic lab case. The image and IoCs come from a training exercise.</span></div></footer>
+
+<script>
+const es={
+pageTitle:"Caso de forense de memoria en Windows — Rafa Moreno",
+navAria:"Navegación principal",back:"← Portfolio",
+kick:"INFORME DE CASO · DFIR",title:"Forense de memoria en Windows XP",
+lead:"Análisis de una imagen RAM (casoRAMV.vmem) de un equipo Windows XP SP2 comprometido, realizado con Volatility 2.6.1 durante el máster. La evidencia apunta a un PDF malicioso como vector de entrada probable, código inyectado en varios procesos y persistencia mediante Winlogon.",
+k1:"01 / MÉTODO",h1:"Pasos de la investigación",s1:"Cada paso indica los comandos que usé y lo que mostraron.",
+t1:"Integridad de la evidencia",f1:"Hash registrado antes del análisis:",
+t2:"Perfil",f2:"imageinfo sugirió SP2 y SP3. kdbgscan lo resolvió: WinXPSP2x86 (32 bits, 27 procesos).",
+t3:"Procesos y red",f3:"IP local 192.168.0.176. Firefox (PID 888) y Acrobat Reader (PID 1752) contactan con 212[.]150[.]164[.]203; svchost.exe (PID 880) se comunica con 193[.]104[.]22[.]71.",
+t4:"Inyección de código",f4:"Regiones privadas RWX con cabecera MZ en firefox.exe, AcroRd32.exe, explorer.exe y svchost.exe. No aparecen como módulos cargados en dlllist.",
+t5:"PDF malicioso",f5:"17 PDFs recuperados, 4 distintos. Uno, con JavaScript embebido, fue detectado por 35 de 61 motores en VirusTotal (Pdfka, CVE-2008-2992).",
+t6:"C2 y persistencia",f6:"Peticiones repetidas a hxxp://193[.]104[.]22[.]71/~produkt/9j856f_4m9y8urb.php. El valor Userinit también lanza sdra64.exe en cada inicio de sesión.",
+k2:"02 / EVIDENCIA",h2:"Capturas del análisis",
+c1:"malfind sobre firefox.exe (PID 888): región privada RWX con cabecera MZ.",
+c2:"printkey sobre Winlogon: Userinit también lanza sdra64.exe.",
+alt1:"Salida de malfind sobre firefox.exe, PID 888: región RWX que empieza por MZ",
+alt2:"Salida de printkey sobre Winlogon: valor Userinit ampliado con sdra64.exe",
+k3:"03 / INDICADORES",h3:"Indicadores de compromiso",
+th1:"Tipo",th2:"Indicador",th3:"Contexto",
+i1:"svchost.exe (PID 880), puerto 80",i2:"Encontrada en la memoria de svchost.exe",
+i3:"Contactada por firefox.exe y AcroRd32.exe. Reputación pendiente de verificar",
+i4:"PDF con JavaScript. 35/61 en VirusTotal, Pdfka, CVE-2008-2992",
+i5t:"Fichero",i5:"No es un componente de Windows. Probable Zeus/Zbot, sin confirmar con la muestra",
+i6t:"Registro",i6:"Valor ampliado para ejecutar sdra64.exe al iniciar sesión",
+k4:"MITRE ATT&CK",h4:"Mapeo de técnicas",ta1:"Táctica",ta2:"Técnica",ta3:"Evidencia",
+a1t:"Ejecución",a1:"PDF que explota CVE-2008-2992 (vector probable)",
+a2t:"Evasión de defensas",a2:"Cabecera MZ en regiones RWX de cuatro procesos",
+a3t:"Persistencia",a3:"Valor Userinit modificado",
+a4t:"Mando y control",a4:"Peticiones HTTP a una IP pública",
+k5:"04 / LÍMITES",h5:"Lo que no pude confirmar",
+l1:"La familia del malware: sdra64.exe está muy documentado como Zeus/Zbot, pero no se recuperó el fichero, así que se basa en el nombre y el comportamiento.",
+l2:"El vector inicial: el PDF malicioso es el punto de entrada más probable, pero la imagen de memoria no demuestra cómo llegó al equipo.",
+l3:"La reputación de 212.150.164.203: falta contrastarla con fuentes de inteligencia de amenazas.",
+back2:"← Volver a proyectos",
+note:"Caso de laboratorio académico. La imagen y los IoC proceden de un ejercicio de formación."
+};
+const en={pageTitle:document.title};
+document.querySelectorAll("[data-i]").forEach(e=>en[e.dataset.i]=e.textContent);
+document.querySelectorAll("[data-aria]").forEach(e=>en[e.dataset.aria]=e.getAttribute("aria-label"));
+document.querySelectorAll("[data-alt]").forEach(e=>en[e.dataset.alt]=e.getAttribute("alt"));
+const copy={en,es};let lang="en";
+function setLang(n){lang=n;const c=copy[n];document.documentElement.lang=n;
+ document.getElementById("lang").textContent=n==="en"?"ES":"EN";document.title=c.pageTitle;
+ document.querySelectorAll("[data-i]").forEach(e=>{const v=c[e.dataset.i];if(v)e.textContent=v});
+ document.querySelectorAll("[data-aria]").forEach(e=>{const v=c[e.dataset.aria];if(v)e.setAttribute("aria-label",v)});
+ document.querySelectorAll("[data-alt]").forEach(e=>{const v=c[e.dataset.alt];if(v)e.setAttribute("alt",v)});}
+document.getElementById("lang").addEventListener("click",()=>setLang(lang==="en"?"es":"en"));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
