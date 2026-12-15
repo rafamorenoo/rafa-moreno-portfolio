@@ -34,7 +34,6 @@ button{font:inherit}
 .links{display:flex;gap:25px;align-items:center;color:var(--muted);font-size:13px}
 .links a:hover,.textlink:hover{color:var(--cyan)}
 .lang{border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--text);padding:7px 12px;cursor:pointer;font-size:12px}
-.menu{display:none;background:none;color:var(--text);border:0;font-size:24px}
 .hero{min-height:660px;display:grid;grid-template-columns:1.12fr .88fr;gap:60px;align-items:center;padding:84px 0 100px}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-size:11px;letter-spacing:.17em;font-weight:800;text-transform:uppercase}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 15px var(--green)}
@@ -110,20 +109,22 @@ h1 em{font-style:normal;color:var(--cyan)}
 .footer{padding:28px 0;color:#71839b;font-size:11px}
 .footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .textlink{color:var(--cyan)}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 @media(max-width:800px){
+  html{scroll-padding-top:112px}
+  .navin{height:auto;flex-wrap:wrap;gap:4px 12px;padding:10px 0 6px}
+  .links{width:100%;overflow-x:auto;white-space:nowrap;gap:18px;padding:4px 0 6px;scrollbar-width:none}
+  .links::-webkit-scrollbar{display:none}
+  .links .lang{flex:0 0 auto;margin-left:auto;position:sticky;right:0}
   .hero{grid-template-columns:1fr;gap:35px;padding:65px 0}
   .hero-card{max-width:600px}
   .aboutgrid{grid-template-columns:1fr;gap:25px}
   .grid{grid-template-columns:repeat(2,1fr)}
-  .links{gap:13px}
-  .links a{display:none}
   .certs{grid-template-columns:1fr}
   .contactbox{align-items:flex-start;flex-direction:column}
 }
 @media(max-width:520px){
   .wrap{width:min(100% - 30px,var(--max))}
-  .navin{height:66px}
-  .links{gap:9px}
   .hero{min-height:auto;padding:58px 0 70px}
   h1{font-size:48px}
   .lead{font-size:16px}
@@ -316,6 +317,7 @@ h1 em{font-style:normal;color:var(--cyan)}
         <h3 data-i="memTitle">Windows memory forensics</h3>
         <p data-i="memDesc">Full investigation of a Windows XP RAM image: injected code in several processes (malfind), malicious PDFs carved with Foremost and flagged by YARA and VirusTotal, persistence in Winlogon\Userinit and C2 indicators. Evidence integrity verified with SHA-256.</p>
         <div class="tags"><span class="tag">Volatility</span><span class="tag">Foremost</span><span class="tag">YARA</span><span class="tag">KAPE</span></div>
+        <a href="forense.html" data-i="viewCase">Read the full case ↗</a>
       </article>
 
       <article class="card project">
@@ -354,6 +356,14 @@ h1 em{font-style:normal;color:var(--cyan)}
         <p data-i="skillDesc">A full-stack skill exchange platform using AI-powered matching, mutual likes and real-time chat, with a Flutter mobile app.</p>
         <div class="tags"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">Flutter</span><span class="tag">JWT</span></div>
         <a href="https://github.com/rafamorenoo/tfg" target="_blank" rel="noreferrer" data-i="viewGithub2">Explore on GitHub ↗</a>
+      </article>
+
+      <article class="card project">
+        <div class="topline"><span data-i="projRecon">Automation</span><span>07</span></div>
+        <h3>Takeover Monitor</h3>
+        <p data-i="takeDesc">Bash tool that runs daily, discovers new subdomains with Subfinder, checks them for possible subdomain takeover with Nuclei and alerts me on Telegram. Rewritten after losing the original script.</p>
+        <div class="tags"><span class="tag">Bash</span><span class="tag">Subfinder</span><span class="tag">Nuclei</span><span class="tag">Telegram</span></div>
+        <a href="https://github.com/rafamorenoo/takeover-monitor" target="_blank" rel="noreferrer" data-i="viewGithub3">Explore on GitHub ↗</a>
       </article>
     </div>
   </div>
@@ -508,6 +518,7 @@ projectsK:"03 / TRABAJOS DESTACADOS",projectsTitle:"Proyectos y trabajo técnico
 projectsSub:"Trabajo práctico en seguridad: laboratorios del máster, reportes de bug bounty y proyectos personales.",
 projForensic:"Análisis forense",memTitle:"Forense de memoria en Windows",
 memDesc:"Investigación completa de una imagen RAM de Windows XP: código inyectado en varios procesos (malfind), PDFs maliciosos recuperados con Foremost y detectados con YARA y VirusTotal, persistencia en Winlogon\\Userinit e indicadores de C2. Integridad de la evidencia verificada con SHA-256.",
+viewCase:"Leer el caso completo ↗",
 projPentest:"Hacking ético",labTitle:"Laboratorio de pentesting",
 labDesc:"Laboratorio aislado en VirtualBox con Kali y Metasploitable 2: escaneo de red con Nmap/Zenmap y análisis de vulnerabilidades con OpenVAS, con informe comparativo OpenVAS vs. Nessus.",
 projBounty:"Bug bounty",bountyTitle:"Reportes de vulnerabilidades",
@@ -519,7 +530,9 @@ projCloud:"Infraestructura cloud",
 linkDesc:"Acortador de URLs desplegado en AWS con ECS Fargate, RDS, Redis y SQS, aprovisionado con Terraform y desplegado con GitHub Actions.",
 projFull:"Full stack · IA",
 skillDesc:"Plataforma full stack de intercambio de habilidades con matching mediante IA, likes mutuos y chat en tiempo real, junto con app móvil Flutter.",
-viewGithub:"Ver en GitHub ↗",viewGithub2:"Ver en GitHub ↗",
+projRecon:"Automatización",
+takeDesc:"Herramienta en Bash que se ejecuta a diario, descubre subdominios nuevos con Subfinder, comprueba un posible subdomain takeover con Nuclei y me avisa por Telegram. Reescrita tras perder el script original.",
+viewGithub:"Ver en GitHub ↗",viewGithub2:"Ver en GitHub ↗",viewGithub3:"Ver en GitHub ↗",
 certK:"04 / CREDENCIALES",certTitle:"Certificaciones y formación",
 certSub:"Formación centrada en Blue Team, SIEM, gestión de vulnerabilidades, cloud y seguridad de aplicaciones.",
 awsCourse:"Udemy · Curso preparatorio (no es la certificación oficial de AWS)",
@@ -546,12 +559,12 @@ const T={
 en:{help:"commands: whoami · skills · projects · contact · clear",
     whoami:"Rafa Moreno — Cybersecurity, Blue Team & DFIR",
     skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
-    projects:"Memory forensics · Pentesting lab · Bug bounty · Dependency-Track · LinkTrack · SkillSwap",
+    projects:"Memory forensics · Pentesting lab · Bug bounty · Dependency-Track · LinkTrack · SkillSwap · Takeover Monitor",
     contact:"rafamorenoo2004@gmail.com",notFound:"Command not found. Type help."},
 es:{help:"comandos: whoami · skills · projects · contact · clear",
     whoami:"Rafa Moreno — Ciberseguridad, Blue Team y DFIR",
     skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
-    projects:"Forense de memoria · Lab de pentesting · Bug bounty · Dependency-Track · LinkTrack · SkillSwap",
+    projects:"Forense de memoria · Lab de pentesting · Bug bounty · Dependency-Track · LinkTrack · SkillSwap · Takeover Monitor",
     contact:"rafamorenoo2004@gmail.com",notFound:"Comando no encontrado. Escribe help."}
 };
 
@@ -591,7 +604,9 @@ const cmd=document.getElementById("cmd"),out=document.getElementById("output");
 cmd.addEventListener("keydown",e=>{
   if(e.key!=="Enter")return;
   const v=cmd.value.trim().toLowerCase(),t=T[lang];
-  out.textContent=v==="clear"?"":(t[v]&&v!=="notFound"?t[v]:t.notFound);
+  // hasOwnProperty evita que "constructor" o "toString" devuelvan código interno
+  const known=Object.prototype.hasOwnProperty.call(t,v)&&v!=="notfound";
+  out.textContent=v==="clear"?"":(known?t[v]:t.notFound);
   cmd.value="";
 });
 </script>
