@@ -338,8 +338,9 @@ h1 em{font-style:normal;color:var(--cyan)}
       <article class="card project">
         <div class="topline"><span data-i="projSupply">Supply chain</span><span>04</span></div>
         <h3 data-i="dtTitle">Dependency-Track & SBOM</h3>
-        <p data-i="dtDesc">Dependency-Track deployed with Docker Compose to analyse CycloneDX SBOMs generated with GitHub CLI, identifying vulnerable components in open source projects.</p>
-        <div class="tags"><span class="tag">Dependency-Track</span><span class="tag">CycloneDX</span><span class="tag">Docker</span></div>
+        <p data-i="dtDesc">Dependency-Track deployed with Docker Compose to analyse CycloneDX SBOMs generated with GitHub CLI. On the open source project openmrs-core it flagged 22 findings (14 high, 8 medium) across 271 components.</p>
+        <div class="tags"><span class="tag">Dependency-Track</span><span class="tag">CycloneDX</span><span class="tag">Docker</span><span class="tag">OSS Index</span></div>
+        <a href="sbom.html" data-i="viewSbom">Read the analysis ↗</a>
       </article>
 
       <article class="card project">
@@ -525,7 +526,8 @@ projBounty:"Bug bounty",bountyTitle:"Reportes de vulnerabilidades",
 bountyDesc:"Divulgación responsable en HackerOne y Bugcrowd: dos reportes resueltos en el VDP de Vodafone (interfaz interna expuesta) y uno informativo a NASA. Invitado a dos programas privados.",
 viewH1:"Ver perfil de HackerOne ↗",
 projSupply:"Cadena de suministro",dtTitle:"Dependency-Track y SBOM",
-dtDesc:"Dependency-Track desplegado con Docker Compose para analizar SBOM CycloneDX generados con GitHub CLI, identificando componentes vulnerables en proyectos open source.",
+dtDesc:"Dependency-Track desplegado con Docker Compose para analizar SBOM CycloneDX generados con GitHub CLI. En el proyecto open source openmrs-core marcó 22 hallazgos (14 altos, 8 medios) en 271 componentes.",
+viewSbom:"Leer el análisis ↗",
 projCloud:"Infraestructura cloud",
 linkDesc:"Acortador de URLs desplegado en AWS con ECS Fargate, RDS, Redis y SQS, aprovisionado con Terraform y desplegado con GitHub Actions.",
 projFull:"Full stack · IA",
