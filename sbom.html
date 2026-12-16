@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Software supply chain analysis by Rafa Moreno: CycloneDX SBOM of openmrs-core analysed with Dependency-Track.">
+<title>SBOM analysis with Dependency-Track — Rafa Moreno</title>
+<style>
+:root{--bg:#080d18;--line:#20314a;--text:#e8f0fc;--muted:#9aabc2;--cyan:#54d6e8;--green:#73dfb0;--max:1040px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 75% -10%,#142c4b 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+.nav{position:sticky;top:0;z-index:20;background:#080d18dc;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:850;letter-spacing:.06em;font-size:17px}
+.brand span{color:var(--cyan)}
+.links{display:flex;gap:18px;align-items:center;color:var(--muted);font-size:13px}
+.links a:hover{color:var(--cyan)}
+.lang{border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--text);padding:7px 12px;cursor:pointer;font:inherit;font-size:12px}
+.kicker{color:var(--cyan);font-size:11px;letter-spacing:.18em;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(34px,5.2vw,58px);line-height:1.06;letter-spacing:-.05em;margin:16px 0 18px}
+.heading{font-size:clamp(26px,3.5vw,36px);letter-spacing:-.04em;line-height:1.15;margin:10px 0 14px}
+.lead{font-size:18px;color:#b6c5d9;max-width:760px}
+.hero{padding:70px 0 50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid #263c57;background:#122139;color:#a9c8e9;border-radius:6px;padding:5px 10px;font:11px ui-monospace,Menlo,monospace}
+.section{padding:56px 0;border-top:1px solid #ffffff0d}
+.sub{color:var(--muted);max-width:720px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{border:1px solid var(--line);background:linear-gradient(145deg,#101b2d,#0c1422);border-radius:13px;padding:21px;min-width:0}
+.card .num{color:var(--cyan);font-size:10px;letter-spacing:.12em;font-weight:800}
+.card h3{font-size:17px;margin:8px 0 10px}
+.card p{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+pre{margin:0;background:#07101d;border:1px solid #1b2c44;border-radius:8px;padding:11px 13px;font:12px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;color:#9fe8d6;overflow-x:auto}
+code{font:12px ui-monospace,Menlo,monospace;color:#9fe8d6;overflow-wrap:anywhere}
+figure{margin:0 0 22px}
+figure img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+figcaption{font-size:12px;color:var(--muted);margin-top:8px}
+.tw{overflow-x:auto;margin:0 0 26px;border:1px solid var(--line);border-radius:11px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:13px;background:#0d1727}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{color:var(--cyan);font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:#101c30}
+td{color:#c3d1e4}
+.sev{font-weight:750}
+.high{color:#ffa94d}.med{color:#ffd43b}
+ul.limits{padding-left:20px;color:#b5c3d6;max-width:760px}
+ul.limits li{margin:0 0 10px}
+.btn{display:inline-flex;padding:11px 17px;border-radius:9px;font-weight:750;font-size:13px;border:1px solid var(--line);margin-top:20px}
+.btn:hover{border-color:var(--cyan);color:var(--cyan)}
+.footer{padding:28px 0;color:#71839b;font-size:11px;border-top:1px solid #ffffff0d}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.links a{display:none}.hero{padding:50px 0 30px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="index.html">RAFA MORENO<span>.</span></a>
+  <nav class="links" aria-label="Main navigation" data-aria="navAria">
+    <a href="index.html#projects" data-i="back">← Portfolio</a>
+    <button class="lang" id="lang">ES</button>
+  </nav>
+</div></header>
+
+<main>
+<section class="wrap hero">
+  <div class="kicker" data-i="kick">SOFTWARE SUPPLY CHAIN · SCA</div>
+  <h1 data-i="title">SBOM analysis with Dependency-Track</h1>
+  <p class="lead" data-i="lead">I generated a CycloneDX SBOM of the open source project openmrs-core, loaded it into a Dependency-Track instance of my own and reviewed the vulnerable components it flagged: 22 findings across 271 components, 14 of them high severity.</p>
+  <div class="chips"><span class="chip">gh sbom</span><span class="chip">CycloneDX 1.4</span><span class="chip">Dependency-Track</span><span class="chip">OSS Index</span><span class="chip">GitHub Advisories</span></div>
+</section>
+
+<section class="section"><div class="wrap">
+  <div class="kicker" data-i="k1">01 / PROCESS</div>
+  <h2 class="heading" data-i="h1">From repository to findings</h2>
+  <p class="sub" data-i="s1">Four steps, with the problems I hit along the way.</p>
+  <div class="grid">
+    <article class="card"><div class="num">01</div><h3 data-i="t1">Generate the SBOM</h3>
+      <pre>gh auth login
+gh extension install advanced-security/gh-sbom
+gh sbom -c -l -r https://github.com/openmrs/openmrs-core.git &gt; sbom.json</pre>
+      <p data-i="f1">On my own repository the command returned “No dependencies found” until I enabled Dependency Graph in its settings. The SBOM downloaded straight from GitHub is not compatible with Dependency-Track, so the CLI extension is needed to get CycloneDX.</p></article>
+    <article class="card"><div class="num">02</div><h3 data-i="t2">Deploy Dependency-Track</h3>
+      <pre>docker-compose up -d</pre>
+      <p data-i="f2">API server and frontend as containers, available at localhost:8080. The default admin account forces a password change on first login.</p></article>
+    <article class="card"><div class="num">03</div><h3 data-i="t3">Import the BOM</h3>
+      <pre>Projects → Create Project → Upload BOM</pre>
+      <p data-i="f3">One project per application, classified as Application. The BOM is parsed into components with their package URLs.</p></article>
+    <article class="card"><div class="num">04</div><h3 data-i="t4">Enable vulnerability sources</h3>
+      <pre>Administration → Analyzers → Sonatype OSS Index
+Administration → Vulnerability Sources → GitHub Advisories</pre>
+      <p data-i="f4">With no sources configured the dashboard showed zero findings. After adding OSS Index (account and API token) and GitHub Advisories (token with no scopes), the analysis returned results.</p></article>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="kicker" data-i="k2">02 / FINDINGS</div>
+  <h2 class="heading" data-i="h2">openmrs-core: vulnerable components</h2>
+  <p class="sub" data-i="s2">Analysis of 8 December 2026: 271 components, 14 high and 8 medium findings, risk score 94. Excerpt of the main ones.</p>
+  <div class="tw"><table>
+    <tr><th data-i="th1">Component</th><th data-i="th2">Version</th><th>CVE</th><th data-i="th3">Severity</th><th data-i="th4">Issue and fix</th></tr>
+    <tr><td>PostgreSQL JDBC</td><td>42.7.14</td><td><code>CVE-2026-134841</code></td><td class="sev high" data-i="hi">High</td><td data-i="r1">Quoted text parsed incorrectly, so data can run as SQL. Update to 42.7.15 or later.</td></tr>
+    <tr><td>PostgreSQL JDBC</td><td>42.7.14</td><td><code>CVE-2026-134842</code></td><td class="sev high" data-i="hi2">High</td><td data-i="r2">Backslashes and quotes in text parameters mishandled: possible SQL injection. Update to 42.7.15 or later.</td></tr>
+    <tr><td>PostgreSQL JDBC</td><td>42.7.14</td><td><code>CVE-2026-134843</code></td><td class="sev high" data-i="hi3">High</td><td data-i="r3">After an exception, leftover data in the buffer can be read as SQL when the connection is reused. Update to 42.7.15 or later.</td></tr>
+    <tr><td>MySQL Connector/J</td><td>9.7.0</td><td><code>CVE-2026-60586</code></td><td class="sev high" data-i="hi4">High</td><td data-i="r4">A low-privileged network attacker could read data reachable through the connector. Use a fixed version when available.</td></tr>
+    <tr><td>Guava</td><td>33.7.2-jre</td><td><code>CVE-2026-118042</code></td><td class="sev high" data-i="hi5">High</td><td data-i="r5">Flagged by OSS Index; I did not analyse this one in detail.</td></tr>
+    <tr><td>Spring Core</td><td>7.0.10</td><td><code>CVE-2026-59418</code></td><td class="sev med" data-i="me">Medium</td><td data-i="r6">Crafted requests to WebFlux applications can exhaust memory and cause denial of service. Update to 7.0.11.</td></tr>
+  </table></div>
+  <figure><img src="assets/sbom/audit.jpg" alt="Dependency-Track audit view for openmrs: 14 high and 8 medium findings, with Guava and MySQL Connector/J at the top" data-alt="alt1" loading="lazy"><figcaption data-i="c1">Audit view for openmrs: 22 findings, 14 high and 8 medium.</figcaption></figure>
+  <figure><img src="assets/sbom/projects.jpg" alt="Project list in Dependency-Track with juiceshop and tfg" data-alt="alt2" loading="lazy"><figcaption data-i="c2">Earlier projects: Juice Shop returned findings; my own TFG returned none.</figcaption></figure>
+  <figure><img src="assets/sbom/openmrs.jpg" alt="openmrs project row with risk score 94" data-alt="alt3" loading="lazy"><figcaption data-i="c3">openmrs-core: CycloneDX 1.4 BOM, risk score 94.</figcaption></figure>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="kicker" data-i="k3">03 / LIMITS</div>
+  <h2 class="heading" data-i="h3">How to read these results</h2>
+  <ul class="limits">
+    <li data-i="l1">A finding means a component version matches an advisory. I did not check whether openmrs-core reaches the vulnerable code, so these are candidates to triage, not confirmed exploitable flaws.</li>
+    <li data-i="l2">A clean result is not proof of a clean project: my TFG returned zero findings across 225 components, which is worth cross-checking with a second tool before relying on it.</li>
+    <li data-i="l3">Results depend on the sources enabled and on the package URLs in the SBOM. Without them, the same BOM showed nothing.</li>
+  </ul>
+  <a class="btn" href="index.html#projects" data-i="back2">← Back to projects</a>
+</div></section>
+</main>
+
+<footer class="footer"><div class="wrap">© <span id="year"></span> Rafa Moreno · <span data-i="note">Academic exercise on a public open source project. Findings are reported as shown by the tool.</span></div></footer>
+
+<script>
+const es={
+pageTitle:"Análisis SBOM con Dependency-Track — Rafa Moreno",
+navAria:"Navegación principal",back:"← Portfolio",
+kick:"CADENA DE SUMINISTRO · SCA",title:"Análisis SBOM con Dependency-Track",
+lead:"Generé un SBOM CycloneDX del proyecto open source openmrs-core, lo cargué en una instancia propia de Dependency-Track y revisé los componentes vulnerables que marcó: 22 hallazgos en 271 componentes, 14 de ellos de gravedad alta.",
+k1:"01 / PROCESO",h1:"Del repositorio a los hallazgos",s1:"Cuatro pasos, con los problemas que encontré por el camino.",
+t1:"Generar el SBOM",f1:"En mi propio repositorio el comando devolvía «No dependencies found» hasta que activé Dependency Graph en sus ajustes. El SBOM que se descarga directamente de GitHub no es compatible con Dependency-Track, por eso hace falta la extensión de la CLI para obtener CycloneDX.",
+t2:"Desplegar Dependency-Track",f2:"Servidor API y frontend en contenedores, disponibles en localhost:8080. La cuenta admin por defecto obliga a cambiar la contraseña en el primer inicio de sesión.",
+t3:"Importar el BOM",f3:"Un proyecto por aplicación, clasificado como Application. El BOM se descompone en componentes con sus package URL.",
+t4:"Activar las fuentes de vulnerabilidades",f4:"Sin fuentes configuradas el panel mostraba cero hallazgos. Tras añadir OSS Index (cuenta y token de API) y GitHub Advisories (token sin permisos), el análisis devolvió resultados.",
+k2:"02 / HALLAZGOS",h2:"openmrs-core: componentes vulnerables",
+s2:"Análisis del 8 de diciembre de 2026: 271 componentes, 14 hallazgos altos y 8 medios, puntuación de riesgo 94. Extracto de los principales.",
+th1:"Componente",th2:"Versión",th3:"Gravedad",th4:"Problema y solución",
+hi:"Alta",hi2:"Alta",hi3:"Alta",hi4:"Alta",hi5:"Alta",me:"Media",
+r1:"Texto entrecomillado interpretado incorrectamente, de modo que datos pueden ejecutarse como SQL. Actualizar a 42.7.15 o superior.",
+r2:"Barras invertidas y comillas mal gestionadas en parámetros de texto: posible inyección SQL. Actualizar a 42.7.15 o superior.",
+r3:"Tras una excepción, datos residuales en el búfer pueden leerse como SQL al reutilizar la conexión. Actualizar a 42.7.15 o superior.",
+r4:"Un atacante en red con pocos privilegios podría leer datos accesibles mediante el conector. Usar una versión corregida cuando esté disponible.",
+r5:"Marcado por OSS Index; no lo analicé en detalle.",
+r6:"Peticiones manipuladas a aplicaciones WebFlux pueden agotar la memoria y causar denegación de servicio. Actualizar a 7.0.11.",
+alt1:"Vista de auditoría de Dependency-Track para openmrs: 14 hallazgos altos y 8 medios, con Guava y MySQL Connector/J al principio",
+alt2:"Lista de proyectos de Dependency-Track con juiceshop y tfg",
+alt3:"Fila del proyecto openmrs con puntuación de riesgo 94",
+c1:"Vista de auditoría de openmrs: 22 hallazgos, 14 altos y 8 medios.",
+c2:"Proyectos anteriores: Juice Shop devolvió hallazgos; mi propio TFG, ninguno.",
+c3:"openmrs-core: BOM CycloneDX 1.4, puntuación de riesgo 94.",
+k3:"03 / LÍMITES",h3:"Cómo leer estos resultados",
+l1:"Un hallazgo significa que la versión de un componente coincide con un aviso. No comprobé si openmrs-core llega al código vulnerable, así que son candidatos a revisar, no fallos confirmados como explotables.",
+l2:"Un resultado limpio no demuestra que el proyecto lo esté: mi TFG devolvió cero hallazgos en 225 componentes, algo que conviene contrastar con una segunda herramienta antes de fiarse.",
+l3:"Los resultados dependen de las fuentes activadas y de las package URL del SBOM. Sin ellas, el mismo BOM no mostraba nada.",
+back2:"← Volver a proyectos",
+note:"Ejercicio académico sobre un proyecto open source público. Los hallazgos se indican tal como los muestra la herramienta."
+};
+const en={pageTitle:document.title};
+document.querySelectorAll("[data-i]").forEach(e=>en[e.dataset.i]=e.textContent);
+document.querySelectorAll("[data-aria]").forEach(e=>en[e.dataset.aria]=e.getAttribute("aria-label"));
+document.querySelectorAll("[data-alt]").forEach(e=>en[e.dataset.alt]=e.getAttribute("alt"));
+const copy={en,es};let lang="en";
+function setLang(n){lang=n;const c=copy[n];document.documentElement.lang=n;
+ document.getElementById("lang").textContent=n==="en"?"ES":"EN";document.title=c.pageTitle;
+ document.querySelectorAll("[data-i]").forEach(e=>{const v=c[e.dataset.i];if(v)e.textContent=v});
+ document.querySelectorAll("[data-aria]").forEach(e=>{const v=c[e.dataset.aria];if(v)e.setAttribute("aria-label",v)});
+ document.querySelectorAll("[data-alt]").forEach(e=>{const v=c[e.dataset.alt];if(v)e.setAttribute("alt",v)});}
+document.getElementById("lang").addEventListener("click",()=>setLang(lang==="en"?"es":"en"));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
