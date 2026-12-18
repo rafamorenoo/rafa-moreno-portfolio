@@ -4,67 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080d18">
-<meta name="description" content="0x469345 — Cybersecurity: DFIR, vulnerability research and security automation.">
-<meta property="og:title" content="0x469345 | Cybersecurity, DFIR & Offensive Security">
+<meta name="description" content="Rafa Moreno (0x469345) — Cybersecurity: DFIR, vulnerability research and security automation.">
+<link rel="canonical" href="https://rafa-moreno.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rafa-moreno.vercel.app/">
+<meta property="og:image" content="https://rafa-moreno.vercel.app/assets/avatar.png">
+<meta property="og:title" content="Rafa Moreno | Cybersecurity, DFIR & Offensive Security">
 <meta property="og:description" content="Digital forensics, vulnerability research, offensive security and security automation.">
-<title>0x469345 — Cybersecurity, DFIR & Offensive Security</title>
-
+<meta name="twitter:card" content="summary">
+<title>Rafa Moreno — Cybersecurity, DFIR & Offensive Security</title>
 <link rel="icon" type="image/png" href="assets/avatar.png">
 <style>
-:root{
-  --bg:#080d18;--panel:#0e1728;--panel2:#111e33;
-  --line:#20314a;--text:#e8f0fc;--muted:#9aabc2;
-  --blue:#5b8cff;--cyan:#54d6e8;--green:#73dfb0;
-  --max:1120px
-}
+:root{--bg:#080d18;--panel:#0e1728;--line:#20314a;--text:#e8f0fc;--muted:#9aabc2;--blue:#5b8cff;--cyan:#54d6e8;--green:#73dfb0;--violet:#a66bff;--max:1120px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:86px}
-body{
-  margin:0;
-  background:radial-gradient(ellipse at 75% -10%,#142c4b 0,transparent 36%),var(--bg);
-  color:var(--text);
-  font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif
-}
+body{margin:0;background:radial-gradient(ellipse at 75% -10%,#142c4b 0,transparent 36%),radial-gradient(ellipse at 0 30%,#2a1750 0,transparent 30%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:inherit;text-decoration:none}
 button{font:inherit}
 .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
 .nav{position:sticky;top:0;z-index:20;background:#080d18dc;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
 .navin{height:76px;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:10px;font:700 17px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em}
+.brand{display:flex;align-items:center;gap:10px;font:700 17px ui-monospace,SFMono-Regular,Menlo,monospace}
 .brand img{width:34px;height:34px;border-radius:50%;border:1px solid #29405d}
-.brand span{color:var(--cyan)}
-.links{display:flex;gap:25px;align-items:center;color:var(--muted);font-size:13px}
+.brand span{color:var(--violet)}
+.links{display:flex;gap:22px;align-items:center;color:var(--muted);font-size:13px}
+.links a{padding:4px 0;border-bottom:2px solid transparent}
 .links a:hover,.textlink:hover{color:var(--cyan)}
+.links a.on{color:var(--text);border-color:var(--violet)}
 .lang{border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--text);padding:7px 12px;cursor:pointer;font-size:12px}
-.hero{min-height:660px;display:grid;grid-template-columns:1.12fr .88fr;gap:60px;align-items:center;padding:84px 0 100px}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-size:11px;letter-spacing:.17em;font-weight:800;text-transform:uppercase}
+.hero{min-height:660px;display:grid;grid-template-columns:1.12fr .88fr;gap:60px;align-items:center;padding:70px 0 90px}
+.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid #2f5a49;background:#73dfb014;color:var(--green);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 15px var(--green)}
-h1{font-size:clamp(45px,6vw,76px);line-height:1.04;letter-spacing:-.055em;margin:22px 0 24px;max-width:700px}
-h1 em{font-style:normal;color:var(--cyan)}
+.eyebrow{margin-top:20px;color:var(--cyan);font-size:12px;letter-spacing:.12em;font-weight:700}
+h1{font-size:clamp(45px,6vw,76px);line-height:1.04;letter-spacing:-.055em;margin:16px 0 24px;max-width:700px}
+h1 em{font-style:normal;color:var(--violet)}
 .lead{font-size:18px;color:#b6c5d9;max-width:630px;line-height:1.75}
 .actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:9px;font-weight:750;font-size:13px;border:1px solid var(--line);transition:.2s}
-.btn.primary{background:linear-gradient(110deg,#3675ef,#22a9c4);border:0;color:#fff;box-shadow:0 10px 35px #277ed52b}
-.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}
-.meta{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:12px}
-.meta span{display:flex;align-items:center;gap:7px}
-.hero-card{border:1px solid #29405d;background:linear-gradient(145deg,#14243bdb,#0b1423);border-radius:18px;padding:25px;box-shadow:0 30px 100px #0006;position:relative;overflow:hidden}
-.hero-card:before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:#2d8dff18;filter:blur(30px);right:-100px;top:-100px}
-.terminal-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:18px;color:var(--muted);font-size:11px}
-.lights{display:flex;gap:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:linear-gradient(110deg,#6a4bf0,#22a9c4);border:0;color:#fff;box-shadow:0 10px 35px #6a4bf02b}
+.btn:hover{transform:translateY(-2px);border-color:var(--violet)}
+.meta{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+.hero-card{border:1px solid #3a3c6d;background:linear-gradient(145deg,#161f3cdb,#0b1423);border-radius:18px;padding:25px;box-shadow:0 30px 100px #0006,0 0 60px #a66bff1f;position:relative;overflow:hidden}
+.avatar{display:block;object-fit:cover;width:150px;height:150px;border-radius:50%;border:2px solid #4a3f86;box-shadow:0 0 50px #a66bff66,0 0 14px #73dfb044;margin:0 auto 20px}
+.terminal-top{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:14px;color:var(--muted);font-size:12px}
+.lights{display:flex;gap:6px;align-items:center}
 .lights i{width:7px;height:7px;border-radius:50%;background:#52647d}
-.terminal{font:12px/2.1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#b8c9df}
-.terminal .prompt{color:var(--green)}
-.terminal .value{color:var(--cyan)}
-.terminal .dim{color:#71839d}
+.terminal{font:13px/1.9 ui-monospace,SFMono-Regular,Menlo,monospace;color:#b8c9df}
+.prompt{color:var(--green)}
+.value{color:var(--cyan)}
+.dim{color:#8496b0}
 .terminal input{background:transparent;border:0;outline:0;color:#fff;width:60%;font:inherit}
 .terminal-line{display:flex;gap:7px}
-.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:22px}
-.stat{background:#ffffff06;border:1px solid #ffffff10;border-radius:10px;padding:13px}
-.stat b{display:block;font-size:13px}
-.stat small{color:var(--muted);font-size:10px}
+#output{white-space:pre-line}
+.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+.stat{background:#ffffff06;border:1px solid #ffffff10;border-radius:10px;padding:12px}
+.stat b{display:block;font-size:14px}
+.stat small{color:var(--muted);font-size:12px}
 .section{padding:92px 0;border-top:1px solid #ffffff0d}
-.kicker{color:var(--cyan);font-size:11px;letter-spacing:.18em;font-weight:800;text-transform:uppercase}
+.kicker{color:var(--cyan);font-size:12px;letter-spacing:.14em;font-weight:700}
 .heading{font-size:clamp(30px,4vw,43px);letter-spacing:-.04em;line-height:1.15;margin:10px 0 14px}
 .sub{color:var(--muted);max-width:720px;margin:0 0 35px}
 .aboutgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px}
@@ -73,567 +70,426 @@ h1 em{font-style:normal;color:var(--cyan)}
 .award{display:flex;gap:13px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
 .award:last-child{border:0}
 .award .ico{font-size:20px}
-.award b{font-size:13px;display:block}
-.award small{color:var(--muted);font-size:11px}
+.award b{font-size:14px;display:block}
+.award small{color:var(--muted);font-size:12px}
 .award-content{display:flex;align-items:center;gap:14px;min-width:0}
-.award-image{width:105px;height:125px;flex:0 0 105px;object-fit:cover;object-position:center;border:1px solid #29405d;border-radius:8px;cursor:zoom-in;transition:transform .2s,border-color .2s}
-.award-image:hover{transform:scale(1.04);border-color:var(--cyan)}
-.avatar{display:block;width:112px;height:112px;border-radius:50%;border:2px solid #29405d;box-shadow:0 0 40px #5b4bff40;margin-bottom:22px}
+.award-image{width:105px;height:125px;flex:0 0 105px;object-fit:cover;border:1px solid #29405d;border-radius:8px;cursor:zoom-in;transition:transform .2s,border-color .2s}
+.award-image:hover{transform:scale(1.04);border-color:var(--violet)}
 .award-image.wide{width:150px;height:78px;flex-basis:150px}
-.award-info{min-width:0}
-.award-info b{display:block;font-size:13px}
-.award-info small{display:block;color:var(--muted);font-size:11px;margin-top:5px}
+.award-info small{display:block;margin-top:5px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .card{border:1px solid var(--line);background:linear-gradient(145deg,#101b2d,#0c1422);border-radius:13px;padding:21px;transition:.22s}
-.card:hover{transform:translateY(-4px);border-color:#3d83b8;box-shadow:0 15px 40px #0003}
-.cardicon{font-size:22px;margin-bottom:14px}
+.card:hover{transform:translateY(-4px);border-color:#7a5bd0}
+.cardicon{font-size:22px;margin-bottom:14px;color:var(--violet)}
 .card h3{font-size:16px;margin:0 0 7px}
-.card p{font-size:13px;color:var(--muted);margin:0}
+.card p{font-size:14px;color:var(--muted);margin:0}
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
-.tag{border:1px solid #263c57;background:#122139;color:#a9c8e9;border-radius:5px;padding:4px 8px;font-size:10px}
+.tag{border:1px solid #263c57;background:#122139;color:#a9c8e9;border-radius:5px;padding:4px 8px;font-size:12px}
 .project{display:flex;flex-direction:column;min-height:250px}
-.project .topline{display:flex;justify-content:space-between;align-items:center;color:var(--cyan);font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.topline{display:flex;justify-content:space-between;color:var(--cyan);font-size:12px;letter-spacing:.06em;font-weight:700}
 .project h3{font-size:20px;margin:18px 0 7px}
 .project p{flex:1}
-.project a{font-size:12px;color:var(--cyan);font-weight:750;margin-top:20px}
+.project a{font-size:13px;color:var(--cyan);font-weight:700;margin-top:20px}
+.subhead{font-size:15px;color:var(--violet);margin:28px 0 12px}
+.subhead:first-of-type{margin-top:0}
 .certs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .cert{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);background:#0d1727;border-radius:11px;padding:17px}
-.certmark{width:38px;height:38px;flex:0 0 38px;border-radius:9px;display:grid;place-items:center;background:#183458;color:#78c9f4;font-weight:900;font-size:11px}
-.cert b{display:block;font-size:13px}
-.cert small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.certmark{width:38px;height:38px;flex:0 0 38px;border-radius:9px;display:grid;place-items:center;background:#183458;color:#78c9f4;font-weight:800;font-size:12px}
+.cert b{display:block;font-size:14px}
+.cert small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
 .timeline{border-left:1px solid #2b4968;margin-left:7px;padding-left:25px}
 .item{position:relative;padding:0 0 25px}
 .item:before{content:"";position:absolute;left:-31px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #54d6e81a}
 .item h3{margin:0;font-size:15px}
-.item .date{color:var(--cyan);font-size:11px}
-.item p{color:var(--muted);font-size:13px;margin:5px 0}
-.contactbox{border:1px solid #2b4b6a;border-radius:17px;padding:34px;background:radial-gradient(ellipse at 100% 0,#17466a55,transparent 55%),#0d1727;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.date{color:var(--cyan);font-size:12px}
+.item p{color:var(--muted);font-size:14px;margin:5px 0}
+.contactbox{border:1px solid #3b3f78;border-radius:17px;padding:34px;background:radial-gradient(ellipse at 100% 0,#4a2d8a55,transparent 55%),#0d1727;display:flex;justify-content:space-between;align-items:center;gap:30px}
 .contactbox h2{font-size:32px;line-height:1.2;margin:8px 0}
 .contactbox p{color:var(--muted);margin:0}
-.footer{padding:28px 0;color:#71839b;font-size:11px}
+.footer{padding:28px 0;color:#8496b0;font-size:12px}
 .footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .textlink{color:var(--cyan)}
-:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.card:hover,.btn:hover,.award-image:hover{transform:none}}
 @media(max-width:800px){
-  html{scroll-padding-top:112px}
-  .navin{height:auto;flex-wrap:wrap;gap:4px 12px;padding:10px 0 6px}
-  .links{width:100%;overflow-x:auto;white-space:nowrap;gap:18px;padding:4px 0 6px;scrollbar-width:none}
-  .links::-webkit-scrollbar{display:none}
-  .links .lang{flex:0 0 auto;margin-left:auto;position:sticky;right:0}
-  .hero{grid-template-columns:1fr;gap:35px;padding:65px 0}
-  .hero-card{max-width:600px}
-  .aboutgrid{grid-template-columns:1fr;gap:25px}
-  .grid{grid-template-columns:repeat(2,1fr)}
-  .certs{grid-template-columns:1fr}
-  .contactbox{align-items:flex-start;flex-direction:column}
+html{scroll-padding-top:112px}
+.navin{height:auto;flex-wrap:wrap;gap:4px 12px;padding:10px 0 6px}
+.links{width:100%;overflow-x:auto;white-space:nowrap;gap:18px;padding:4px 0 6px;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links .lang{flex:0 0 auto;margin-left:auto;position:sticky;right:0}
+.hero{grid-template-columns:1fr;gap:35px;padding:55px 0}
+.hero-card{max-width:600px}
+.aboutgrid{grid-template-columns:1fr;gap:25px}
+.grid{grid-template-columns:repeat(2,1fr)}
+.certs{grid-template-columns:1fr}
+.contactbox{align-items:flex-start;flex-direction:column}
 }
 @media(max-width:520px){
-  .wrap{width:min(100% - 30px,var(--max))}
-  .hero{min-height:auto;padding:58px 0 70px}
-  h1{font-size:48px}
-  .lead{font-size:16px}
-  .section{padding:70px 0}
-  .grid{grid-template-columns:1fr}
-  .contactbox{padding:24px}
-  .contactbox h2{font-size:27px}
-  .meta{gap:12px}
-  .award-image{width:85px;height:110px;flex-basis:85px}
-  .award-image.wide{width:120px;height:63px;flex-basis:120px}
-  .award-content{gap:11px}
+.wrap{width:min(100% - 30px,var(--max))}
+.hero{min-height:auto;padding:48px 0 70px}
+h1{font-size:46px}
+.lead{font-size:16px}
+.section{padding:70px 0}
+.grid{grid-template-columns:1fr}
+.contactbox{padding:24px}
+.contactbox h2{font-size:27px}
+.award-image{width:85px;height:110px;flex-basis:85px}
+.award-image.wide{width:120px;height:63px;flex-basis:120px}
 }
 </style>
 </head>
-
 <body>
 <header class="nav">
-  <div class="wrap navin">
-    <a class="brand" href="#home"><img src="assets/avatar.png" alt="" width="34" height="34">0x469345<span>.</span></a>
-    <nav class="links" aria-label="Main navigation" data-aria="navAria">
-      <a href="#about" data-i="navAbout">About</a>
-      <a href="#expertise" data-i="navExpertise">Expertise</a>
-      <a href="#projects" data-i="navProjects">Projects</a>
-      <a href="#certifications" data-i="navCerts">Certifications</a>
-      <a href="#experience" data-i="navExperience">Experience</a>
-      <a href="#contact" data-i="navContact">Contact</a>
-      <button class="lang" id="lang">ES</button>
-    </nav>
-  </div>
+<div class="wrap navin">
+<a class="brand" href="#home"><img src="assets/avatar.png" alt="" width="34" height="34">Rafa Moreno<span>.</span></a>
+<nav class="links" aria-label="Main navigation" data-aria="navAria">
+<a href="#about" data-i="navAbout">About</a>
+<a href="#expertise" data-i="navExpertise">Expertise</a>
+<a href="#projects" data-i="navProjects">Projects</a>
+<a href="#certifications" data-i="navCerts">Certifications</a>
+<a href="#experience" data-i="navExperience">Experience</a>
+<a href="#contact" data-i="navContact">Contact</a>
+<button class="lang" id="lang" aria-label="Change language">ES</button>
+</nav>
+</div>
 </header>
 
 <main id="home">
-
 <section class="wrap hero">
-  <div>
-    <img class="avatar" src="assets/avatar.png" width="112" height="112" alt="Avatar of 0x469345: a stitched burlap scarecrow ghost with glowing green eyes in a dark computer lab" data-alt="avatarAlt">
-    <div class="eyebrow"><span class="dot"></span><span data-i="eyebrow">CYBERSECURITY · DFIR · OFFENSIVE SECURITY · AUTOMATION</span></div>
-    <h1 data-html="heroTitle">Every system<br>leaves <em>traces.</em></h1>
-    <p class="lead" data-i="heroLead">Vulnerability research, memory forensics and security automation. Notes, tools and write-ups from the lab.</p>
-    <div class="actions">
-      <a class="btn primary" href="#projects" data-i="viewProjects">Explore projects ↗</a>
-      <a class="btn" href="mailto:rafamorenoo2004@gmail.com" data-i="contactMe">Get in touch</a>
-    </div>
-    <div class="meta">
-      <span data-i="heroLocation">⌖ Córdoba, Spain</span>
-      <span>◈ Volatility · QRadar · Qualys · Nmap</span>
-    </div>
-  </div>
+<div>
+<span class="badge"><span class="dot"></span><span data-i="open">Open to junior roles · Blue Team, DFIR, pentesting</span></span>
+<div class="eyebrow" data-i="eyebrow">Cybersecurity · DFIR · Offensive security · Automation</div>
+<h1 data-html="heroTitle">Every system<br>leaves <em>traces.</em></h1>
+<p class="lead" data-i="heroLead">Vulnerability research, memory forensics and security automation. Notes, tools and write-ups from the lab.</p>
+<div class="actions">
+<a class="btn primary" href="assets/CV_Rafa_Moreno.pdf" download data-i="cv">Download CV (PDF)</a>
+<a class="btn" href="#projects" data-i="viewProjects">Explore projects</a>
+<a class="btn" href="#contact" data-i="contactMe">Get in touch</a>
+</div>
+<div class="meta"><span data-i="heroLocation">Córdoba, Spain</span><span>Volatility · QRadar · Qualys · Nmap</span></div>
+</div>
 
-  <div class="hero-card">
-    <div class="terminal-top"><span>0x469345@portfolio:~</span><span class="lights"><i></i><i></i><i></i></span></div>
-    <div class="terminal" aria-label="Interactive terminal" data-aria="terminalAria">
-      <div><span class="prompt">$</span> whoami</div>
-      <div class="value">0x469345</div>
-      <div><span class="prompt">$</span> focus --areas</div>
-      <div class="value" data-i="termFocus1">dfir · detection · incident-response</div>
-      <div class="value" data-i="termFocus2">offensive-security · osint · vuln-management</div>
-      <div><span class="prompt">$</span> stack --core</div>
-      <div class="value">Kali / Volatility / QRadar / Qualys / AWS</div>
-      <div class="dim" data-i="termHint">Type "help" to explore</div>
-      <div class="terminal-line">
-        <span class="prompt">$</span>
-        <input id="cmd" aria-label="Terminal command" data-aria="cmdAria" autocomplete="off" spellcheck="false" placeholder="help">
-        <span class="prompt">▌</span>
-      </div>
-      <div id="output" class="value" aria-live="polite"></div>
-    </div>
-    <div class="statgrid">
-      <div class="stat"><b data-i="statBlue">DFIR & Detection</b><small>QRadar · Volatility · YARA</small></div>
-      <div class="stat"><b>Qualys</b><small>VMDR · TotalCloud · EDR</small></div>
-    </div>
-  </div>
+<div class="hero-card">
+<img class="avatar" src="assets/foto.jpg" width="150" height="150" alt="Photo of Rafa Moreno smiling, with the sea behind him" data-alt="avatarAlt">
+<div class="terminal-top"><span>rafa@portfolio:~</span><span class="lights"><i></i><i></i><i></i></span></div>
+<div class="terminal" aria-label="Interactive terminal" data-aria="terminalAria">
+<div><span class="prompt">$</span> whoami</div>
+<div class="value">Rafa Moreno (aka 0x469345)</div>
+<div><span class="prompt">$</span> focus --areas</div>
+<div class="value" data-i="termFocus1">dfir · detection · incident-response</div>
+<div class="value" data-i="termFocus2">offensive-security · osint · vuln-management</div>
+<div class="dim" data-i="termHint">Type "help" to explore (Tab completes, ↑↓ history)</div>
+<div class="terminal-line"><span class="prompt">$</span>
+<input id="cmd" aria-label="Terminal command" data-aria="cmdAria" autocomplete="off" spellcheck="false" placeholder="help" data-ph="ph"></div>
+<div id="output" class="value" aria-live="polite"></div>
+</div>
+<div class="statgrid">
+<div class="stat"><b data-i="st1">2 resolved reports</b><small>Vodafone VDP · HackerOne</small></div>
+<div class="stat"><b data-i="st2">4 valid reports in 2026</b><small>HackerOne Hai Replay</small></div>
+<div class="stat"><b>Al-Zahira CTF 2026</b><small data-i="st3">University of Córdoba</small></div>
+<div class="stat"><b data-i="st4">5 Qualys credentials</b><small>VMDR · TotalCloud · EDR</small></div>
+</div>
+</div>
 </section>
 
 <section class="section" id="about">
-  <div class="wrap">
-    <div class="kicker" data-i="aboutK">01 / ABOUT</div>
-    <h2 class="heading" data-i="aboutTitle">A technical mindset, focused on security.</h2>
-    <p class="sub" data-i="aboutSub">My background connects systems administration, software development and cloud with a growing specialization in defensive and offensive security.</p>
-
-    <div class="aboutgrid">
-      <div class="abouttext" data-html="aboutText">
-        <p>I’m studying Computer Engineering at UNED and the Vocational Master’s in Cybersecurity in IT Environments at IES Trassierra, covering incident response, forensics, ethical hacking, secure deployment and cybersecurity regulation. Before that, I completed vocational training in Multiplatform Application Development (DAM) and Microcomputer Systems and Networks (SMR).</p>
-        <p>I’m especially drawn to DFIR and detection work: analysing memory images, tracing injected code and persistence, extracting indicators of compromise and reconstructing how an attack unfolded. I complement it with offensive security (PTES), OSINT and vulnerability management.</p>
-        <p>In my internships at Cleverbyte, Evernes and the Córdoba Provincial Council I worked on development, automation and web administration, including implementing Spain’s National Security Framework (ENS) and handling GDPR. I also report vulnerabilities on HackerOne and Bugcrowd and play CTFs.</p>
-      </div>
-
-      <aside class="highlight">
-        <div class="kicker" data-i="highlights">HIGHLIGHTS</div>
-
-        <div class="award">
-          <div class="award-content">
-            <a href="assets/certifications/smr-award.jpg" target="_blank" rel="noreferrer" aria-label="View academic award diploma" data-aria="diplomaAria">
-              <img class="award-image" src="assets/certifications/smr-award.jpg" alt="Diploma for the best academic record in Microcomputer Systems and Networks" data-alt="diplomaAlt" loading="lazy">
-            </a>
-            <div class="award-info">
-              <b data-i="awardTitle">Top academic record — SMR</b>
-              <small data-i="awardDesc">Award for best academic record in Microcomputer Systems and Networks.</small>
-            </div>
-          </div>
-        </div>
-
-        <div class="award">
-          <div class="ico">🐞</div>
-          <div>
-            <b data-i="bugTitle">Vulnerability disclosure</b>
-            <small data-i="bugDesc">Two resolved reports in Vodafone’s VDP · HackerOne</small>
-          </div>
-        </div>
-
-        <div class="award">
-          <div class="award-content">
-            <a href="assets/hackerone/hai-replay-2026.jpg" target="_blank" rel="noreferrer" aria-label="View HackerOne yearly recap" data-aria="replayAria">
-              <img class="award-image wide" src="assets/hackerone/hai-replay-2026.jpg" alt="HackerOne Hai Replay 2026: 4 valid reports across 3 programs" data-alt="replayAlt" loading="lazy">
-            </a>
-            <div class="award-info">
-              <b data-i="replayTitle">HackerOne Hai Replay 2026</b>
-              <small data-i="replayDesc">4 valid reports across 3 programs in 2026, per HackerOne’s yearly recap.</small>
-            </div>
-          </div>
-        </div>
-
-        <div class="award">
-          <div class="ico">🚩</div>
-          <div>
-            <b>Al-Zahira CTF 2026</b>
-            <small data-i="ctfDesc">National cybersecurity competition · University of Córdoba</small>
-          </div>
-        </div>
-
-        <div class="award">
-          <div class="ico">🎓</div>
-          <div>
-            <b data-i="studyTitle">Computer Engineering</b>
-            <small data-i="studyDate">UNED · 2026 — Present</small>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
+<div class="wrap">
+<div class="kicker" data-i="aboutK">About</div>
+<h2 class="heading" data-i="aboutTitle">A technical mindset, focused on security.</h2>
+<p class="sub" data-i="aboutSub">My background connects systems administration, software development and cloud with a growing specialization in defensive and offensive security.</p>
+<div class="aboutgrid">
+<div class="abouttext" data-html="aboutText">
+<p>I’m studying Computer Engineering at UNED and the Vocational Master’s in Cybersecurity in IT Environments at IES Trassierra, covering incident response, forensics, ethical hacking, secure deployment and cybersecurity regulation. Before that, I completed vocational training in Multiplatform Application Development (DAM) and Microcomputer Systems and Networks (SMR).</p>
+<p>I’m especially drawn to DFIR and detection work: analysing memory images, tracing injected code and persistence, extracting indicators of compromise and reconstructing how an attack unfolded. I complement it with offensive security (PTES), OSINT and vulnerability management.</p>
+<p>In my internships at Cleverbyte, Evernes and the Córdoba Provincial Council I worked on development, automation and web administration, including implementing Spain’s National Security Framework (ENS) and handling GDPR. I also report vulnerabilities on HackerOne and Bugcrowd and play CTFs.</p>
+</div>
+<aside class="highlight">
+<div class="kicker" data-i="highlights">Highlights</div>
+<div class="award"><div class="award-content">
+<a href="assets/certifications/smr-award.jpg" target="_blank" rel="noreferrer" aria-label="View academic award diploma" data-aria="diplomaAria"><img class="award-image" src="assets/certifications/smr-award.jpg" width="105" height="125" alt="Diploma for the best academic record in Microcomputer Systems and Networks" data-alt="diplomaAlt" loading="lazy"></a>
+<div class="award-info"><b data-i="awardTitle">Top academic record — SMR</b><small data-i="awardDesc">Award for best academic record in Microcomputer Systems and Networks.</small></div>
+</div></div>
+<div class="award"><div class="award-content">
+<a href="assets/hackerone/hai-replay-2026.jpg" target="_blank" rel="noreferrer" aria-label="View HackerOne yearly recap" data-aria="replayAria"><img class="award-image wide" src="assets/hackerone/hai-replay-2026.jpg" width="150" height="78" alt="HackerOne Hai Replay 2026: 4 valid reports across 3 programs" data-alt="replayAlt" loading="lazy"></a>
+<div class="award-info"><b data-i="replayTitle">HackerOne Hai Replay 2026</b><small data-i="replayDesc">4 valid reports across 3 programs in 2026, per HackerOne’s yearly recap.</small></div>
+</div></div>
+<div class="award"><div class="ico">🎓</div><div><b data-i="studyTitle">Computer Engineering</b><small data-i="studyDate">UNED · 2026 — Present</small></div></div>
+</aside>
+</div>
+</div>
 </section>
 
 <section class="section" id="expertise">
-  <div class="wrap">
-    <div class="kicker" data-i="expertK">02 / EXPERTISE</div>
-    <h2 class="heading" data-i="expertTitle">Areas I work with</h2>
-    <p class="sub" data-i="expertSub">Defensive and offensive security, backed by systems, cloud and development skills.</p>
-
-    <div class="grid">
-      <article class="card">
-        <div class="cardicon">⌁</div>
-        <h3 data-i="blueTitle">Detection & SOC</h3>
-        <p data-i="blueDesc">SIEM monitoring, alert triage and escalation across SOC tiers, detection concepts (EDR, XDR, NDR, SOAR) and incident response following NIST SP 800-61.</p>
-        <div class="tags"><span class="tag">IBM QRadar</span><span class="tag">MITRE ATT&CK</span><span class="tag">Sigma</span><span class="tag">STIX/TAXII</span></div>
-      </article>
-
-      <article class="card">
-        <div class="cardicon">◉</div>
-        <h3 data-i="dfirTitle">Digital Forensics (DFIR)</h3>
-        <p data-i="dfirDesc">Evidence acquisition with chain of custody, memory analysis, malware triage and extraction of indicators of compromise.</p>
-        <div class="tags"><span class="tag">Volatility</span><span class="tag">KAPE</span><span class="tag">Foremost</span><span class="tag">YARA</span></div>
-      </article>
-
-      <article class="card">
-        <div class="cardicon">⌖</div>
-        <h3 data-i="hackTitle">Offensive Security & OSINT</h3>
-        <p data-i="hackDesc">Pentesting following PTES: passive and active reconnaissance, enumeration, threat modelling and vulnerability analysis in isolated labs.</p>
-        <div class="tags"><span class="tag">Kali</span><span class="tag">Nmap</span><span class="tag">Burp Suite</span><span class="tag">Metasploit</span><span class="tag">Shodan</span><span class="tag">Maltego</span></div>
-      </article>
-
-      <article class="card">
-        <div class="cardicon">◈</div>
-        <h3 data-i="vulnTitle">Vulnerability Management</h3>
-        <p data-i="vulnDesc">Discovery, assessment and prioritization of vulnerabilities, plus software supply chain analysis with SBOMs.</p>
-        <div class="tags"><span class="tag">Qualys VMDR</span><span class="tag">OpenVAS</span><span class="tag">Nessus</span><span class="tag">Dependency-Track</span></div>
-      </article>
-
-      <article class="card">
-        <div class="cardicon">☁</div>
-        <h3 data-i="cloudTitle">Cloud & Container Security</h3>
-        <p data-i="cloudDesc">Secure cloud architecture on AWS, infrastructure as code and container security considerations.</p>
-        <div class="tags"><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">Qualys TotalCloud</span><span class="tag">KCS</span></div>
-      </article>
-
-      <article class="card">
-        <div class="cardicon">⚙</div>
-        <h3 data-i="devTitle">Systems & Development</h3>
-        <p data-i="devDesc">Windows Server, Active Directory and Linux administration, automation, and full-stack applications.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">PowerShell</span><span class="tag">GitHub Actions</span></div>
-      </article>
-    </div>
-  </div>
+<div class="wrap">
+<div class="kicker" data-i="expertK">Expertise</div>
+<h2 class="heading" data-i="expertTitle">Areas I work with</h2>
+<p class="sub" data-i="expertSub">Defensive and offensive security, backed by systems, cloud and development skills.</p>
+<div class="grid">
+<article class="card"><div class="cardicon">⌁</div><h3 data-i="blueTitle">Detection & SOC</h3><p data-i="blueDesc">SIEM monitoring, alert triage and escalation across SOC tiers, detection concepts (EDR, XDR, NDR, SOAR) and incident response following NIST SP 800-61.</p><div class="tags"><span class="tag">IBM QRadar</span><span class="tag">MITRE ATT&CK</span><span class="tag">Sigma</span><span class="tag">STIX/TAXII</span></div></article>
+<article class="card"><div class="cardicon">◉</div><h3 data-i="dfirTitle">Digital Forensics (DFIR)</h3><p data-i="dfirDesc">Evidence acquisition with chain of custody, memory analysis, malware triage and extraction of indicators of compromise.</p><div class="tags"><span class="tag">Volatility</span><span class="tag">KAPE</span><span class="tag">Foremost</span><span class="tag">YARA</span></div></article>
+<article class="card"><div class="cardicon">⌖</div><h3 data-i="hackTitle">Offensive Security & OSINT</h3><p data-i="hackDesc">Pentesting following PTES: passive and active reconnaissance, enumeration, threat modelling and vulnerability analysis in isolated labs.</p><div class="tags"><span class="tag">Kali</span><span class="tag">Nmap</span><span class="tag">Burp Suite</span><span class="tag">Metasploit</span><span class="tag">Shodan</span><span class="tag">Maltego</span></div></article>
+<article class="card"><div class="cardicon">◈</div><h3 data-i="vulnTitle">Vulnerability Management</h3><p data-i="vulnDesc">Discovery, assessment and prioritization of vulnerabilities, plus software supply chain analysis with SBOMs.</p><div class="tags"><span class="tag">Qualys VMDR</span><span class="tag">OpenVAS</span><span class="tag">Nessus</span><span class="tag">Dependency-Track</span></div></article>
+<article class="card"><div class="cardicon">☁</div><h3 data-i="cloudTitle">Cloud & Container Security</h3><p data-i="cloudDesc">Secure cloud architecture on AWS, infrastructure as code and container security considerations.</p><div class="tags"><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">Qualys TotalCloud</span></div></article>
+<article class="card"><div class="cardicon">⚙</div><h3 data-i="devTitle">Systems & Development</h3><p data-i="devDesc">Windows Server, Active Directory and Linux administration, automation, and full-stack applications.</p><div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">PowerShell</span><span class="tag">GitHub Actions</span></div></article>
+</div>
+</div>
 </section>
 
 <section class="section" id="projects">
-  <div class="wrap">
-    <div class="kicker" data-i="projectsK">03 / SELECTED WORK</div>
-    <h2 class="heading" data-i="projectsTitle">Projects & technical work</h2>
-    <p class="sub" data-i="projectsSub">Hands-on security work from my master’s labs, bug bounty reports and personal projects.</p>
-
-    <div class="grid">
-      <article class="card project">
-        <div class="topline"><span data-i="projForensic">Digital forensics</span><span>01</span></div>
-        <h3 data-i="memTitle">Windows memory forensics</h3>
-        <p data-i="memDesc">Full investigation of a Windows XP RAM image: injected code in several processes (malfind), malicious PDFs carved with Foremost and flagged by YARA and VirusTotal, persistence in Winlogon\Userinit and C2 indicators. Evidence integrity verified with SHA-256.</p>
-        <div class="tags"><span class="tag">Volatility</span><span class="tag">Foremost</span><span class="tag">YARA</span><span class="tag">KAPE</span></div>
-        <a href="forense.html" data-i="viewCase">Read the full case ↗</a>
-      </article>
-
-      <article class="card project">
-        <div class="topline"><span data-i="projPentest">Offensive security</span><span>02</span></div>
-        <h3 data-i="labTitle">Pentesting lab</h3>
-        <p data-i="labDesc">Isolated VirtualBox lab with Kali and Metasploitable 2: network scanning with Nmap/Zenmap and vulnerability analysis with OpenVAS, with a comparative OpenVAS vs. Nessus report.</p>
-        <div class="tags"><span class="tag">Kali</span><span class="tag">Nmap</span><span class="tag">OpenVAS</span><span class="tag">Nessus</span></div>
-      </article>
-
-      <article class="card project">
-        <div class="topline"><span data-i="projBounty">Bug bounty</span><span>03</span></div>
-        <h3 data-i="bountyTitle">Vulnerability reports</h3>
-        <p data-i="bountyDesc">Responsible disclosure on HackerOne: two resolved reports in Vodafone’s VDP (exposed internal interface).</p>
-        <div class="tags"><span class="tag">HackerOne</span><span class="tag">VDP</span></div>
-        <a href="https://hackerone.com/0x469345" target="_blank" rel="noreferrer" data-i="viewH1">View HackerOne profile ↗</a>
-      </article>
-
-      <article class="card project">
-        <div class="topline"><span data-i="projSupply">Supply chain</span><span>04</span></div>
-        <h3 data-i="dtTitle">Dependency-Track & SBOM</h3>
-        <p data-i="dtDesc">Dependency-Track deployed with Docker Compose to analyse CycloneDX SBOMs generated with GitHub CLI. On the open source project openmrs-core it flagged 22 findings (14 high, 8 medium) across 271 components.</p>
-        <div class="tags"><span class="tag">Dependency-Track</span><span class="tag">CycloneDX</span><span class="tag">Docker</span><span class="tag">OSS Index</span></div>
-        <a href="sbom.html" data-i="viewSbom">Read the analysis ↗</a>
-      </article>
-
-      <article class="card project">
-        <div class="topline"><span data-i="projCloud">Cloud infrastructure</span><span>05</span></div>
-        <h3>LinkTrack</h3>
-        <p data-i="linkDesc">URL shortener deployed on AWS using ECS Fargate, RDS, Redis and SQS, provisioned with Terraform and deployed with GitHub Actions.</p>
-        <div class="tags"><span class="tag">AWS</span><span class="tag">ECS Fargate</span><span class="tag">Terraform</span><span class="tag">GitHub Actions</span></div>
-        <a href="https://github.com/rafamorenoo/linktrack" target="_blank" rel="noreferrer" data-i="viewGithub">Explore on GitHub ↗</a>
-      </article>
-
-      <article class="card project">
-        <div class="topline"><span data-i="projFull">Full stack · AI</span><span>06</span></div>
-        <h3>SkillSwap</h3>
-        <p data-i="skillDesc">A full-stack skill exchange platform using AI-powered matching, mutual likes and real-time chat, with a Flutter mobile app.</p>
-        <div class="tags"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">Flutter</span><span class="tag">JWT</span></div>
-        <a href="https://github.com/rafamorenoo/tfg" target="_blank" rel="noreferrer" data-i="viewGithub2">Explore on GitHub ↗</a>
-      </article>
-
-      <article class="card project">
-        <div class="topline"><span data-i="projRecon">Automation</span><span>07</span></div>
-        <h3>Takeover Monitor</h3>
-        <p data-i="takeDesc">Bash tool that runs daily, discovers new subdomains with Subfinder, checks them for possible subdomain takeover with Nuclei and alerts me on Telegram. Rewritten after losing the original script.</p>
-        <div class="tags"><span class="tag">Bash</span><span class="tag">Subfinder</span><span class="tag">Nuclei</span><span class="tag">Telegram</span></div>
-        <a href="https://github.com/rafamorenoo/takeover-monitor" target="_blank" rel="noreferrer" data-i="viewGithub3">Explore on GitHub ↗</a>
-      </article>
-    </div>
-  </div>
+<div class="wrap">
+<div class="kicker" data-i="projectsK">Selected work</div>
+<h2 class="heading" data-i="projectsTitle">Projects & technical work</h2>
+<p class="sub" data-i="projectsSub">Hands-on security work from my master’s labs, bug bounty reports and personal projects.</p>
+<div class="grid">
+<article class="card project"><div class="topline"><span data-i="projForensic">Digital forensics</span></div><h3 data-i="memTitle">Windows memory forensics</h3><p data-i="memDesc">Full investigation of a Windows XP RAM image: injected code in several processes (malfind), malicious PDFs carved with Foremost and flagged by YARA and VirusTotal, persistence in Winlogon\Userinit and C2 indicators. Live acquisition with Magnet RAM Capture and KAPE; integrity verified with SHA-256.</p><div class="tags"><span class="tag">Volatility</span><span class="tag">Foremost</span><span class="tag">YARA</span><span class="tag">KAPE</span></div><a href="forense.html" data-i="viewCase">Read the full case</a></article>
+<article class="card project"><div class="topline"><span data-i="projPentest">Offensive security</span></div><h3 data-i="labTitle">Pentesting lab</h3><p data-i="labDesc">Isolated VirtualBox lab with Kali and Metasploitable 2: network scanning with Nmap/Zenmap and vulnerability analysis with OpenVAS, with a comparative OpenVAS vs. Nessus report.</p><div class="tags"><span class="tag">Kali</span><span class="tag">Nmap</span><span class="tag">OpenVAS</span><span class="tag">Nessus</span></div></article>
+<article class="card project"><div class="topline"><span data-i="projBounty">Bug bounty</span></div><h3 data-i="bountyTitle">Vulnerability reports</h3><p data-i="bountyDesc">Responsible disclosure: two resolved reports in Vodafone’s VDP and one informative report to NASA, plus invitations to two private Bugcrowd programs.</p><div class="tags"><span class="tag">HackerOne</span><span class="tag">Bugcrowd</span><span class="tag">VDP</span></div><a href="https://hackerone.com/0x469345" target="_blank" rel="noreferrer" data-i="viewH1">View HackerOne profile</a></article>
+<article class="card project"><div class="topline"><span data-i="projSupply">Supply chain</span></div><h3 data-i="dtTitle">Dependency-Track & SBOM</h3><p data-i="dtDesc">Dependency-Track deployed with Docker Compose to analyse CycloneDX SBOMs generated with GitHub CLI. On the open source project openmrs-core it flagged 22 findings (14 high, 8 medium) across 271 components.</p><div class="tags"><span class="tag">Dependency-Track</span><span class="tag">CycloneDX</span><span class="tag">Docker</span><span class="tag">OSS Index</span></div><a href="sbom.html" data-i="viewSbom">Read the analysis</a></article>
+<article class="card project"><div class="topline"><span data-i="projCloud">Cloud infrastructure</span></div><h3>LinkTrack</h3><p data-i="linkDesc">URL shortener deployed on AWS using ECS Fargate, RDS, Redis and SQS, provisioned with Terraform and deployed with GitHub Actions.</p><div class="tags"><span class="tag">AWS</span><span class="tag">ECS Fargate</span><span class="tag">Terraform</span><span class="tag">GitHub Actions</span></div><a href="https://github.com/rafamorenoo/linktrack" target="_blank" rel="noreferrer" data-i="viewGithub">Explore on GitHub</a></article>
+<article class="card project"><div class="topline"><span data-i="projFull">Full stack · AI</span></div><h3>SkillSwap</h3><p data-i="skillDesc">A full-stack skill exchange platform using AI-powered matching, mutual likes and real-time chat, with a Flutter mobile app.</p><div class="tags"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">Flutter</span><span class="tag">JWT</span></div><a href="https://github.com/rafamorenoo/tfg" target="_blank" rel="noreferrer" data-i="viewGithub2">Explore on GitHub</a></article>
+<article class="card project"><div class="topline"><span data-i="projRecon">Automation</span></div><h3>Takeover Monitor</h3><p data-i="takeDesc">Bash tool that runs daily with no manual steps: it discovers new subdomains with Subfinder, checks them for possible subdomain takeover with Nuclei and sends alerts to Telegram.</p><div class="tags"><span class="tag">Bash</span><span class="tag">Subfinder</span><span class="tag">Nuclei</span><span class="tag">Telegram</span></div><a href="https://github.com/rafamorenoo/takeover-monitor" target="_blank" rel="noreferrer" data-i="viewGithub3">Explore on GitHub</a></article>
+</div>
+</div>
 </section>
 
 <section class="section" id="certifications">
-  <div class="wrap">
-    <div class="kicker" data-i="certK">04 / CREDENTIALS</div>
-    <h2 class="heading" data-i="certTitle">Certifications & training</h2>
-    <p class="sub" data-i="certSub">Training in detection, SIEM, vulnerability management, cloud and application security.</p>
-
-    <div class="certs">
-      <div class="cert"><div class="certmark">Q</div><div><b>Qualys VMDR</b><small>Qualys · Nov 2026 — Nov 2028</small></div></div>
-      <div class="cert"><div class="certmark">Q</div><div><b>Qualys TotalCloud</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
-      <div class="cert"><div class="certmark">Q</div><div><b>Qualys TotalAppSec</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
-      <div class="cert"><div class="certmark">Q</div><div><b>Qualys Endpoint Detection and Response</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
-      <div class="cert"><div class="certmark">Q</div><div><b>Qualys Kubernetes and Container Security</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
-      <div class="cert"><div class="certmark">IBM</div><div><b>IBM QRadar SIEM Foundation</b><small>IBM · Nov 2026</small></div></div>
-      <div class="cert"><div class="certmark">BT</div><div><b>Blue Team Junior Analyst</b><small>Centri · Nov 2026</small></div></div>
-      <div class="cert"><div class="certmark">C++</div><div><b>Reversing C++ Binaries</b><small>OpenSecurityTraining2 · Nov 2026</small></div></div>
-      <div class="cert"><div class="certmark">AWS</div><div><b>AWS Solutions Architect — Associate (SAA-C03)</b><small data-i="awsCourse">Udemy · Preparation course (not the official AWS certification)</small></div></div>
-      <div class="cert"><div class="certmark">B2</div><div><b>Cambridge English B2 First</b><small>Cambridge English · Sep 2026</small></div></div>
-      <div class="cert"><div class="certmark">C1</div><div><b>Aptis ESOL General C1</b><small data-i="aptisDate">British Council · Dec 2025</small></div></div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="kicker" data-i="certK">Credentials</div>
+<h2 class="heading" data-i="certTitle">Certifications & training</h2>
+<p class="sub" data-i="certSub">Training in detection, SIEM, vulnerability management, cloud and application security.</p>
+<h3 class="subhead" data-i="certSec">Security</h3>
+<div class="certs">
+<div class="cert"><div class="certmark">Q</div><div><b>Qualys VMDR</b><small>Qualys · Nov 2026 — Nov 2028</small></div></div>
+<div class="cert"><div class="certmark">Q</div><div><b>Qualys TotalCloud</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
+<div class="cert"><div class="certmark">Q</div><div><b>Qualys TotalAppSec</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
+<div class="cert"><div class="certmark">Q</div><div><b>Qualys Endpoint Detection and Response</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
+<div class="cert"><div class="certmark">Q</div><div><b>Qualys Kubernetes and Container Security</b><small>Qualys · Nov 2026 — Oct 2028</small></div></div>
+<div class="cert"><div class="certmark">IBM</div><div><b>IBM QRadar SIEM Foundation</b><small>IBM · Nov 2026</small></div></div>
+<div class="cert"><div class="certmark">BT</div><div><b>Blue Team Junior Analyst</b><small>Centri · Nov 2026</small></div></div>
+<div class="cert"><div class="certmark">C++</div><div><b>Reversing C++ Binaries</b><small>OpenSecurityTraining2 · Nov 2026</small></div></div>
+</div>
+<h3 class="subhead" data-i="trainSec">Languages & courses</h3>
+<div class="certs">
+<div class="cert"><div class="certmark">B2</div><div><b>Cambridge English B2 First</b><small>Cambridge English · Sep 2026</small></div></div>
+<div class="cert"><div class="certmark">C1</div><div><b>Aptis ESOL General C1</b><small data-i="aptisDate">British Council · Dec 2025</small></div></div>
+<div class="cert"><div class="certmark">AWS</div><div><b data-i="awsTitle">AWS SAA-C03 course</b><small data-i="awsCourse">Udemy · Preparation course (not the official AWS certification)</small></div></div>
+</div>
+</div>
 </section>
 
 <section class="section" id="experience">
-  <div class="wrap">
-    <div class="kicker" data-i="expK">05 / BACKGROUND</div>
-    <h2 class="heading" data-i="expTitle">Experience & education</h2>
-
-    <div class="aboutgrid">
-      <div>
-        <h3 data-i="workTitle">Experience</h3>
-        <div class="timeline">
-          <div class="item">
-            <h3>Cleverbyte Consulting</h3>
-            <div class="date" data-i="dateClever">Mar 2026 — May 2026 · Internship</div>
-            <p data-i="cleverDesc">Built an AI conversational agent from scratch to production (Python, FastAPI, Groq/LLaMA) and a WordPress AI chatbot plugin. Implemented ENS, identified a vulnerability, handled GDPR, configured CORS and security, and automated the silent installation of Sophos with PowerShell.</p>
-          </div>
-          <div class="item">
-            <h3>Evernes</h3>
-            <div class="date" data-i="dateEvernes">Feb 2025 — Mar 2025 · Internship</div>
-            <p data-i="evernesDesc">Online store with WordPress, Divi and WooCommerce.</p>
-          </div>
-          <div class="item">
-            <h3 data-i="dipTitle">Córdoba Provincial Council</h3>
-            <div class="date" data-i="dateDip">Mar 2024 — Jun 2024 · Internship</div>
-            <p data-i="dipDesc">WordPress administration, social media with Meta Business Suite and Microsoft Office.</p>
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <h3 data-i="educationTitle">Education</h3>
-        <div class="timeline">
-          <div class="item">
-            <h3>UNED</h3>
-            <div class="date" data-i="dateUned">Oct 2026 — Present</div>
-            <p data-i="degree">Computer Engineering</p>
-          </div>
-          <div class="item">
-            <h3>IES Trassierra</h3>
-            <div class="date" data-i="dateTrass">Sep 2026 — Present</div>
-            <p data-i="specialty">Vocational Master’s in Cybersecurity in IT Environments: Cybersecurity Incidents, Network and System Hardening, Secure Production Deployment, Computer Forensics, Ethical Hacking, Cybersecurity Regulation</p>
-          </div>
-          <div class="item">
-            <h3 data-i="damTitle">Multiplatform Application Development</h3>
-            <div class="date" data-i="damDate">CES Lope de Vega · 2024 — 2026</div>
-            <p data-i="damDesc">Higher Vocational Degree (DAM) · Grade 8.38</p>
-          </div>
-          <div class="item">
-            <h3 data-i="smrTitle">Microcomputer Systems and Networks</h3>
-            <div class="date" data-i="smrDate">CES Lope de Vega · 2022 — 2024</div>
-            <p data-i="smrAward">Grade 8.7 · Award for best academic record</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="kicker" data-i="expK">Background</div>
+<h2 class="heading" data-i="expTitle">Experience & education</h2>
+<div class="aboutgrid">
+<div>
+<h3 data-i="workTitle">Experience</h3>
+<div class="timeline">
+<div class="item"><h3>Cleverbyte Consulting</h3><div class="date" data-i="dateClever">Mar 2026 — May 2026 · Internship</div><p data-i="cleverDesc">Built an AI conversational agent from scratch to production (Python, FastAPI, Groq/LLaMA) and a WordPress AI chatbot plugin. Implemented ENS, identified a vulnerability, handled GDPR, configured CORS and security, and automated the silent installation of Sophos with PowerShell.</p></div>
+<div class="item"><h3>Evernes</h3><div class="date" data-i="dateEvernes">Feb 2025 — Mar 2025 · Internship</div><p data-i="evernesDesc">Online store with WordPress, Divi and WooCommerce.</p></div>
+<div class="item"><h3 data-i="dipTitle">Córdoba Provincial Council</h3><div class="date" data-i="dateDip">Mar 2024 — Jun 2024 · Internship</div><p data-i="dipDesc">WordPress administration, social media with Meta Business Suite and Microsoft Office.</p></div>
+</div>
+</div>
+<div>
+<h3 data-i="educationTitle">Education</h3>
+<div class="timeline">
+<div class="item"><h3>UNED</h3><div class="date" data-i="dateUned">Oct 2026 — Present</div><p data-i="degree">Computer Engineering</p></div>
+<div class="item"><h3>IES Trassierra</h3><div class="date" data-i="dateTrass">Sep 2026 — Present</div><p data-i="specialty">Vocational Master’s in Cybersecurity in IT Environments: Cybersecurity Incidents, Network and System Hardening, Secure Production Deployment, Computer Forensics, Ethical Hacking, Cybersecurity Regulation</p></div>
+<div class="item"><h3 data-i="damTitle">Multiplatform Application Development</h3><div class="date" data-i="damDate">CES Lope de Vega · 2024 — 2026</div><p data-i="damDesc">Higher Vocational Degree (DAM) · Grade 8.38</p></div>
+<div class="item"><h3 data-i="smrTitle">Microcomputer Systems and Networks</h3><div class="date" data-i="smrDate">CES Lope de Vega · 2022 — 2024</div><p data-i="smrAward">Grade 8.7 · Award for best academic record</p></div>
+</div>
+</div>
+</div>
+</div>
 </section>
 
 <section class="section" id="contact">
-  <div class="wrap">
-    <div class="contactbox">
-      <div>
-        <div class="kicker" data-i="contactK">06 / CONTACT</div>
-        <h2 data-i="contactTitle">Let’s connect.</h2>
-        <p data-i="contactSub">Open to junior opportunities in cybersecurity: Blue Team / SOC, DFIR, pentesting and vulnerability management.</p>
-      </div>
-      <div class="actions">
-        <a class="btn primary" href="mailto:rafamorenoo2004@gmail.com" data-i="emailMe">Email me ↗</a>
-        <a class="btn" href="https://www.linkedin.com/in/rafa-moreno-5b44b4307" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-        <a class="btn" href="https://github.com/rafamorenoo" target="_blank" rel="noreferrer">GitHub ↗</a>
-        <a class="btn" href="https://hackerone.com/0x469345" target="_blank" rel="noreferrer">HackerOne ↗</a>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="contactbox">
+<div>
+<div class="kicker" data-i="contactK">Contact</div>
+<h2 data-i="contactTitle">Let’s connect.</h2>
+<p data-i="contactSub">Open to junior opportunities in cybersecurity: Blue Team / SOC, DFIR, pentesting and vulnerability management.</p>
+</div>
+<div class="actions">
+<a class="btn primary" href="#contact" data-mail data-i="emailMe">Email me</a>
+<a class="btn" href="assets/CV_Rafa_Moreno.pdf" download>CV</a>
+<a class="btn" href="https://www.linkedin.com/in/rafa-moreno-5b44b4307" target="_blank" rel="noreferrer">LinkedIn</a>
+<a class="btn" href="https://github.com/rafamorenoo" target="_blank" rel="noreferrer">GitHub</a>
+<a class="btn" href="https://hackerone.com/0x469345" target="_blank" rel="noreferrer">HackerOne</a>
+</div>
+</div>
+</div>
 </section>
-
 </main>
 
 <footer class="footer">
-  <div class="wrap footerin">
-    <span>© <span id="year"></span> 0x469345. <span data-i="rights">Built with curiosity and a security mindset.</span></span>
-    <span><span data-i="footLocation">Córdoba, Spain</span> · <a class="textlink" href="mailto:rafamorenoo2004@gmail.com" data-i="footContact">Contact</a></span>
-  </div>
+<div class="wrap footerin">
+<span>© <span id="year"></span> Rafa Moreno. <span data-i="rights">Built with curiosity and a security mindset.</span></span>
+<span><span data-i="footLocation">Córdoba, Spain</span> · <a class="textlink" href="#contact" data-mail data-i="footContact">Contact</a></span>
+</div>
 </footer>
 
 <script>
-// El inglés se lee del propio HTML; aquí solo se define el español.
+// English is read from the HTML itself; only Spanish is defined here.
 const es={
-pageTitle:"0x469345 — Ciberseguridad, DFIR y seguridad ofensiva",
-pageDesc:"0x469345 — Ciberseguridad: DFIR, investigación de vulnerabilidades y automatización de seguridad.",
-ogTitle:"0x469345 | Ciberseguridad, DFIR y seguridad ofensiva",
+pageTitle:"Rafa Moreno — Ciberseguridad, DFIR y seguridad ofensiva",
+pageDesc:"Rafa Moreno (0x469345) — Ciberseguridad: DFIR, investigación de vulnerabilidades y automatización de seguridad.",
+ogTitle:"Rafa Moreno | Ciberseguridad, DFIR y seguridad ofensiva",
 ogDesc:"Análisis forense, investigación de vulnerabilidades, seguridad ofensiva y automatización de seguridad.",
-navAria:"Navegación principal",terminalAria:"Terminal interactiva",cmdAria:"Comando de la terminal",
-avatarAlt:"Avatar de 0x469345: un espantapájaros fantasmal de arpillera con ojos verdes brillantes en un laboratorio informático oscuro",
-diplomaAria:"Ver diploma del premio académico",
-diplomaAlt:"Diploma al mejor expediente académico en Sistemas Microinformáticos y Redes",
+navAria:"Navegación principal",terminalAria:"Terminal interactiva",cmdAria:"Comando de la terminal",ph:"help",
+avatarAlt:"Foto de Rafa Moreno sonriendo, con el mar de fondo",
+diplomaAria:"Ver diploma del premio académico",diplomaAlt:"Diploma al mejor expediente académico en Sistemas Microinformáticos y Redes",
 navAbout:"Sobre mí",navExpertise:"Especialización",navProjects:"Proyectos",navCerts:"Certificaciones",navExperience:"Experiencia",navContact:"Contacto",
-eyebrow:"CIBERSEGURIDAD · DFIR · SEGURIDAD OFENSIVA · AUTOMATIZACIÓN",
+open:"Abierto a ofertas junior · Blue Team, DFIR, pentesting",
+eyebrow:"Ciberseguridad · DFIR · Seguridad ofensiva · Automatización",
 heroTitle:'Todo sistema<br>deja <em>huellas.</em>',
 heroLead:"Investigación de vulnerabilidades, forense de memoria y automatización de seguridad. Notas, herramientas y write-ups desde el laboratorio.",
-viewProjects:"Ver proyectos ↗",contactMe:"Contactar",heroLocation:"⌖ Córdoba, España",
+cv:"Descargar CV (PDF)",viewProjects:"Ver proyectos",contactMe:"Contactar",heroLocation:"Córdoba, España",
 termFocus1:"dfir · detección · respuesta-a-incidentes",termFocus2:"seguridad-ofensiva · osint · gestión-de-vulnerabilidades",
-termHint:'Escribe "help" para explorar',statBlue:"DFIR y detección",
-aboutK:"01 / SOBRE MÍ",aboutTitle:"Mentalidad técnica, enfocada en la seguridad.",
+termHint:'Escribe "help" para explorar (Tab autocompleta, ↑↓ historial)',
+st1:"2 reportes resueltos",st2:"4 reportes válidos en 2026",st3:"Universidad de Córdoba",st4:"5 credenciales Qualys",
+aboutK:"Sobre mí",aboutTitle:"Mentalidad técnica, enfocada en la seguridad.",
 aboutSub:"Mi trayectoria conecta administración de sistemas, desarrollo de software y cloud con una especialización creciente en seguridad defensiva y ofensiva.",
 aboutText:"<p>Estudio Ingeniería Informática en la UNED y el Máster de FP en Ciberseguridad en Entornos de las TI en el IES Trassierra, donde trabajo respuesta a incidentes, análisis forense, hacking ético, puesta en producción segura y normativa de ciberseguridad. Antes completé los ciclos de Desarrollo de Aplicaciones Multiplataforma (DAM) y Sistemas Microinformáticos y Redes (SMR).</p><p>Me atraen especialmente el DFIR y la detección: analizar imágenes de memoria, rastrear código inyectado y persistencia, extraer indicadores de compromiso y reconstruir cómo se desarrolló un ataque. Lo complemento con seguridad ofensiva (PTES), OSINT y gestión de vulnerabilidades.</p><p>En mis prácticas en Cleverbyte, Evernes y la Diputación de Córdoba he trabajado en desarrollo, automatización y administración web, incluyendo la implantación del Esquema Nacional de Seguridad (ENS) y la gestión del RGPD. También reporto vulnerabilidades en HackerOne y Bugcrowd y participo en CTFs.</p>",
-highlights:"DATOS DESTACADOS",awardTitle:"Premio al mejor expediente — SMR",
+highlights:"Datos destacados",awardTitle:"Premio al mejor expediente — SMR",
 awardDesc:"Reconocimiento al mejor expediente académico en Sistemas Microinformáticos y Redes.",
-bugTitle:"Divulgación de vulnerabilidades",
-bugDesc:"Dos reportes resueltos en el VDP de Vodafone · HackerOne",
-replayTitle:"HackerOne Hai Replay 2026",
-replayDesc:"4 reportes válidos en 3 programas en 2026, según el resumen anual de HackerOne.",
-replayAria:"Ver el resumen anual de HackerOne",
-replayAlt:"HackerOne Hai Replay 2026: 4 reportes válidos en 3 programas",
-ctfDesc:"Competición nacional de ciberseguridad · Universidad de Córdoba",
+replayTitle:"HackerOne Hai Replay 2026",replayDesc:"4 reportes válidos en 3 programas en 2026, según el resumen anual de HackerOne.",
+replayAria:"Ver el resumen anual de HackerOne",replayAlt:"HackerOne Hai Replay 2026: 4 reportes válidos en 3 programas",
 studyTitle:"Grado en Ingeniería Informática",studyDate:"UNED · 2026 — Actualidad",
-expertK:"02 / ESPECIALIZACIÓN",expertTitle:"Áreas de especialización",
-expertSub:"Seguridad defensiva y ofensiva, respaldada por sistemas, cloud y desarrollo.",
-blueTitle:"Detección y SOC",
-blueDesc:"Monitorización con SIEM, triaje y escalado de alertas por niveles del SOC, conceptos de detección (EDR, XDR, NDR, SOAR) y respuesta a incidentes según NIST SP 800-61.",
-dfirTitle:"Análisis forense (DFIR)",
-dfirDesc:"Adquisición de evidencias con cadena de custodia, análisis de memoria, triaje de malware y extracción de indicadores de compromiso.",
-hackTitle:"Seguridad ofensiva y OSINT",
-hackDesc:"Pentesting siguiendo PTES: reconocimiento pasivo y activo, enumeración, modelado de amenazas y análisis de vulnerabilidades en laboratorios aislados.",
-vulnTitle:"Gestión de vulnerabilidades",
-vulnDesc:"Descubrimiento, evaluación y priorización de vulnerabilidades, además de análisis de la cadena de suministro de software con SBOM.",
-cloudTitle:"Seguridad cloud y contenedores",
-cloudDesc:"Arquitectura segura en AWS, infraestructura como código y seguridad de contenedores.",
-devTitle:"Sistemas y desarrollo",
-devDesc:"Administración de Windows Server, Active Directory y Linux, automatización y aplicaciones full stack.",
-projectsK:"03 / TRABAJOS DESTACADOS",projectsTitle:"Proyectos y trabajo técnico",
-projectsSub:"Trabajo práctico en seguridad: laboratorios del máster, reportes de bug bounty y proyectos personales.",
+expertK:"Especialización",expertTitle:"Áreas de especialización",expertSub:"Seguridad defensiva y ofensiva, respaldada por sistemas, cloud y desarrollo.",
+blueTitle:"Detección y SOC",blueDesc:"Monitorización con SIEM, triaje y escalado de alertas por niveles del SOC, conceptos de detección (EDR, XDR, NDR, SOAR) y respuesta a incidentes según NIST SP 800-61.",
+dfirTitle:"Análisis forense (DFIR)",dfirDesc:"Adquisición de evidencias con cadena de custodia, análisis de memoria, triaje de malware y extracción de indicadores de compromiso.",
+hackTitle:"Seguridad ofensiva y OSINT",hackDesc:"Pentesting siguiendo PTES: reconocimiento pasivo y activo, enumeración, modelado de amenazas y análisis de vulnerabilidades en laboratorios aislados.",
+vulnTitle:"Gestión de vulnerabilidades",vulnDesc:"Descubrimiento, evaluación y priorización de vulnerabilidades, además de análisis de la cadena de suministro de software con SBOM.",
+cloudTitle:"Seguridad cloud y contenedores",cloudDesc:"Arquitectura segura en AWS, infraestructura como código y seguridad de contenedores.",
+devTitle:"Sistemas y desarrollo",devDesc:"Administración de Windows Server, Active Directory y Linux, automatización y aplicaciones full stack.",
+projectsK:"Trabajos destacados",projectsTitle:"Proyectos y trabajo técnico",projectsSub:"Trabajo práctico en seguridad: laboratorios del máster, reportes de bug bounty y proyectos personales.",
 projForensic:"Análisis forense",memTitle:"Forense de memoria en Windows",
-memDesc:"Investigación completa de una imagen RAM de Windows XP: código inyectado en varios procesos (malfind), PDFs maliciosos recuperados con Foremost y detectados con YARA y VirusTotal, persistencia en Winlogon\\Userinit e indicadores de C2. Integridad de la evidencia verificada con SHA-256.",
-viewCase:"Leer el caso completo ↗",
-projPentest:"Seguridad ofensiva",labTitle:"Laboratorio de pentesting",
+memDesc:"Investigación completa de una imagen RAM de Windows XP: código inyectado en varios procesos (malfind), PDFs maliciosos recuperados con Foremost y detectados con YARA y VirusTotal, persistencia en Winlogon\\Userinit e indicadores de C2. Adquisición en vivo con Magnet RAM Capture y KAPE; integridad verificada con SHA-256.",
+viewCase:"Leer el caso completo",projPentest:"Seguridad ofensiva",labTitle:"Laboratorio de pentesting",
 labDesc:"Laboratorio aislado en VirtualBox con Kali y Metasploitable 2: escaneo de red con Nmap/Zenmap y análisis de vulnerabilidades con OpenVAS, con informe comparativo OpenVAS vs. Nessus.",
 projBounty:"Bug bounty",bountyTitle:"Reportes de vulnerabilidades",
-bountyDesc:"Divulgación responsable en HackerOne: dos reportes resueltos en el VDP de Vodafone (interfaz interna expuesta).",
-viewH1:"Ver perfil de HackerOne ↗",
-projSupply:"Cadena de suministro",dtTitle:"Dependency-Track y SBOM",
+bountyDesc:"Divulgación responsable: dos reportes resueltos en el VDP de Vodafone y uno informativo a NASA, además de invitaciones a dos programas privados de Bugcrowd.",
+viewH1:"Ver perfil de HackerOne",projSupply:"Cadena de suministro",dtTitle:"Dependency-Track y SBOM",
 dtDesc:"Dependency-Track desplegado con Docker Compose para analizar SBOM CycloneDX generados con GitHub CLI. En el proyecto open source openmrs-core marcó 22 hallazgos (14 altos, 8 medios) en 271 componentes.",
-viewSbom:"Leer el análisis ↗",
-projCloud:"Infraestructura cloud",
+viewSbom:"Leer el análisis",projCloud:"Infraestructura cloud",
 linkDesc:"Acortador de URLs desplegado en AWS con ECS Fargate, RDS, Redis y SQS, aprovisionado con Terraform y desplegado con GitHub Actions.",
-projFull:"Full stack · IA",
-skillDesc:"Plataforma full stack de intercambio de habilidades con matching mediante IA, likes mutuos y chat en tiempo real, junto con app móvil Flutter.",
-projRecon:"Automatización",
-takeDesc:"Herramienta en Bash que se ejecuta a diario, descubre subdominios nuevos con Subfinder, comprueba un posible subdomain takeover con Nuclei y me avisa por Telegram. Reescrita tras perder el script original.",
-viewGithub:"Ver en GitHub ↗",viewGithub2:"Ver en GitHub ↗",viewGithub3:"Ver en GitHub ↗",
-certK:"04 / CREDENCIALES",certTitle:"Certificaciones y formación",
-certSub:"Formación en detección, SIEM, gestión de vulnerabilidades, cloud y seguridad de aplicaciones.",
-awsCourse:"Udemy · Curso preparatorio (no es la certificación oficial de AWS)",
-aptisDate:"British Council · Dic 2025",
-expK:"05 / TRAYECTORIA",expTitle:"Experiencia y formación académica",workTitle:"Experiencia",
+projFull:"Full stack · IA",skillDesc:"Plataforma full stack de intercambio de habilidades con matching mediante IA, likes mutuos y chat en tiempo real, junto con app móvil Flutter.",
+projRecon:"Automatización",takeDesc:"Herramienta en Bash que se ejecuta a diario sin intervención manual: descubre subdominios nuevos con Subfinder, comprueba un posible subdomain takeover con Nuclei y avisa por Telegram.",
+viewGithub:"Ver en GitHub",viewGithub2:"Ver en GitHub",viewGithub3:"Ver en GitHub",
+certK:"Credenciales",certTitle:"Certificaciones y formación",certSub:"Formación en detección, SIEM, gestión de vulnerabilidades, cloud y seguridad de aplicaciones.",
+certSec:"Seguridad",trainSec:"Idiomas y cursos",awsTitle:"Curso AWS SAA-C03",
+awsCourse:"Udemy · Curso preparatorio (no es la certificación oficial de AWS)",aptisDate:"British Council · Dic 2025",
+expK:"Trayectoria",expTitle:"Experiencia y formación académica",workTitle:"Experiencia",
 dateClever:"Mar 2026 — May 2026 · Prácticas",dateEvernes:"Feb 2025 — Mar 2025 · Prácticas",dateDip:"Mar 2024 — Jun 2024 · Prácticas",
 cleverDesc:"Desarrollo de un agente de IA conversacional de cero a producción (Python, FastAPI, Groq/LLaMA) y un plugin de WordPress con chatbot de IA. Implantación del ENS, identificación de una vulnerabilidad, gestión del RGPD, configuración de CORS y seguridad, y automatización con PowerShell de la instalación silenciosa de Sophos.",
-evernesDesc:"Tienda online con WordPress, Divi y WooCommerce.",
-dipTitle:"Diputación de Córdoba",
+evernesDesc:"Tienda online con WordPress, Divi y WooCommerce.",dipTitle:"Diputación de Córdoba",
 dipDesc:"Administración de WordPress, redes sociales con Meta Business Suite y Microsoft Office.",
-educationTitle:"Formación",degree:"Grado en Ingeniería Informática",
-dateUned:"Oct 2026 — Actualidad",dateTrass:"Sep 2026 — Actualidad",
+educationTitle:"Formación",degree:"Grado en Ingeniería Informática",dateUned:"Oct 2026 — Actualidad",dateTrass:"Sep 2026 — Actualidad",
 specialty:"Máster de FP en Ciberseguridad en Entornos de las TI: Incidentes de Ciberseguridad, Bastionado de Redes y Sistemas, Puesta en Producción Segura, Análisis Forense Informático, Hacking Ético, Normativa de Ciberseguridad",
-damTitle:"Desarrollo de Aplicaciones Multiplataforma",damDate:"CES Lope de Vega · 2024 — 2026",
-damDesc:"Grado Superior (DAM) · Nota 8,38",
-smrTitle:"Sistemas Microinformáticos y Redes",smrDate:"CES Lope de Vega · 2022 — 2024",
-smrAward:"Nota 8,7 · Premio al mejor expediente académico",
-contactK:"06 / CONTACTO",contactTitle:"Hablemos.",
-contactSub:"Abierto a oportunidades junior en ciberseguridad: Blue Team / SOC, DFIR, pentesting y gestión de vulnerabilidades.",
-emailMe:"Escríbeme ↗",rights:"Desarrollado con curiosidad y mentalidad de seguridad.",
-footLocation:"Córdoba, España",footContact:"Contacto"
+damTitle:"Desarrollo de Aplicaciones Multiplataforma",damDate:"CES Lope de Vega · 2024 — 2026",damDesc:"Grado Superior (DAM) · Nota 8,38",
+smrTitle:"Sistemas Microinformáticos y Redes",smrDate:"CES Lope de Vega · 2022 — 2024",smrAward:"Nota 8,7 · Premio al mejor expediente académico",
+contactK:"Contacto",contactTitle:"Hablemos.",contactSub:"Abierto a oportunidades junior en ciberseguridad: Blue Team / SOC, DFIR, pentesting y gestión de vulnerabilidades.",
+emailMe:"Escríbeme",rights:"Desarrollado con curiosidad y mentalidad de seguridad.",footLocation:"Córdoba, España",footContact:"Contacto"
 };
 const T={
-en:{help:"commands: whoami · skills · projects · contact · clear",
-    whoami:"0x469345 — Cybersecurity, DFIR & Offensive Security",
-    skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
-    projects:"Memory forensics · Pentesting lab · Bug bounty · Dependency-Track · LinkTrack · SkillSwap · Takeover Monitor",
-    contact:"rafamorenoo2004@gmail.com",notFound:"Command not found. Type help."},
-es:{help:"comandos: whoami · skills · projects · contact · clear",
-    whoami:"0x469345 — Ciberseguridad, DFIR y seguridad ofensiva",
-    skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
-    projects:"Forense de memoria · Lab de pentesting · Bug bounty · Dependency-Track · LinkTrack · SkillSwap · Takeover Monitor",
-    contact:"rafamorenoo2004@gmail.com",notFound:"Comando no encontrado. Escribe help."}
+en:{help:"commands: whoami · skills · projects · certs · ls · cv · contact · clear",
+whoami:"Rafa Moreno (aka 0x469345) — Cybersecurity, DFIR & Offensive Security",
+skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
+projects:"Memory forensics · Pentesting lab · Bug bounty · Dependency-Track · LinkTrack · SkillSwap · Takeover Monitor",
+certs:"5x Qualys · IBM QRadar SIEM · Blue Team Junior Analyst · Reversing C++ Binaries · B2 First · C1 Aptis",
+ls:"about/  expertise/  projects/  certifications/  experience/  contact/",
+cv:"Downloading CV…",scarecrow:"👻 Boo. The scarecrow watches over the logs.",contact:"Use the Email me button below.",
+sudo:"rafa is not in the sudoers file. This incident will be reported.",notFound:"Command not found. Type help."},
+es:{help:"comandos: whoami · skills · projects · certs · ls · cv · contact · clear",
+whoami:"Rafa Moreno (aka 0x469345) — Ciberseguridad, DFIR y seguridad ofensiva",
+skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
+projects:"Forense de memoria · Lab de pentesting · Bug bounty · Dependency-Track · LinkTrack · SkillSwap · Takeover Monitor",
+certs:"5x Qualys · IBM QRadar SIEM · Blue Team Junior Analyst · Reversing C++ Binaries · B2 First · C1 Aptis",
+ls:"sobre-mi/  especializacion/  proyectos/  certificaciones/  experiencia/  contacto/",
+cv:"Descargando CV…",scarecrow:"👻 Buu. El espantapájaros vigila los logs.",contact:"Usa el botón Escríbeme más abajo.",
+sudo:"rafa no está en el archivo sudoers. Este incidente será reportado.",notFound:"Comando no encontrado. Escribe help."}
 };
-
-// Captura del inglés desde el HTML
-const en={
-  pageTitle:document.title,
-  pageDesc:document.querySelector('meta[name="description"]').content,
-  ogTitle:document.querySelector('meta[property="og:title"]').content,
-  ogDesc:document.querySelector('meta[property="og:description"]').content
-};
-document.querySelectorAll("[data-i]").forEach(el=>en[el.dataset.i]=el.textContent);
-document.querySelectorAll("[data-html]").forEach(el=>en[el.dataset.html]=el.innerHTML);
-document.querySelectorAll("[data-aria]").forEach(el=>en[el.dataset.aria]=el.getAttribute("aria-label"));
-document.querySelectorAll("[data-alt]").forEach(el=>en[el.dataset.alt]=el.getAttribute("alt"));
+const en={pageTitle:document.title,
+pageDesc:document.querySelector('meta[name="description"]').content,
+ogTitle:document.querySelector('meta[property="og:title"]').content,
+ogDesc:document.querySelector('meta[property="og:description"]').content};
+const q=s=>document.querySelectorAll(s);
+q("[data-i]").forEach(e=>en[e.dataset.i]=e.textContent);
+q("[data-html]").forEach(e=>en[e.dataset.html]=e.innerHTML);
+q("[data-aria]").forEach(e=>en[e.dataset.aria]=e.getAttribute("aria-label"));
+q("[data-alt]").forEach(e=>en[e.dataset.alt]=e.getAttribute("alt"));
+en.ph="help";
 const copy={en,es};
-
 let lang="en";
-function setLang(next){
-  lang=next;
-  const c=copy[next];
+function setLang(next,save){
+  lang=next;const c=copy[next];
   document.documentElement.lang=next;
   document.getElementById("lang").textContent=next==="en"?"ES":"EN";
   document.title=c.pageTitle;
   document.querySelector('meta[name="description"]').setAttribute("content",c.pageDesc);
   document.querySelector('meta[property="og:title"]').setAttribute("content",c.ogTitle);
   document.querySelector('meta[property="og:description"]').setAttribute("content",c.ogDesc);
-  document.querySelectorAll("[data-i]").forEach(el=>{const v=c[el.dataset.i];if(v)el.textContent=v});
-  document.querySelectorAll("[data-html]").forEach(el=>{const v=c[el.dataset.html];if(v)el.innerHTML=v});
-  document.querySelectorAll("[data-aria]").forEach(el=>{const v=c[el.dataset.aria];if(v)el.setAttribute("aria-label",v)});
-  document.querySelectorAll("[data-alt]").forEach(el=>{const v=c[el.dataset.alt];if(v)el.setAttribute("alt",v)});
+  q("[data-i]").forEach(e=>{const v=c[e.dataset.i];if(v)e.textContent=v});
+  q("[data-html]").forEach(e=>{const v=c[e.dataset.html];if(v)e.innerHTML=v});
+  q("[data-aria]").forEach(e=>{const v=c[e.dataset.aria];if(v)e.setAttribute("aria-label",v)});
+  q("[data-alt]").forEach(e=>{const v=c[e.dataset.alt];if(v)e.setAttribute("alt",v)});
+  q("[data-ph]").forEach(e=>e.setAttribute("placeholder",c[e.dataset.ph]));
   document.getElementById("output").textContent="";
+  if(save){try{localStorage.setItem("lang",next)}catch(e){}}
 }
-document.getElementById("lang").addEventListener("click",()=>setLang(lang==="en"?"es":"en"));
+document.getElementById("lang").addEventListener("click",()=>setLang(lang==="en"?"es":"en",true));
 document.getElementById("year").textContent=new Date().getFullYear();
 
+// Initial language: saved choice, otherwise browser language
+let initial=null;
+try{initial=localStorage.getItem("lang")}catch(e){}
+if(initial!=="en"&&initial!=="es")initial=(navigator.language||"en").toLowerCase().startsWith("es")?"es":"en";
+if(initial==="es")setLang("es",false);
+
+// Email assembled at load time to avoid plain-text scraping
+const u=["rafamorenoo2004","gmail.com"];
+q("[data-mail]").forEach(a=>a.setAttribute("href","mailto:"+u[0]+"@"+u[1]));
+
+// Terminal
 const cmd=document.getElementById("cmd"),out=document.getElementById("output");
+const names=["help","whoami","skills","projects","certs","ls","cv","contact","sudo","scarecrow","clear"];
+const hist=[];let hi=0;
+function run(v){
+  const t=T[lang];
+  if(v==="clear")return"";
+  if(v==="cv"){const a=document.createElement("a");a.href="assets/CV_Rafa_Moreno.pdf";a.download="";a.click();return t.cv}
+  if(v.startsWith("sudo"))return t.sudo;
+  return(names.includes(v)&&Object.prototype.hasOwnProperty.call(t,v))?t[v]:t.notFound;
+}
 cmd.addEventListener("keydown",e=>{
-  if(e.key!=="Enter")return;
-  const v=cmd.value.trim().toLowerCase(),t=T[lang];
-  // hasOwnProperty evita que "constructor" o "toString" devuelvan código interno
-  const known=Object.prototype.hasOwnProperty.call(t,v)&&v!=="notfound";
-  out.textContent=v==="clear"?"":(known?t[v]:t.notFound);
-  cmd.value="";
+  if(e.key==="Enter"){
+    const v=cmd.value.trim().toLowerCase();
+    if(v){hist.push(v);hi=hist.length}
+    out.textContent=run(v);cmd.value="";
+  }else if(e.key==="ArrowUp"){e.preventDefault();if(hi>0)cmd.value=hist[--hi]||""}
+  else if(e.key==="ArrowDown"){e.preventDefault();hi=Math.min(hi+1,hist.length);cmd.value=hist[hi]||""}
+  else if(e.key==="Tab"){
+    e.preventDefault();
+    const m=names.filter(n=>n.startsWith(cmd.value.trim().toLowerCase()));
+    if(m.length===1)cmd.value=m[0];
+  }
 });
+// Typed placeholder on load (skipped with reduced motion)
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const word="help";let i=0;cmd.placeholder="";
+  const id=setInterval(()=>{cmd.placeholder=word.slice(0,++i);if(i>=word.length)clearInterval(id)},180);
+}
+
+// Active section in nav
+if("IntersectionObserver" in window){
+  const links=[...q(".links a")];
+  const io=new IntersectionObserver(es=>es.forEach(en=>{
+    if(en.isIntersecting)links.forEach(l=>l.classList.toggle("on",l.getAttribute("href")==="#"+en.target.id));
+  }),{rootMargin:"-45% 0px -50% 0px"});
+  q("main section[id]").forEach(s=>io.observe(s));
+}
 </script>
 </body>
 </html>
