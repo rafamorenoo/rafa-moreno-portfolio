@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080d18">
-<meta name="description" content="Rafa Moreno — Cybersecurity: Blue Team, DFIR and Ethical Hacking.">
-<meta property="og:title" content="Rafa Moreno | Cybersecurity, Blue Team & DFIR">
-<meta property="og:description" content="Blue Team, digital forensics, ethical hacking and vulnerability management.">
-<title>Rafa Moreno — Cybersecurity, Blue Team & DFIR</title>
+<meta name="description" content="0x469345 — Cybersecurity: DFIR, vulnerability research and security automation.">
+<meta property="og:title" content="0x469345 | Cybersecurity, DFIR & Offensive Security">
+<meta property="og:description" content="Digital forensics, vulnerability research, offensive security and security automation.">
+<title>0x469345 — Cybersecurity, DFIR & Offensive Security</title>
 
+<link rel="icon" type="image/png" href="assets/avatar.png">
 <style>
 :root{
   --bg:#080d18;--panel:#0e1728;--panel2:#111e33;
@@ -29,7 +30,8 @@ button{font:inherit}
 .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
 .nav{position:sticky;top:0;z-index:20;background:#080d18dc;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
 .navin{height:76px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-weight:850;letter-spacing:.06em;font-size:17px}
+.brand{display:flex;align-items:center;gap:10px;font:700 17px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em}
+.brand img{width:34px;height:34px;border-radius:50%;border:1px solid #29405d}
 .brand span{color:var(--cyan)}
 .links{display:flex;gap:25px;align-items:center;color:var(--muted);font-size:13px}
 .links a:hover,.textlink:hover{color:var(--cyan)}
@@ -76,6 +78,7 @@ h1 em{font-style:normal;color:var(--cyan)}
 .award-content{display:flex;align-items:center;gap:14px;min-width:0}
 .award-image{width:105px;height:125px;flex:0 0 105px;object-fit:cover;object-position:center;border:1px solid #29405d;border-radius:8px;cursor:zoom-in;transition:transform .2s,border-color .2s}
 .award-image:hover{transform:scale(1.04);border-color:var(--cyan)}
+.avatar{display:block;width:112px;height:112px;border-radius:50%;border:2px solid #29405d;box-shadow:0 0 40px #5b4bff40;margin-bottom:22px}
 .award-image.wide{width:150px;height:78px;flex-basis:150px}
 .award-info{min-width:0}
 .award-info b{display:block;font-size:13px}
@@ -144,7 +147,7 @@ h1 em{font-style:normal;color:var(--cyan)}
 <body>
 <header class="nav">
   <div class="wrap navin">
-    <a class="brand" href="#home">RAFA MORENO<span>.</span></a>
+    <a class="brand" href="#home"><img src="assets/avatar.png" alt="" width="34" height="34">0x469345<span>.</span></a>
     <nav class="links" aria-label="Main navigation" data-aria="navAria">
       <a href="#about" data-i="navAbout">About</a>
       <a href="#expertise" data-i="navExpertise">Expertise</a>
@@ -161,9 +164,10 @@ h1 em{font-style:normal;color:var(--cyan)}
 
 <section class="wrap hero">
   <div>
-    <div class="eyebrow"><span class="dot"></span><span data-i="eyebrow">CYBERSECURITY · BLUE TEAM · DFIR · ETHICAL HACKING</span></div>
-    <h1 data-html="heroTitle">Detect. Investigate.<br><em>Secure.</em></h1>
-    <p class="lead" data-i="heroLead">I’m Rafa Moreno, a junior cybersecurity profile focused on Blue Team, digital forensics and ethical hacking, with a solid base in systems and full-stack development. I like understanding how an attack works in order to detect it, investigate it and stop it.</p>
+    <img class="avatar" src="assets/avatar.png" width="112" height="112" alt="Avatar of 0x469345: a stitched burlap scarecrow ghost with glowing green eyes in a dark computer lab" data-alt="avatarAlt">
+    <div class="eyebrow"><span class="dot"></span><span data-i="eyebrow">CYBERSECURITY · DFIR · OFFENSIVE SECURITY · AUTOMATION</span></div>
+    <h1 data-html="heroTitle">Every system<br>leaves <em>traces.</em></h1>
+    <p class="lead" data-i="heroLead">Vulnerability research, memory forensics and security automation. Notes, tools and write-ups from the lab.</p>
     <div class="actions">
       <a class="btn primary" href="#projects" data-i="viewProjects">Explore projects ↗</a>
       <a class="btn" href="mailto:rafamorenoo2004@gmail.com" data-i="contactMe">Get in touch</a>
@@ -175,13 +179,13 @@ h1 em{font-style:normal;color:var(--cyan)}
   </div>
 
   <div class="hero-card">
-    <div class="terminal-top"><span>rafa@portfolio:~</span><span class="lights"><i></i><i></i><i></i></span></div>
+    <div class="terminal-top"><span>0x469345@portfolio:~</span><span class="lights"><i></i><i></i><i></i></span></div>
     <div class="terminal" aria-label="Interactive terminal" data-aria="terminalAria">
       <div><span class="prompt">$</span> whoami</div>
-      <div class="value">rafa-moreno</div>
+      <div class="value">0x469345</div>
       <div><span class="prompt">$</span> focus --areas</div>
-      <div class="value" data-i="termFocus1">blue-team · dfir · incident-response</div>
-      <div class="value" data-i="termFocus2">ethical-hacking · osint · vuln-management</div>
+      <div class="value" data-i="termFocus1">dfir · detection · incident-response</div>
+      <div class="value" data-i="termFocus2">offensive-security · osint · vuln-management</div>
       <div><span class="prompt">$</span> stack --core</div>
       <div class="value">Kali / Volatility / QRadar / Qualys / AWS</div>
       <div class="dim" data-i="termHint">Type "help" to explore</div>
@@ -193,7 +197,7 @@ h1 em{font-style:normal;color:var(--cyan)}
       <div id="output" class="value" aria-live="polite"></div>
     </div>
     <div class="statgrid">
-      <div class="stat"><b data-i="statBlue">Blue Team & DFIR</b><small>QRadar · Volatility · YARA</small></div>
+      <div class="stat"><b data-i="statBlue">DFIR & Detection</b><small>QRadar · Volatility · YARA</small></div>
       <div class="stat"><b>Qualys</b><small>VMDR · TotalCloud · EDR</small></div>
     </div>
   </div>
@@ -208,7 +212,7 @@ h1 em{font-style:normal;color:var(--cyan)}
     <div class="aboutgrid">
       <div class="abouttext" data-html="aboutText">
         <p>I’m studying Computer Engineering at UNED and the Vocational Master’s in Cybersecurity in IT Environments at IES Trassierra, covering incident response, forensics, ethical hacking, secure deployment and cybersecurity regulation. Before that, I completed vocational training in Multiplatform Application Development (DAM) and Microcomputer Systems and Networks (SMR).</p>
-        <p>I’m especially drawn to Blue Team work and DFIR: analysing memory images, tracing injected code and persistence, extracting indicators of compromise and reconstructing how an attack unfolded. I complement it with ethical hacking (PTES), OSINT and vulnerability management.</p>
+        <p>I’m especially drawn to DFIR and detection work: analysing memory images, tracing injected code and persistence, extracting indicators of compromise and reconstructing how an attack unfolded. I complement it with offensive security (PTES), OSINT and vulnerability management.</p>
         <p>In my internships at Cleverbyte, Evernes and the Córdoba Provincial Council I worked on development, automation and web administration, including implementing Spain’s National Security Framework (ENS) and handling GDPR. I also report vulnerabilities on HackerOne and Bugcrowd and play CTFs.</p>
       </div>
 
@@ -231,7 +235,7 @@ h1 em{font-style:normal;color:var(--cyan)}
           <div class="ico">🐞</div>
           <div>
             <b data-i="bugTitle">Vulnerability disclosure</b>
-            <small data-i="bugDesc">Two resolved reports in Vodafone’s VDP and one to NASA · HackerOne & Bugcrowd</small>
+            <small data-i="bugDesc">Two resolved reports in Vodafone’s VDP · HackerOne</small>
           </div>
         </div>
 
@@ -276,7 +280,7 @@ h1 em{font-style:normal;color:var(--cyan)}
     <div class="grid">
       <article class="card">
         <div class="cardicon">⌁</div>
-        <h3 data-i="blueTitle">Blue Team & SOC</h3>
+        <h3 data-i="blueTitle">Detection & SOC</h3>
         <p data-i="blueDesc">SIEM monitoring, alert triage and escalation across SOC tiers, detection concepts (EDR, XDR, NDR, SOAR) and incident response following NIST SP 800-61.</p>
         <div class="tags"><span class="tag">IBM QRadar</span><span class="tag">MITRE ATT&CK</span><span class="tag">Sigma</span><span class="tag">STIX/TAXII</span></div>
       </article>
@@ -290,7 +294,7 @@ h1 em{font-style:normal;color:var(--cyan)}
 
       <article class="card">
         <div class="cardicon">⌖</div>
-        <h3 data-i="hackTitle">Ethical Hacking & OSINT</h3>
+        <h3 data-i="hackTitle">Offensive Security & OSINT</h3>
         <p data-i="hackDesc">Pentesting following PTES: passive and active reconnaissance, enumeration, threat modelling and vulnerability analysis in isolated labs.</p>
         <div class="tags"><span class="tag">Kali</span><span class="tag">Nmap</span><span class="tag">Burp Suite</span><span class="tag">Metasploit</span><span class="tag">Shodan</span><span class="tag">Maltego</span></div>
       </article>
@@ -335,7 +339,7 @@ h1 em{font-style:normal;color:var(--cyan)}
       </article>
 
       <article class="card project">
-        <div class="topline"><span data-i="projPentest">Ethical hacking</span><span>02</span></div>
+        <div class="topline"><span data-i="projPentest">Offensive security</span><span>02</span></div>
         <h3 data-i="labTitle">Pentesting lab</h3>
         <p data-i="labDesc">Isolated VirtualBox lab with Kali and Metasploitable 2: network scanning with Nmap/Zenmap and vulnerability analysis with OpenVAS, with a comparative OpenVAS vs. Nessus report.</p>
         <div class="tags"><span class="tag">Kali</span><span class="tag">Nmap</span><span class="tag">OpenVAS</span><span class="tag">Nessus</span></div>
@@ -344,8 +348,8 @@ h1 em{font-style:normal;color:var(--cyan)}
       <article class="card project">
         <div class="topline"><span data-i="projBounty">Bug bounty</span><span>03</span></div>
         <h3 data-i="bountyTitle">Vulnerability reports</h3>
-        <p data-i="bountyDesc">Responsible disclosure on HackerOne and Bugcrowd: 4 valid reports across 3 programs in 2026, including two resolved reports in Vodafone’s VDP (exposed internal interface) and one informative report to NASA. Invited to two private programs.</p>
-        <div class="tags"><span class="tag">HackerOne</span><span class="tag">Bugcrowd</span><span class="tag">VDP</span></div>
+        <p data-i="bountyDesc">Responsible disclosure on HackerOne: two resolved reports in Vodafone’s VDP (exposed internal interface).</p>
+        <div class="tags"><span class="tag">HackerOne</span><span class="tag">VDP</span></div>
         <a href="https://hackerone.com/0x469345" target="_blank" rel="noreferrer" data-i="viewH1">View HackerOne profile ↗</a>
       </article>
 
@@ -388,7 +392,7 @@ h1 em{font-style:normal;color:var(--cyan)}
   <div class="wrap">
     <div class="kicker" data-i="certK">04 / CREDENTIALS</div>
     <h2 class="heading" data-i="certTitle">Certifications & training</h2>
-    <p class="sub" data-i="certSub">Training focused on Blue Team, SIEM, vulnerability management, cloud and application security.</p>
+    <p class="sub" data-i="certSub">Training in detection, SIEM, vulnerability management, cloud and application security.</p>
 
     <div class="certs">
       <div class="cert"><div class="certmark">Q</div><div><b>Qualys VMDR</b><small>Qualys · Nov 2026 — Nov 2028</small></div></div>
@@ -484,7 +488,7 @@ h1 em{font-style:normal;color:var(--cyan)}
 
 <footer class="footer">
   <div class="wrap footerin">
-    <span>© <span id="year"></span> Rafa Moreno. <span data-i="rights">Built with curiosity and a security mindset.</span></span>
+    <span>© <span id="year"></span> 0x469345. <span data-i="rights">Built with curiosity and a security mindset.</span></span>
     <span><span data-i="footLocation">Córdoba, Spain</span> · <a class="textlink" href="mailto:rafamorenoo2004@gmail.com" data-i="footContact">Contact</a></span>
   </div>
 </footer>
@@ -492,27 +496,28 @@ h1 em{font-style:normal;color:var(--cyan)}
 <script>
 // El inglés se lee del propio HTML; aquí solo se define el español.
 const es={
-pageTitle:"Rafa Moreno — Ciberseguridad, Blue Team y DFIR",
-pageDesc:"Rafa Moreno — Ciberseguridad: Blue Team, análisis forense y hacking ético.",
-ogTitle:"Rafa Moreno | Ciberseguridad, Blue Team y DFIR",
-ogDesc:"Blue Team, análisis forense, hacking ético y gestión de vulnerabilidades.",
+pageTitle:"0x469345 — Ciberseguridad, DFIR y seguridad ofensiva",
+pageDesc:"0x469345 — Ciberseguridad: DFIR, investigación de vulnerabilidades y automatización de seguridad.",
+ogTitle:"0x469345 | Ciberseguridad, DFIR y seguridad ofensiva",
+ogDesc:"Análisis forense, investigación de vulnerabilidades, seguridad ofensiva y automatización de seguridad.",
 navAria:"Navegación principal",terminalAria:"Terminal interactiva",cmdAria:"Comando de la terminal",
+avatarAlt:"Avatar de 0x469345: un espantapájaros fantasmal de arpillera con ojos verdes brillantes en un laboratorio informático oscuro",
 diplomaAria:"Ver diploma del premio académico",
 diplomaAlt:"Diploma al mejor expediente académico en Sistemas Microinformáticos y Redes",
 navAbout:"Sobre mí",navExpertise:"Especialización",navProjects:"Proyectos",navCerts:"Certificaciones",navExperience:"Experiencia",navContact:"Contacto",
-eyebrow:"CIBERSEGURIDAD · BLUE TEAM · DFIR · HACKING ÉTICO",
-heroTitle:'Detectar. Investigar.<br><em>Proteger.</em>',
-heroLead:"Soy Rafa Moreno, perfil junior en ciberseguridad centrado en Blue Team, análisis forense y hacking ético, con una base sólida en sistemas y desarrollo full stack. Me gusta entender cómo funciona un ataque para detectarlo, investigarlo y frenarlo.",
+eyebrow:"CIBERSEGURIDAD · DFIR · SEGURIDAD OFENSIVA · AUTOMATIZACIÓN",
+heroTitle:'Todo sistema<br>deja <em>huellas.</em>',
+heroLead:"Investigación de vulnerabilidades, forense de memoria y automatización de seguridad. Notas, herramientas y write-ups desde el laboratorio.",
 viewProjects:"Ver proyectos ↗",contactMe:"Contactar",heroLocation:"⌖ Córdoba, España",
-termFocus1:"blue-team · dfir · respuesta-a-incidentes",termFocus2:"hacking-ético · osint · gestión-de-vulnerabilidades",
-termHint:'Escribe "help" para explorar',statBlue:"Blue Team y DFIR",
+termFocus1:"dfir · detección · respuesta-a-incidentes",termFocus2:"seguridad-ofensiva · osint · gestión-de-vulnerabilidades",
+termHint:'Escribe "help" para explorar',statBlue:"DFIR y detección",
 aboutK:"01 / SOBRE MÍ",aboutTitle:"Mentalidad técnica, enfocada en la seguridad.",
 aboutSub:"Mi trayectoria conecta administración de sistemas, desarrollo de software y cloud con una especialización creciente en seguridad defensiva y ofensiva.",
-aboutText:"<p>Estudio Ingeniería Informática en la UNED y el Máster de FP en Ciberseguridad en Entornos de las TI en el IES Trassierra, donde trabajo respuesta a incidentes, análisis forense, hacking ético, puesta en producción segura y normativa de ciberseguridad. Antes completé los ciclos de Desarrollo de Aplicaciones Multiplataforma (DAM) y Sistemas Microinformáticos y Redes (SMR).</p><p>Me atrae especialmente el Blue Team y el DFIR: analizar imágenes de memoria, rastrear código inyectado y persistencia, extraer indicadores de compromiso y reconstruir cómo se desarrolló un ataque. Lo complemento con hacking ético (PTES), OSINT y gestión de vulnerabilidades.</p><p>En mis prácticas en Cleverbyte, Evernes y la Diputación de Córdoba he trabajado en desarrollo, automatización y administración web, incluyendo la implantación del Esquema Nacional de Seguridad (ENS) y la gestión del RGPD. También reporto vulnerabilidades en HackerOne y Bugcrowd y participo en CTFs.</p>",
+aboutText:"<p>Estudio Ingeniería Informática en la UNED y el Máster de FP en Ciberseguridad en Entornos de las TI en el IES Trassierra, donde trabajo respuesta a incidentes, análisis forense, hacking ético, puesta en producción segura y normativa de ciberseguridad. Antes completé los ciclos de Desarrollo de Aplicaciones Multiplataforma (DAM) y Sistemas Microinformáticos y Redes (SMR).</p><p>Me atraen especialmente el DFIR y la detección: analizar imágenes de memoria, rastrear código inyectado y persistencia, extraer indicadores de compromiso y reconstruir cómo se desarrolló un ataque. Lo complemento con seguridad ofensiva (PTES), OSINT y gestión de vulnerabilidades.</p><p>En mis prácticas en Cleverbyte, Evernes y la Diputación de Córdoba he trabajado en desarrollo, automatización y administración web, incluyendo la implantación del Esquema Nacional de Seguridad (ENS) y la gestión del RGPD. También reporto vulnerabilidades en HackerOne y Bugcrowd y participo en CTFs.</p>",
 highlights:"DATOS DESTACADOS",awardTitle:"Premio al mejor expediente — SMR",
 awardDesc:"Reconocimiento al mejor expediente académico en Sistemas Microinformáticos y Redes.",
 bugTitle:"Divulgación de vulnerabilidades",
-bugDesc:"Dos reportes resueltos en el VDP de Vodafone y uno a NASA · HackerOne y Bugcrowd",
+bugDesc:"Dos reportes resueltos en el VDP de Vodafone · HackerOne",
 replayTitle:"HackerOne Hai Replay 2026",
 replayDesc:"4 reportes válidos en 3 programas en 2026, según el resumen anual de HackerOne.",
 replayAria:"Ver el resumen anual de HackerOne",
@@ -521,11 +526,11 @@ ctfDesc:"Competición nacional de ciberseguridad · Universidad de Córdoba",
 studyTitle:"Grado en Ingeniería Informática",studyDate:"UNED · 2026 — Actualidad",
 expertK:"02 / ESPECIALIZACIÓN",expertTitle:"Áreas de especialización",
 expertSub:"Seguridad defensiva y ofensiva, respaldada por sistemas, cloud y desarrollo.",
-blueTitle:"Blue Team y SOC",
+blueTitle:"Detección y SOC",
 blueDesc:"Monitorización con SIEM, triaje y escalado de alertas por niveles del SOC, conceptos de detección (EDR, XDR, NDR, SOAR) y respuesta a incidentes según NIST SP 800-61.",
 dfirTitle:"Análisis forense (DFIR)",
 dfirDesc:"Adquisición de evidencias con cadena de custodia, análisis de memoria, triaje de malware y extracción de indicadores de compromiso.",
-hackTitle:"Hacking ético y OSINT",
+hackTitle:"Seguridad ofensiva y OSINT",
 hackDesc:"Pentesting siguiendo PTES: reconocimiento pasivo y activo, enumeración, modelado de amenazas y análisis de vulnerabilidades en laboratorios aislados.",
 vulnTitle:"Gestión de vulnerabilidades",
 vulnDesc:"Descubrimiento, evaluación y priorización de vulnerabilidades, además de análisis de la cadena de suministro de software con SBOM.",
@@ -538,10 +543,10 @@ projectsSub:"Trabajo práctico en seguridad: laboratorios del máster, reportes 
 projForensic:"Análisis forense",memTitle:"Forense de memoria en Windows",
 memDesc:"Investigación completa de una imagen RAM de Windows XP: código inyectado en varios procesos (malfind), PDFs maliciosos recuperados con Foremost y detectados con YARA y VirusTotal, persistencia en Winlogon\\Userinit e indicadores de C2. Integridad de la evidencia verificada con SHA-256.",
 viewCase:"Leer el caso completo ↗",
-projPentest:"Hacking ético",labTitle:"Laboratorio de pentesting",
+projPentest:"Seguridad ofensiva",labTitle:"Laboratorio de pentesting",
 labDesc:"Laboratorio aislado en VirtualBox con Kali y Metasploitable 2: escaneo de red con Nmap/Zenmap y análisis de vulnerabilidades con OpenVAS, con informe comparativo OpenVAS vs. Nessus.",
 projBounty:"Bug bounty",bountyTitle:"Reportes de vulnerabilidades",
-bountyDesc:"Divulgación responsable en HackerOne y Bugcrowd: 4 reportes válidos en 3 programas en 2026, incluidos dos reportes resueltos en el VDP de Vodafone (interfaz interna expuesta) y uno informativo a NASA. Invitado a dos programas privados.",
+bountyDesc:"Divulgación responsable en HackerOne: dos reportes resueltos en el VDP de Vodafone (interfaz interna expuesta).",
 viewH1:"Ver perfil de HackerOne ↗",
 projSupply:"Cadena de suministro",dtTitle:"Dependency-Track y SBOM",
 dtDesc:"Dependency-Track desplegado con Docker Compose para analizar SBOM CycloneDX generados con GitHub CLI. En el proyecto open source openmrs-core marcó 22 hallazgos (14 altos, 8 medios) en 271 componentes.",
@@ -554,7 +559,7 @@ projRecon:"Automatización",
 takeDesc:"Herramienta en Bash que se ejecuta a diario, descubre subdominios nuevos con Subfinder, comprueba un posible subdomain takeover con Nuclei y me avisa por Telegram. Reescrita tras perder el script original.",
 viewGithub:"Ver en GitHub ↗",viewGithub2:"Ver en GitHub ↗",viewGithub3:"Ver en GitHub ↗",
 certK:"04 / CREDENCIALES",certTitle:"Certificaciones y formación",
-certSub:"Formación centrada en Blue Team, SIEM, gestión de vulnerabilidades, cloud y seguridad de aplicaciones.",
+certSub:"Formación en detección, SIEM, gestión de vulnerabilidades, cloud y seguridad de aplicaciones.",
 awsCourse:"Udemy · Curso preparatorio (no es la certificación oficial de AWS)",
 aptisDate:"British Council · Dic 2025",
 expK:"05 / TRAYECTORIA",expTitle:"Experiencia y formación académica",workTitle:"Experiencia",
@@ -577,12 +582,12 @@ footLocation:"Córdoba, España",footContact:"Contacto"
 };
 const T={
 en:{help:"commands: whoami · skills · projects · contact · clear",
-    whoami:"Rafa Moreno — Cybersecurity, Blue Team & DFIR",
+    whoami:"0x469345 — Cybersecurity, DFIR & Offensive Security",
     skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
     projects:"Memory forensics · Pentesting lab · Bug bounty · Dependency-Track · LinkTrack · SkillSwap · Takeover Monitor",
     contact:"rafamorenoo2004@gmail.com",notFound:"Command not found. Type help."},
 es:{help:"comandos: whoami · skills · projects · contact · clear",
-    whoami:"Rafa Moreno — Ciberseguridad, Blue Team y DFIR",
+    whoami:"0x469345 — Ciberseguridad, DFIR y seguridad ofensiva",
     skills:"Volatility · QRadar · Qualys · Nmap · Burp · YARA · AWS · Docker · Python · Java",
     projects:"Forense de memoria · Lab de pentesting · Bug bounty · Dependency-Track · LinkTrack · SkillSwap · Takeover Monitor",
     contact:"rafamorenoo2004@gmail.com",notFound:"Comando no encontrado. Escribe help."}
