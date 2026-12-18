@@ -76,6 +76,7 @@ h1 em{font-style:normal;color:var(--cyan)}
 .award-content{display:flex;align-items:center;gap:14px;min-width:0}
 .award-image{width:105px;height:125px;flex:0 0 105px;object-fit:cover;object-position:center;border:1px solid #29405d;border-radius:8px;cursor:zoom-in;transition:transform .2s,border-color .2s}
 .award-image:hover{transform:scale(1.04);border-color:var(--cyan)}
+.award-image.wide{width:150px;height:78px;flex-basis:150px}
 .award-info{min-width:0}
 .award-info b{display:block;font-size:13px}
 .award-info small{display:block;color:var(--muted);font-size:11px;margin-top:5px}
@@ -134,6 +135,7 @@ h1 em{font-style:normal;color:var(--cyan)}
   .contactbox h2{font-size:27px}
   .meta{gap:12px}
   .award-image{width:85px;height:110px;flex-basis:85px}
+  .award-image.wide{width:120px;height:63px;flex-basis:120px}
   .award-content{gap:11px}
 }
 </style>
@@ -234,6 +236,18 @@ h1 em{font-style:normal;color:var(--cyan)}
         </div>
 
         <div class="award">
+          <div class="award-content">
+            <a href="assets/hackerone/hai-replay-2026.jpg" target="_blank" rel="noreferrer" aria-label="View HackerOne yearly recap" data-aria="replayAria">
+              <img class="award-image wide" src="assets/hackerone/hai-replay-2026.jpg" alt="HackerOne Hai Replay 2026: 4 valid reports across 3 programs" data-alt="replayAlt" loading="lazy">
+            </a>
+            <div class="award-info">
+              <b data-i="replayTitle">HackerOne Hai Replay 2026</b>
+              <small data-i="replayDesc">4 valid reports across 3 programs in 2026, per HackerOne’s yearly recap.</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="award">
           <div class="ico">🚩</div>
           <div>
             <b>Al-Zahira CTF 2026</b>
@@ -330,7 +344,7 @@ h1 em{font-style:normal;color:var(--cyan)}
       <article class="card project">
         <div class="topline"><span data-i="projBounty">Bug bounty</span><span>03</span></div>
         <h3 data-i="bountyTitle">Vulnerability reports</h3>
-        <p data-i="bountyDesc">Responsible disclosure on HackerOne and Bugcrowd: two resolved reports in Vodafone’s VDP (exposed internal interface) and one informative report to NASA. Invited to two private programs.</p>
+        <p data-i="bountyDesc">Responsible disclosure on HackerOne and Bugcrowd: 4 valid reports across 3 programs in 2026, including two resolved reports in Vodafone’s VDP (exposed internal interface) and one informative report to NASA. Invited to two private programs.</p>
         <div class="tags"><span class="tag">HackerOne</span><span class="tag">Bugcrowd</span><span class="tag">VDP</span></div>
         <a href="https://hackerone.com/0x469345" target="_blank" rel="noreferrer" data-i="viewH1">View HackerOne profile ↗</a>
       </article>
@@ -499,6 +513,10 @@ highlights:"DATOS DESTACADOS",awardTitle:"Premio al mejor expediente — SMR",
 awardDesc:"Reconocimiento al mejor expediente académico en Sistemas Microinformáticos y Redes.",
 bugTitle:"Divulgación de vulnerabilidades",
 bugDesc:"Dos reportes resueltos en el VDP de Vodafone y uno a NASA · HackerOne y Bugcrowd",
+replayTitle:"HackerOne Hai Replay 2026",
+replayDesc:"4 reportes válidos en 3 programas en 2026, según el resumen anual de HackerOne.",
+replayAria:"Ver el resumen anual de HackerOne",
+replayAlt:"HackerOne Hai Replay 2026: 4 reportes válidos en 3 programas",
 ctfDesc:"Competición nacional de ciberseguridad · Universidad de Córdoba",
 studyTitle:"Grado en Ingeniería Informática",studyDate:"UNED · 2026 — Actualidad",
 expertK:"02 / ESPECIALIZACIÓN",expertTitle:"Áreas de especialización",
@@ -523,7 +541,7 @@ viewCase:"Leer el caso completo ↗",
 projPentest:"Hacking ético",labTitle:"Laboratorio de pentesting",
 labDesc:"Laboratorio aislado en VirtualBox con Kali y Metasploitable 2: escaneo de red con Nmap/Zenmap y análisis de vulnerabilidades con OpenVAS, con informe comparativo OpenVAS vs. Nessus.",
 projBounty:"Bug bounty",bountyTitle:"Reportes de vulnerabilidades",
-bountyDesc:"Divulgación responsable en HackerOne y Bugcrowd: dos reportes resueltos en el VDP de Vodafone (interfaz interna expuesta) y uno informativo a NASA. Invitado a dos programas privados.",
+bountyDesc:"Divulgación responsable en HackerOne y Bugcrowd: 4 reportes válidos en 3 programas en 2026, incluidos dos reportes resueltos en el VDP de Vodafone (interfaz interna expuesta) y uno informativo a NASA. Invitado a dos programas privados.",
 viewH1:"Ver perfil de HackerOne ↗",
 projSupply:"Cadena de suministro",dtTitle:"Dependency-Track y SBOM",
 dtDesc:"Dependency-Track desplegado con Docker Compose para analizar SBOM CycloneDX generados con GitHub CLI. En el proyecto open source openmrs-core marcó 22 hallazgos (14 altos, 8 medios) en 271 componentes.",
