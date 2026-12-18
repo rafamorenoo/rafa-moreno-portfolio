@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080d18">
-<meta name="description" content="Windows XP memory forensics case by Rafa Moreno: method, evidence, IoCs and MITRE ATT&CK mapping.">
-<title>Windows memory forensics case — Rafa Moreno</title>
+<meta name="description" content="Windows XP memory forensics case by 0x469345: method, evidence, IoCs and MITRE ATT&CK mapping.">
+<title>Windows memory forensics case — 0x469345</title>
+<link rel="icon" type="image/png" href="assets/avatar.png">
 <style>
 :root{--bg:#080d18;--line:#20314a;--text:#e8f0fc;--muted:#9aabc2;--blue:#5b8cff;--cyan:#54d6e8;--green:#73dfb0;--max:1040px}
 *{box-sizing:border-box}
@@ -15,7 +16,8 @@ a{color:inherit;text-decoration:none}
 .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
 .nav{position:sticky;top:0;z-index:20;background:#080d18dc;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
 .navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-weight:850;letter-spacing:.06em;font-size:17px}
+.brand{display:flex;align-items:center;gap:10px;font:700 17px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em}
+.brand img{width:34px;height:34px;border-radius:50%;border:1px solid #29405d}
 .brand span{color:var(--cyan)}
 .links{display:flex;gap:18px;align-items:center;color:var(--muted);font-size:13px}
 .links a:hover{color:var(--cyan)}
@@ -56,7 +58,7 @@ ul.limits li{margin:0 0 10px}
 </head>
 <body>
 <header class="nav"><div class="wrap navin">
-  <a class="brand" href="index.html">RAFA MORENO<span>.</span></a>
+  <a class="brand" href="index.html"><img src="assets/avatar.png" alt="" width="34" height="34">0x469345<span>.</span></a>
   <nav class="links" aria-label="Main navigation" data-aria="navAria">
     <a href="index.html#projects" data-i="back">← Portfolio</a>
     <button class="lang" id="lang">ES</button>
@@ -147,11 +149,11 @@ vol.py ... printkey -K "Microsoft\Windows NT\CurrentVersion\Winlogon"</pre>
 </div></section>
 </main>
 
-<footer class="footer"><div class="wrap">© <span id="year"></span> Rafa Moreno · <span data-i="note">Academic lab case. The image and IoCs come from a training exercise.</span></div></footer>
+<footer class="footer"><div class="wrap">© <span id="year"></span> 0x469345 · <span data-i="note">Academic lab case. The image and IoCs come from a training exercise.</span></div></footer>
 
 <script>
 const es={
-pageTitle:"Caso de forense de memoria en Windows — Rafa Moreno",
+pageTitle:"Caso de forense de memoria en Windows — 0x469345",
 navAria:"Navegación principal",back:"← Portfolio",
 kick:"INFORME DE CASO · DFIR",title:"Forense de memoria en Windows XP",
 lead:"Análisis de una imagen RAM (casoRAMV.vmem) de un equipo Windows XP SP2 comprometido, realizado con Volatility 2.6.1 durante el máster. La evidencia apunta a un PDF malicioso como vector de entrada probable, código inyectado en varios procesos y persistencia mediante Winlogon.",
